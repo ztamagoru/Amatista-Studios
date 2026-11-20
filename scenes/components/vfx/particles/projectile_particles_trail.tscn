@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cf5ki8bua4ta5"]
 
 [ext_resource type="Texture2D" uid="uid://8gjdqwxdccq" path="res://assets/vfx/particles_projectile.png" id="1_d84mf"]
-[ext_resource type="Script" uid="uid://53k8jajqrtqk" path="res://scenes/components/vfx/particles/projectile_particles.gd" id="2_jxebt"]
+[ext_resource type="Script" uid="uid://53k8jajqrtqk" path="res://scenes/components/vfx/particles/projectile_particles_trail.gd" id="2_jxebt"]
 
 [sub_resource type="Curve" id="Curve_bas8g"]
 _data = [Vector2(0, 0.68367374), 0.0, 1.1208972, 0, 0, Vector2(1, 0.05867374), -1.4035395, 0.0, 0, 0]
@@ -26,7 +26,7 @@ albedo_texture_force_srgb = true
 [sub_resource type="QuadMesh" id="QuadMesh_5s0fj"]
 material = SubResource("StandardMaterial3D_33x8s")
 
-[node name="ProjectileParticles" type="GPUParticles3D" unique_id=206516545]
+[node name="ProjectileParticlesTrail" type="GPUParticles3D" unique_id=206516545]
 emitting = false
 amount = 100
 sub_emitter = NodePath(".")

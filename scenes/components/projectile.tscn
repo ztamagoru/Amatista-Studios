@@ -92,7 +92,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_v41id")
 
-[node name="ProjectilePath" type="RigidBody3D" unique_id=1413910892]
+[node name="Projectile" type="RigidBody3D" unique_id=1413910892]
 collision_layer = 32
 contact_monitor = true
 max_contacts_reported = 1
@@ -112,7 +112,7 @@ shape = SubResource("BoxShape3D_fbwj1")
 [node name="ball" parent="." unique_id=556937858 instance=ExtResource("2_im1d0")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
-[node name="Cube_001" parent="ball" index="0" unique_id=868016660]
+[node name="Cube_001" parent="ball" index="0" unique_id=689845553]
 mesh = SubResource("ArrayMesh_c6x4h")
 
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]

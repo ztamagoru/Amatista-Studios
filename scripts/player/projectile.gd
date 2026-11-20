@@ -8,22 +8,20 @@ class_name Projectile
 
 # --
 
-var _projectile_particles_scene_path = load("res://scenes/components/vfx/particles/projectile_particles.tscn")
+var _projectile_particles_scene_path = load("res://scenes/components/vfx/particles/projectile_particles_trail.tscn")
 var _projectile_particles_node : GPUParticles3D
 
 # --
 
 func _ready() -> void:
 	_projectile_particles_node = _projectile_particles_scene_path.instantiate() as GPUParticles3D
-	
-	_projectile_particles_node.emitting = false
 	_projectile_particles_node.target_projectile = self
 	
 	get_parent().add_child(_projectile_particles_node)
 	
 	_projectile_particles_node.global_position = self.global_position
 	_projectile_particles_node.restart()
-	_projectile_particles_node.emitting = true
+	_projectile_particles_node.set_deferred("emitting", true)
 	
 	tree_exited.connect(_projectile_particles_node.projectile_collided)
 
