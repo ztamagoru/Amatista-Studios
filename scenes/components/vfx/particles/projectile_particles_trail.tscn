@@ -1,7 +1,7 @@
-[gd_scene format=3 uid="uid://cf5ki8bua4ta5"]
+[gd_scene format=3 uid="uid://d24h16u0o6nci"]
 
 [ext_resource type="Texture2D" uid="uid://8gjdqwxdccq" path="res://assets/vfx/particles_projectile.png" id="1_d84mf"]
-[ext_resource type="Script" uid="uid://53k8jajqrtqk" path="res://scenes/components/vfx/particles/projectile_particles_trail.gd" id="2_jxebt"]
+[ext_resource type="Script" uid="uid://53k8jajqrtqk" path="res://scenes/components/vfx/particles/projectile_particles_trail.gd" id="2_ym3em"]
 
 [sub_resource type="Curve" id="Curve_bas8g"]
 _data = [Vector2(0, 0.68367374), 0.0, 1.1208972, 0, 0, Vector2(1, 0.05867374), -1.4035395, 0.0, 0, 0]
@@ -36,4 +36,4 @@ transform_align = 1
 transform_align_channel_filter = 1
 process_material = SubResource("ParticleProcessMaterial_d0u6y")
 draw_pass_1 = SubResource("QuadMesh_5s0fj")
-script = ExtResource("2_jxebt")
+script = ExtResource("2_ym3em")

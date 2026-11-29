@@ -8,22 +8,24 @@ class_name Projectile
 
 # --
 
-var _projectile_particles_scene_path = load("res://scenes/components/vfx/particles/projectile_particles_trail.tscn")
-var _projectile_particles_node : GPUParticles3D
+var _trail_particles_scene_path = load("res://scenes/components/vfx/particles/projectile_particles_trail.tscn")
+var _trail_particles_node : GPUParticles3D
+
+var _colission_particles_scene_path = load("res://scenes/components/vfx/particles/projectile_particles_colission.tscn")
 
 # --
 
 func _ready() -> void:
-	_projectile_particles_node = _projectile_particles_scene_path.instantiate() as GPUParticles3D
-	_projectile_particles_node.target_projectile = self
+	_trail_particles_node = _trail_particles_scene_path.instantiate() as GPUParticles3D
+	_trail_particles_node.target_projectile = self
 	
-	get_parent().add_child(_projectile_particles_node)
+	get_parent().add_child(_trail_particles_node)
 	
-	_projectile_particles_node.global_position = self.global_position
-	_projectile_particles_node.restart()
-	_projectile_particles_node.set_deferred("emitting", true)
+	_trail_particles_node.global_position = self.global_position
+	_trail_particles_node.restart()
+	_trail_particles_node.set_deferred("emitting", true)
 	
-	tree_exited.connect(_projectile_particles_node.projectile_collided)
+	tree_exited.connect(_trail_particles_node.projectile_collided)
 
 # --
 
@@ -63,8 +65,21 @@ func _on_hitbox_body_entered(body: Node3D) -> void:
 	if body.is_in_group("sick_environment"): body.collision()
 	#else: AudioManager.on_not_heal()
 	
+	_trigger_collision_particles()
 	queue_free()
 
 func _on_hitbox_area_entered(area: Area3D) -> void:
 	if area is HurtBox:
 		area.hit()
+
+# --
+
+func _trigger_collision_particles() -> void:
+	var _colission_particles_node = _colission_particles_scene_path.instantiate()
+	
+	get_parent().add_child(_colission_particles_node)
+	
+	_colission_particles_node.global_position = self.global_position
+	_colission_particles_node.restart()
+	_colission_particles_node.finished.connect(func() -> void: queue_free())
+	_colission_particles_node.set_deferred("emitting", true)
