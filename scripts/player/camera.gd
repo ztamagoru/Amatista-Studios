@@ -30,12 +30,23 @@ func _ready():
 	pivot_original_rotation = pivot.rotation_degrees
 
 func _process(delta: float):
+	RenderingServer.global_shader_parameter_set("camera_forward", self.global_transform.basis.z)
+	
 	if player:
 		self.global_position = lerp(
 			self.global_position,
 			player.global_position,
 			delta * camera_speed
 		)
+		
+		var screen_pos = camera.unproject_position(
+			player.global_position + Vector3.UP * 1.25
+		)
+		
+		var viewport_size = get_viewport().get_visible_rect().size
+		var screen_uv = screen_pos / viewport_size
+		
+		RenderingServer.global_shader_parameter_set("player_screen_position", screen_uv)
 
 func move_camera(new_position : Vector3, new_rotation : Vector3, tween_duration : float = 1.5):
 	if tween: tween.kill()

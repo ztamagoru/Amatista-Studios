@@ -181,6 +181,21 @@ common/physics_interpolation=true
 rendering_device/driver.windows="d3d12"
 occlusion_culling/use_occlusion_culling=true
 
+[shader_globals]
+
+player_position={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+camera_forward={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+player_screen_position={
+"type": "vec2",
+"value": Vector2(0, 0)
+}
+
 [wwise]
 
 common_user_settings/root_output_path="res://Wwise/SoundBanks"

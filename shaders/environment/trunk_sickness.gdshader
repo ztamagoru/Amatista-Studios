@@ -1,14 +1,14 @@
 shader_type spatial;
 render_mode blend_mix;
 
-uniform sampler2D texture_a;
-uniform sampler2D texture_b;
-uniform float blend;
-const float max_blend = 1.0;
+uniform sampler2D texture_sick;
+uniform sampler2D texture_healthy;
+instance uniform float sickness;
+const float max_sickness = 1.0;
 
-uniform vec2 player_screen_pos;
-uniform vec3 player_position;
-uniform vec3 camera_forward;
+global uniform vec2 player_screen_position;
+global uniform vec3 player_position;
+global uniform vec3 camera_forward;
 
 uniform vec2 position_adjustment = vec2(0.0);
 uniform float radius = 0.575;
@@ -17,18 +17,18 @@ uniform float smoothness = 0.45;
 // --
 
 void fragment(){
-	vec4 col_a = texture(texture_a, UV);
-	vec4 col_b = texture(texture_b, UV);
+	vec4 col_a = texture(texture_sick, UV);
+	vec4 col_b = texture(texture_healthy, UV);
 	
 	vec3 final_color;
 	float alpha;
 	
-	if ((blend == 0.0) || (blend >= max_blend)) {
-		final_color = blend == 0.0 ? col_a.rgb : col_b.rgb;
-		alpha = blend == 0.0 ? col_a.a : col_b.a;
+	if ((sickness == 0.0) || (sickness >= max_sickness)) {
+		final_color = sickness == 0.0 ? col_a.rgb : col_b.rgb;
+		alpha = sickness == 0.0 ? col_a.a : col_b.a;
 	} else {
-		final_color = mix(col_a.rgb, col_b.rgb, blend);
-		alpha = mix(col_a.a, col_b.a, blend);
+		final_color = mix(col_a.rgb, col_b.rgb, sickness);
+		alpha = mix(col_a.a, col_b.a, sickness);
 	}
 
 	float aspect_ratio = VIEWPORT_SIZE.x / VIEWPORT_SIZE.y;
@@ -36,7 +36,7 @@ void fragment(){
 	vec2 screen_uv = FRAGCOORD.xy / VIEWPORT_SIZE.xy;
 
 	float dist = length(
-		(screen_uv - player_screen_pos + position_adjustment) * correction
+		(screen_uv - player_screen_position + position_adjustment) * correction
 	);
 	float outside_circle = smoothstep(radius - smoothness, radius, dist);
 	vec3 to_player = normalize(player_position - NODE_POSITION_WORLD);

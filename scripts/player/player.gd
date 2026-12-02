@@ -31,6 +31,11 @@ func _ready() -> void:
 
 # --
 
+func _process(_delta : float) -> void:
+	RenderingServer.global_shader_parameter_set("player_position", self.global_position)
+
+# --
+
 func unlock_skill(skill_id : StringName) -> void:
 	if not skills.has(skill_id): return
 	if skills[skill_id]: return

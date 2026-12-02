@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dkyosmnflhd63"]
+
+[ext_resource type="Shader" uid="uid://dwlnoy5nh54lf" path="res://shaders/environment/mushroom_sickness.gdshader" id="1_w8qal"]
+[ext_resource type="Texture2D" uid="uid://udekoay17pdx" path="res://assets/models/levels/mushroom city/mushrooms/mushroom_02_hongo texture.png" id="2_yb8mu"]
+[ext_resource type="Texture2D" uid="uid://b4i4lbru74u4c" path="res://assets/models/levels/mushroom city/mushrooms/mushroom_02_sick_hongo texture_ sick.png" id="3_f0eay"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_w8qal")
+shader_parameter/texture_sick = ExtResource("3_f0eay")
+shader_parameter/texture_healthy = ExtResource("2_yb8mu")

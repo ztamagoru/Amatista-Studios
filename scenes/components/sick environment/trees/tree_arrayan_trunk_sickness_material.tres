@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cokx62jrl0qkg"]
+
+[ext_resource type="Shader" uid="uid://dcp5bvyk2dg4f" path="res://shaders/environment/trunk_sickness.gdshader" id="1_hulw2"]
+[ext_resource type="Texture2D" uid="uid://oj8gxh4aad33" path="res://assets/models/levels/garden/trees/tree_arrayan_1_texturamadera1.png" id="2_xerh5"]
+[ext_resource type="Texture2D" uid="uid://clkf15v81cvtf" path="res://assets/models/levels/garden/trees/sick_trunk_texture.png" id="3_f8lpr"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_hulw2")
+shader_parameter/texture_sick = ExtResource("3_f8lpr")
+shader_parameter/texture_healthy = ExtResource("2_xerh5")
+shader_parameter/player_screen_pos = Vector2(0, 0)
+shader_parameter/player_position = Vector3(0, 0, 0)
+shader_parameter/camera_forward = Vector3(0, 0, 0)
+shader_parameter/position_adjustment = Vector2(0, 0)
+shader_parameter/radius = 0.575
+shader_parameter/smoothness = 0.45

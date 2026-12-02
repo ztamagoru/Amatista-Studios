@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bap0ajvucmfai"]
+
+[ext_resource type="Shader" uid="uid://bt0mtfbbyk8bt" path="res://shaders/environment/leaves_sickness.gdshader" id="1_m8hlc"]
+[ext_resource type="Texture2D" uid="uid://cm4ewta4av5xd" path="res://assets/models/levels/garden/trees/tree_arrayan_1_hoja1re.png" id="2_fc3tv"]
+[ext_resource type="Texture2D" uid="uid://dem408siqyov8" path="res://assets/models/levels/garden/trees/sick_leaves_texture.png" id="3_iphk2"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_m8hlc")
+shader_parameter/sway_speed = 2.0
+shader_parameter/sway_strengh = 0.2
+shader_parameter/sway_phase_offset = 0.5
+shader_parameter/texture_sick = ExtResource("3_iphk2")
+shader_parameter/texture_healthy = ExtResource("2_fc3tv")
+shader_parameter/player_screen_pos = Vector2(0, 0)
+shader_parameter/player_position = Vector3(0, 0, 0)
+shader_parameter/camera_forward = Vector3(0, 0, 0)
+shader_parameter/position_adjustment = Vector2(0, 0)
+shader_parameter/radius = 0.575
+shader_parameter/smoothness = 0.45
