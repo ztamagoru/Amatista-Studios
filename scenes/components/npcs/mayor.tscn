@@ -14,7 +14,17 @@ height = 9.572327
 height = 15.0
 radius = 20.0
 
-[sub_resource type="AnimationRootNode" id="AnimationRootNode_f277m"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ftbox"]
+animation = &"ArmatureAction"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8lqmv"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ftbox"]
+states/ArmatureAction/node = SubResource("AnimationNodeAnimation_ftbox")
+states/ArmatureAction/position = Vector2(438, 108)
+states/Start/position = Vector2(231, 100)
+transitions = ["Start", "ArmatureAction", SubResource("AnimationNodeStateMachineTransition_8lqmv")]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fbwj1"]
 size = Vector3(7, 10.528986, 7)
@@ -36,52 +46,10 @@ script = ExtResource("3_2ecqx")
 metadata/_custom_type_script = "uid://dbyh0ac8p2iqp"
 
 [node name="mayor" parent="." unique_id=489601962 instance=ExtResource("4_ftbox")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.1475415, -5.536281, 0)
 
-[node name="Cube_009" parent="mayor" index="0" unique_id=888603022]
-transform = Transform3D(0.1417166, -0.043644577, 0, 0.043644577, 0.1417166, 0, 0, 0, 0.14828502, 1.3930843, 4.5831585, -1.3005152)
-
-[node name="Cube_044" parent="mayor" index="1" unique_id=2095056825]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.037174575, 6.6870584, -0.16984367)
-
-[node name="Cube_045" parent="mayor" index="2" unique_id=704638528]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16212372, 8.4027815, -0.16984367)
-
-[node name="Cube_046" parent="mayor" index="3" unique_id=2140399276]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1971857, 3.6180887, -0.15246391)
-
-[node name="Cube_049" parent="mayor" index="4" unique_id=1665921439]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033810113, 0.8332982, 0.75670815)
-
-[node name="Cube_050" parent="mayor" index="5" unique_id=2001516148]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.034516785, 3.9104137, -0.14656639)
-
-[node name="Cube_052" parent="mayor" index="6" unique_id=379463245]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0179074, 3.2366295, 0.6320057)
-
-[node name="Cube_053" parent="mayor" index="7" unique_id=1035093434]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7807341, 7.3809032, -1.1441097)
-
-[node name="Cube_054" parent="mayor" index="8" unique_id=1854093562]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7299139, 7.243964, -1.713728)
-
-[node name="Cube_055" parent="mayor" index="9" unique_id=1950451890]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033635844, 0.8332982, -0.8880596)
-
-[node name="Cube_056" parent="mayor" index="10" unique_id=1761990801]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5243891, 4.4742327, -1.341238)
-
-[node name="Cube_057" parent="mayor" index="11" unique_id=215631634]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2926016, 6.31695, -0.16984367)
-
-[node name="Cube_058" parent="mayor" index="12" unique_id=834570994]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4024038, 6.6385, -0.1584301)
-
-[node name="Cube_059" parent="mayor" index="13" unique_id=1426881978]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4564548, 7.3783026, -0.16984367)
-
-[node name="Cube_060" parent="mayor" index="14" unique_id=542750986]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4225354, 6.023017, -1.9566555)
+[node name="Skeleton3D" parent="mayor/Armature" parent_id_path=PackedInt32Array(489601962, 1220872107) index="0" unique_id=783207005]
+bones/0/position = Vector3(0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1748639179]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.7895813, 0)
@@ -101,7 +69,9 @@ debug_color = Color(0, 0.49803922, 0, 0.41960785)
 one_shot = true
 
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=1370625233]
-tree_root = SubResource("AnimationRootNode_f277m")
+root_node = NodePath("../mayor")
+tree_root = SubResource("AnimationNodeStateMachine_ftbox")
+anim_player = NodePath("../mayor/AnimationPlayer")
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=1698624291]
 script = ExtResource("5_j60vk")
