@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bfh8nsyv0y463" path="res://scenes/components/camera.tscn" id="3_2dny5"]
 [ext_resource type="Script" uid="uid://d3anyit0ecliw" path="res://scripts/components/camera/area.gd" id="3_jdv7m"]
 [ext_resource type="PackedScene" uid="uid://tj582qybx6lb" path="res://scenes/components/npcs/lucy.tscn" id="4_32lya"]
+[ext_resource type="PackedScene" uid="uid://fwhd01khp13v" path="res://assets/models/levels/garden/costadosz1.blend" id="4_hfha0"]
 [ext_resource type="Script" uid="uid://c1bj0q5evhiei" path="res://scripts/components/dialogue_handler.gd" id="5_0qt43"]
 [ext_resource type="Script" uid="uid://bpf8as41uf6o7" path="res://scripts/components/interactable/puzzle_trigger.gd" id="5_0vt6h"]
 [ext_resource type="Resource" uid="uid://dfpri33bgi65b" path="res://resources/items/chilla_ring.tres" id="6_22y2m"]
@@ -868,13 +869,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1611.7762)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1611.7762)
 
 [node name="fondoderecha" parent="Environment/garden_scene" index="224" unique_id=243981735]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1611.7762)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 646.20593, 0, 1611.7761)
 
 [node name="fondofondo" parent="Environment/garden_scene" index="225" unique_id=1326316866]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1611.7762)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.347435, -9.765625, 1611.7761)
+
+[node name="fondofondo_001" parent="Environment/garden_scene" index="226" unique_id=834450624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 646.20593, 0, 0)
 
 [node name="fondoizquierda" parent="Environment/garden_scene" index="227" unique_id=355029795]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1611.7762)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 646.20593, 0, 1611.7761)
 
 [node name="frambuesas_001" parent="Environment/garden_scene" index="228" unique_id=1745036067]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90.73227, 0, 1667.7964)
@@ -1252,6 +1256,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.728424, 0, 1629.8297)
 
 [node name="zanahoria_032" parent="Environment/garden_scene" index="351" unique_id=589928491]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.728424, 0, 1625.1287)
+
+[node name="costadosz1" parent="Environment/garden_scene" unique_id=115381144 instance=ExtResource("4_hfha0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.2835045, -3.9528542, -137.15103)
+
+[node name="costadosz2" parent="Environment/garden_scene" unique_id=1568329925 instance=ExtResource("4_hfha0")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -66.25689, -7.9057083, 117.42546)
 
 [node name="WorldBoundaries" type="StaticBody3D" parent="Environment" unique_id=1077700002]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 22.177689)
