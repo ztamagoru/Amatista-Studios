@@ -23,6 +23,9 @@
 [ext_resource type="PackedScene" uid="uid://dvtw6oo6n0io" path="res://assets/models/levels/mushroom city/piedradecamino.glb" id="15_wqprt"]
 [ext_resource type="Texture2D" uid="uid://daju8rtt470ij" path="res://assets/models/levels/mushroom city/piedradecamino_hongopetu.png" id="16_suvmh"]
 [ext_resource type="Script" uid="uid://dbh6cec5wsibn" path="res://scripts/components/maps/map_transition_3d.gd" id="17_wnf4e"]
+[ext_resource type="PackedScene" uid="uid://b5ql56ckcjnfe" path="res://assets/models/levels/mushroom city/Enviroment/atrapasueño2.glb" id="18_i2li2"]
+[ext_resource type="PackedScene" uid="uid://dgi34102sly03" path="res://assets/models/levels/mushroom city/Enviroment/atrapasueño1.glb" id="18_ydlox"]
+[ext_resource type="PackedScene" uid="uid://dj8ivin765cnn" path="res://assets/models/levels/mushroom city/Enviroment/atrapasueño3.glb" id="20_goola"]
 [ext_resource type="PackedScene" uid="uid://ciitpgte0l8rf" path="res://scenes/components/sick environment/mushrooms/mushroom_01.tscn" id="24_pi4pk"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_v6nkf"]
@@ -1161,6 +1164,56 @@ shape = SubResource("WorldBoundaryShape3D_3uw73")
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 113.83308, 4.208829, -289.63745)
 shape = SubResource("WorldBoundaryShape3D_3uw73")
 
+[node name="Atrapasueños" type="Node3D" parent="Environment" unique_id=898756986]
+
+[node name="atrapasueño2" parent="Environment/Atrapasueños" unique_id=205067888 instance=ExtResource("18_i2li2")]
+transform = Transform3D(0.9756723, -0.21923454, 0, 0.21923454, 0.9756723, 0, 0, 0, 1, 83.50518, 2.5872865, 71.19597)
+
+[node name="Cube_007" parent="Environment/Atrapasueños/atrapasueño2" index="0" unique_id=879000480]
+transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
+
+[node name="atrapasueño1" parent="Environment/Atrapasueños" unique_id=1178590077 instance=ExtResource("18_ydlox")]
+transform = Transform3D(0.9710255, -0.23897569, 0, 0.23897569, 0.9710255, 0, 0, 0, 1, 126.88141, 1.0992846, -34.762882)
+
+[node name="Cube_001" parent="Environment/Atrapasueños/atrapasueño1" index="0" unique_id=1602644847]
+transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
+
+[node name="atrapasueño3" parent="Environment/Atrapasueños" unique_id=185602464 instance=ExtResource("20_goola")]
+transform = Transform3D(0.9784589, -0.2064417, 0, 0.2064417, 0.9784589, 0, 0, 0, 1, 93.165115, 2.0392008, -117.109795)
+
+[node name="Cube_012" parent="Environment/Atrapasueños/atrapasueño3" index="0" unique_id=357168430]
+transform = Transform3D(0.43546483, 1.4901161e-07, 0, -1.4901161e-08, 1.3366506, 0, 0, 0, 1.3366506, -2.3945541, 0.5052185, -2.112236)
+
+[node name="atrapasueño4" parent="Environment/Atrapasueños" unique_id=1010448781 instance=ExtResource("18_i2li2")]
+transform = Transform3D(0.9038726, -0.42780215, 0, 0.42780215, 0.9038726, 0, 0, 0, 1, 49.481342, 5.4105225, 117.94867)
+
+[node name="Cube_007" parent="Environment/Atrapasueños/atrapasueño4" index="0" unique_id=879000480]
+transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
+
+[node name="atrapasueño5" parent="Environment/Atrapasueños" unique_id=1713877597 instance=ExtResource("18_ydlox")]
+transform = Transform3D(0.9710255, -0.23897569, 0, 0.23897569, 0.9710255, 0, 0, 0, 1, 28.383871, 1.0992846, -150.01553)
+
+[node name="Cube_001" parent="Environment/Atrapasueños/atrapasueño5" index="0" unique_id=1602644847]
+transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
+
+[node name="atrapasueño6" parent="Environment/Atrapasueños" unique_id=28624154 instance=ExtResource("18_i2li2")]
+transform = Transform3D(0.9038726, -0.42780215, 0, 0.42780215, 0.9038726, 0, 0, 0, 1, -32.529137, 5.4105225, 140.11276)
+
+[node name="Cube_007" parent="Environment/Atrapasueños/atrapasueño6" index="0" unique_id=879000480]
+transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
+
+[node name="atrapasueño7" parent="Environment/Atrapasueños" unique_id=855924732 instance=ExtResource("20_goola")]
+transform = Transform3D(0.9784589, -0.2064417, 0, 0.2064417, 0.9784589, 0, 0, 0, 1, -82.57617, 2.0392008, -112.4158)
+
+[node name="Cube_012" parent="Environment/Atrapasueños/atrapasueño7" index="0" unique_id=357168430]
+transform = Transform3D(0.43546483, 1.4901161e-07, 0, -1.4901161e-08, 1.3366506, 0, 0, 0, 1.3366506, -2.3945541, 0.5052185, -2.112236)
+
+[node name="atrapasueño8" parent="Environment/Atrapasueños" unique_id=234385578 instance=ExtResource("18_ydlox")]
+transform = Transform3D(0.9710255, -0.23897569, 0, 0.23897569, 0.9710255, 0, 0, 0, 1, -97.8624, 1.0992846, -42.555832)
+
+[node name="Cube_001" parent="Environment/Atrapasueños/atrapasueño8" index="0" unique_id=1602644847]
+transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
+
 [node name="NPCs" type="Node3D" parent="." unique_id=63198289]
 
 [node name="Pepe" parent="NPCs" unique_id=947225545 instance=ExtResource("10_f2vs7")]
@@ -1195,3 +1248,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.33515, -3.9466515, 12.6369
 [editable path="Environment/mushroom_city_ground"]
 [editable path="Environment/City/piedradecamino"]
 [editable path="Environment/City/pueblo"]
+[editable path="Environment/Atrapasueños/atrapasueño2"]
+[editable path="Environment/Atrapasueños/atrapasueño1"]
+[editable path="Environment/Atrapasueños/atrapasueño3"]
+[editable path="Environment/Atrapasueños/atrapasueño4"]
+[editable path="Environment/Atrapasueños/atrapasueño5"]
+[editable path="Environment/Atrapasueños/atrapasueño6"]
+[editable path="Environment/Atrapasueños/atrapasueño7"]
+[editable path="Environment/Atrapasueños/atrapasueño8"]
