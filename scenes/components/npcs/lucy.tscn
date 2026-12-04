@@ -49,19 +49,28 @@ script = ExtResource("5_qmi54")
 metadata/_custom_type_script = "uid://dbyh0ac8p2iqp"
 
 [node name="lucy" parent="." unique_id=2064277401 instance=ExtResource("2_s77ri")]
-metadata/_edit_group_ = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.45378, -7.7813272, -14.1535225)
 
-[node name="Armature" parent="lucy" index="0" unique_id=55102420]
+[node name="Armature" parent="lucy" index="0" unique_id=1349063424]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.051, 5.287257, -0.01)
 
-[node name="Skeleton3D" parent="lucy/Armature" index="0" unique_id=1794459844]
-bones/0/position = Vector3(0, 0.66680866, 0)
-bones/2/rotation = Quaternion(-0.7301575, 0.0020132198, 0.68296415, -0.020638796)
-bones/3/rotation = Quaternion(-0.7071043, -0.0018406233, 0.7071045, -0.0018405658)
-bones/4/position = Vector3(1.0705135, 2.852421, -0.009296418)
-bones/4/rotation = Quaternion(-0.5297034, -0.119245686, 0.8135312, -0.20823504)
-bones/5/position = Vector3(-1.0403376, 2.852421, -0.00929632)
-bones/5/rotation = Quaternion(-0.53346723, 0.15320711, 0.8056733, 0.20695591)
+[node name="Skeleton3D" parent="lucy/Armature" index="0" unique_id=991926290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -11.23576, 0)
+bones/0/rest = Transform3D(1, 0, 3.4228542e-08, 0, 1, 0, -3.4228542e-08, 0, 1, 18.807941, 17.848295, 22.143461)
+bones/0/position = Vector3(18.807941, 17.871296, 22.143461)
+bones/2/rest = Transform3D(0.06711185, 0.02525119, -0.9974258, -0.03113117, -0.99913996, -0.027389247, -0.9972597, 0.032889176, -0.06626808, 19.60971, 14.71797, 22.0197)
+bones/2/rotation = Quaternion(-0.7301575, 0.002013257, 0.68296415, -0.020638844)
+bones/3/rest = Transform3D(-3.5762787e-07, 0.0052060117, -0.9999863, -3.981404e-08, -0.9999863, -0.0052060117, -1, 3.748573e-08, 4.1723246e-07, 17.803162, 14.71797, 22.0197)
+bones/3/rotation = Quaternion(-0.70710427, -0.0018405959, 0.70710456, -0.0018406231)
+bones/4/rest = Transform3D(-0.35210502, 0.4651411, -0.8121979, -0.21248196, -0.8848371, -0.41462564, -0.9115225, 0.026585577, 0.41038978, 19.878452, 20.013355, 22.134165)
+bones/4/position = Vector3(19.878452, 20.013355, 22.134165)
+bones/4/rotation = Quaternion(-0.5297033, -0.11924563, 0.8135313, -0.20823514)
+bones/5/rest = Transform3D(-0.34516394, -0.49693957, -0.7961867, 0.17001566, -0.86739385, 0.46767813, -0.923015, 0.026061404, 0.38388056, 17.767603, 20.013355, 22.134161)
+bones/5/position = Vector3(17.767603, 20.013355, 22.134161)
+bones/5/rotation = Quaternion(-0.5334673, 0.15320708, 0.80567336, 0.20695582)
+
+[node name="Cube_012" parent="lucy/Armature/Skeleton3D" index="0" unique_id=1718185727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3792083, 1.5554886, -8.110949)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1748639179]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.857971, 0)
