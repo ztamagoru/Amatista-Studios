@@ -23,6 +23,9 @@ var current_type : IndicatorType = IndicatorType.NONE
 
 func _ready() -> void:
 	billboard = BaseMaterial3D.BILLBOARD_ENABLED
+	
+	DialogueManager.dialogue_started.connect(func(_res) -> void: self.hide())
+	DialogueManager.dialogue_ended.connect(func(_res) -> void: self.show())
 
 func _process(_delta: float) -> void:
 	var new_type : IndicatorType = get_interaction_type()
