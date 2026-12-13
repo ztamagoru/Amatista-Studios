@@ -9,7 +9,7 @@ signal unaimed
 
 @export var shot_source : Node3D
 
-@export var aim_target : Node3D
+@export var aim_target : Decal
 @export var aim_distance : float = 10
 
 # --

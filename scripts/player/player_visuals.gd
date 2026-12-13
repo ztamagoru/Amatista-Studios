@@ -8,7 +8,7 @@ class_name PlayerVisuals
 
 # --
 
-@export var aim_target_mesh : MeshInstance3D
+@export var aim_target : Decal
 
 # --
 
@@ -31,12 +31,12 @@ func _physics_process(_delta: float) -> void:
 
 func _on_aim_aimed() -> void:
 	var tween = create_tween()
-	tween.tween_property(aim_target_mesh.get_active_material(0), "albedo_color", Color.RED, 0.5)
+	tween.tween_property(aim_target, "modulate:a", 1.0, 0.5)
 
 
 func _on_aim_unaimed() -> void:
 	var tween = create_tween()
-	tween.tween_property(aim_target_mesh.get_active_material(0), "albedo_color", Color.TRANSPARENT, 0.5)
+	tween.tween_property(aim_target, "modulate:a", 0.0, 0.5)
 
 # --
 
