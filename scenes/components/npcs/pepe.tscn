@@ -14,7 +14,16 @@ height = 13.709106
 height = 15.0
 radius = 15.0
 
-[sub_resource type="AnimationRootNode" id="AnimationRootNode_2ecqx"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_f277m"]
+animation = &"idle_Pepe"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_g2h0w"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ychos"]
+states/idle_Pepe/node = SubResource("AnimationNodeAnimation_f277m")
+states/idle_Pepe/position = Vector2(390, 92)
+transitions = ["Start", "idle_Pepe", SubResource("AnimationNodeStateMachineTransition_g2h0w")]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_a453d"]
 size = Vector3(7, 9.323963, 7)
@@ -28,26 +37,9 @@ metadata/_custom_type_script = "uid://jcqyuur4jml2"
 [node name="pepe" parent="." unique_id=663400796 instance=ExtResource("2_f277m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
 
-[node name="Cube" parent="pepe" index="0" unique_id=74824839]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11573315, 5.418006, 0.039583772)
-
-[node name="Cube_001" parent="pepe" index="1" unique_id=1682609240]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6289599, 5.457407, 0.029055446)
-
-[node name="Cube_004" parent="pepe" index="2" unique_id=1750643283]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19382936, 5.5395703, 0.03958419)
-
-[node name="Cube_005" parent="pepe" index="3" unique_id=948430599]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18062478, 6.57913, -0.030414775)
-
-[node name="Cube_006" parent="pepe" index="4" unique_id=423736291]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2828232, 2.7575636, -0.0002811253)
-
-[node name="Cube_007" parent="pepe" index="5" unique_id=350635726]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.048706293, 0.83294415, 0.4263506)
-
-[node name="Cube_008" parent="pepe" index="6" unique_id=1138353585]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.048706293, 0.83294415, -0.3809653)
+[node name="Skeleton3D" parent="pepe/Armature" parent_id_path=PackedInt32Array(663400796, 1547874983) index="0" unique_id=1261996462]
+bones/0/position = Vector3(1.1029226, 4.836788, 0.25255013)
+bones/1/rotation = Quaternion(-0.013939931, -0.0016639923, -0.02203128, 0.9996587)
 
 [node name="InteractionMarker" type="AnimatedSprite3D" parent="." unique_id=1065127807]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 12.5, 0)
@@ -72,7 +64,9 @@ debug_color = Color(0, 0.49803922, 0, 0.41960785)
 one_shot = true
 
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=1370625233]
-tree_root = SubResource("AnimationRootNode_2ecqx")
+root_node = NodePath("../pepe")
+tree_root = SubResource("AnimationNodeStateMachine_ychos")
+anim_player = NodePath("../pepe/AnimationPlayer")
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=1424322186]
 script = ExtResource("5_fq31f")

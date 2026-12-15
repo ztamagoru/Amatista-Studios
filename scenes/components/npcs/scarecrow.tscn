@@ -30,8 +30,8 @@ shape = SubResource("CapsuleShape3D_g4v7s")
 
 [node name="espantapajaros" parent="." unique_id=1470301804 instance=ExtResource("4_5nk8h")]
 
-[node name="Cube_015" parent="espantapajaros" index="0" unique_id=898777959]
-transform = Transform3D(0.31944552, 0, -0.85488564, 0, 1, 0, 0.52636987, 0, 0.51881653, 0, 0, 0)
+[node name="Cube_015" parent="espantapajaros" index="0" unique_id=163322877]
+transform = Transform3D(0.31944552, 0, -0.85488564, 0, 1, 0, 0.52636987, 0, 0.51881653, 0, 7.855364, 0)
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=1698624291]
 script = ExtResource("18_r5vwt")

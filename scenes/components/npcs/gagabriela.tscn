@@ -41,9 +41,8 @@ script = ExtResource("3_v1aru")
 metadata/_custom_type_script = "uid://dbyh0ac8p2iqp"
 
 [node name="gagabriela" parent="." unique_id=2058808511 instance=ExtResource("4_16s2o")]
-metadata/_edit_group_ = true
 
-[node name="Armature" parent="gagabriela" index="0" unique_id=1654766689]
+[node name="Armature" parent="gagabriela" index="0" unique_id=102541945]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.030618206, 3.2807631, 0.007724285)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1748639179]
