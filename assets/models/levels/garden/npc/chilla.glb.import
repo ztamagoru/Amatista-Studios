@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d0lce3or1jamy"
-path="res://.godot/imported/Chilla.glb-f69ae4cb4b6d361cc2827a36bd23bde5.scn"
+path="res://.godot/imported/chilla.glb-4e114c4f7f811d242c7d110cbea4c47a.scn"
 
 [deps]
 
-source_file="res://assets/models/levels/garden/npc/Chilla.glb"
-dest_files=["res://.godot/imported/Chilla.glb-f69ae4cb4b6d361cc2827a36bd23bde5.scn"]
+source_file="res://assets/models/levels/garden/npc/chilla.glb"
+dest_files=["res://.godot/imported/chilla.glb-4e114c4f7f811d242c7d110cbea4c47a.scn"]
 
 [params]
 
