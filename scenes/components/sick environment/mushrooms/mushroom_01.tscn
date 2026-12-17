@@ -22,7 +22,10 @@ shape = SubResource("CylinderShape3D_ppyta")
 [node name="mushroom_02" parent="." unique_id=973540454 instance=ExtResource("2_kij48")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9295382, 0.84534955)
 
-[node name="Cube_002" parent="mushroom_02" index="0" unique_id=517391944]
+[node name="Cube_002" parent="mushroom_02" index="0" unique_id=971171261]
+surface_material_override/0 = ExtResource("3_sea0i")
+
+[node name="Cube_003" parent="mushroom_02" index="1" unique_id=466536168]
 surface_material_override/0 = ExtResource("3_sea0i")
 
 [editable path="mushroom_02"]
