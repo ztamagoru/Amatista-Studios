@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestResource" format=3 uid="uid://cxfk247lw0t04"]
+
+[ext_resource type="Script" uid="uid://irg1osbq3q4l" path="res://scripts/quests/quest_objective.gd" id="1_wrp7o"]
+[ext_resource type="Script" uid="uid://rau5swn7y6cm" path="res://scripts/quests/quest_resource.gd" id="2_yckx4"]
+
+[sub_resource type="Resource" id="Resource_6t54x"]
+script = ExtResource("1_wrp7o")
+id = &"collect_fiber_rope"
+description = "Lucy me entregó una soga de fibra. Debo encontrar a alguien que pueda utilizarla para fabricar una suela."
+metadata/_custom_type_script = "uid://irg1osbq3q4l"
+
+[resource]
+script = ExtResource("2_yckx4")
+id = &"mushroom_adaptation_quest"
+title = "Un nuevo entorno"
+objectives = Array[ExtResource("1_wrp7o")]([SubResource("Resource_6t54x")])
+metadata/_custom_type_script = "uid://rau5swn7y6cm"

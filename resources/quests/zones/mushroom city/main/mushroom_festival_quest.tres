@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestResource" format=3 uid="uid://cegxun20m4jhp"]
+
+[ext_resource type="Script" uid="uid://irg1osbq3q4l" path="res://scripts/quests/quest_objective.gd" id="1_saymr"]
+[ext_resource type="Script" uid="uid://rau5swn7y6cm" path="res://scripts/quests/quest_resource.gd" id="2_6roa6"]
+
+[sub_resource type="Resource" id="Resource_p6b2l"]
+script = ExtResource("1_saymr")
+id = &"festival_dance"
+event_id = &"festival_dance_completed"
+metadata/_custom_type_script = "uid://irg1osbq3q4l"
+
+[resource]
+script = ExtResource("2_6roa6")
+id = &"mushroom_festival_quest"
+title = "El festival"
+objectives = Array[ExtResource("1_saymr")]([SubResource("Resource_p6b2l")])
+metadata/_custom_type_script = "uid://rau5swn7y6cm"

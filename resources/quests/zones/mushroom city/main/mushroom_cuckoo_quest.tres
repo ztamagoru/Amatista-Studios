@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="QuestResource" format=3 uid="uid://buq1f0t5vtjkq"]
+
+[ext_resource type="Script" uid="uid://irg1osbq3q4l" path="res://scripts/quests/quest_objective.gd" id="1_18xir"]
+[ext_resource type="Script" uid="uid://rau5swn7y6cm" path="res://scripts/quests/quest_resource.gd" id="2_4ii65"]
+
+[sub_resource type="Resource" id="Resource_hxqoe"]
+script = ExtResource("1_18xir")
+id = &"talk_to_pepe"
+event_id = &"pepe_talked"
+metadata/_custom_type_script = "uid://irg1osbq3q4l"
+
+[sub_resource type="Resource" id="Resource_rs5m0"]
+script = ExtResource("1_18xir")
+id = &"open_cuckoo_chest"
+type = 1
+item_id = &"cuckoo"
+metadata/_custom_type_script = "uid://irg1osbq3q4l"
+
+[sub_resource type="Resource" id="Resource_rgqpf"]
+script = ExtResource("1_18xir")
+id = &"give_cuckoo"
+type = 2
+item_id = &"cuckoo"
+metadata/_custom_type_script = "uid://irg1osbq3q4l"
+
+[resource]
+script = ExtResource("2_4ii65")
+id = &"mushroom_cuckoo_quest"
+title = "Recuperando el Cucú"
+description = "Investiga el robo del Cucú."
+objectives = Array[ExtResource("1_18xir")]([SubResource("Resource_hxqoe"), SubResource("Resource_rs5m0"), SubResource("Resource_rgqpf")])
+metadata/_custom_type_script = "uid://rau5swn7y6cm"

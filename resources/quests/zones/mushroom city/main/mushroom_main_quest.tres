@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="QuestResource" format=3 uid="uid://dr6hqnn6nf4v8"]
+
+[ext_resource type="Script" uid="uid://irg1osbq3q4l" path="res://scripts/quests/quest_objective.gd" id="1_8pbqi"]
+[ext_resource type="Script" uid="uid://rau5swn7y6cm" path="res://scripts/quests/quest_resource.gd" id="2_3l82u"]
+[ext_resource type="Resource" uid="uid://cxfk247lw0t04" path="res://resources/quests/zones/mushroom city/main/mushroom_adaptation_quest.tres" id="3_m5788"]
+[ext_resource type="Resource" uid="uid://buq1f0t5vtjkq" path="res://resources/quests/zones/mushroom city/main/mushroom_cuckoo_quest.tres" id="4_c2030"]
+[ext_resource type="Resource" uid="uid://cegxun20m4jhp" path="res://resources/quests/zones/mushroom city/main/mushroom_festival_quest.tres" id="5_w2nkg"]
+
+[resource]
+script = ExtResource("2_3l82u")
+id = &"mushroom_main_quest"
+title = "Ciudad Hongo"
+subquests = Array[ExtResource("2_3l82u")]([ExtResource("3_m5788"), ExtResource("4_c2030"), ExtResource("5_w2nkg")])
+subquest_mode = 1
+metadata/_custom_type_script = "uid://rau5swn7y6cm"
