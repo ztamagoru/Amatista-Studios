@@ -1,0 +1,24 @@
+~ missing_3
+[i]Este debe ser el cofre.[/i]
+[i]Aún tengo que averiguar cómo abrirlo.[/i]
+=> END
+
+~ missing_2
+[i]¡Todavía faltan un par de cosas![/i]
+[i]Espero encontrarlas pronto.[/i]
+=> END
+
+~ missing_1
+[i]¡Ya casi está![/i]
+[i]Solo una cosa más.[/i]
+=> END
+
+~ idle
+[i]Un tronco. Tiene tres ranuras encima.[/i]
+[i]Me pregunto para qué servirá.[/i]
+=> END
+
+~ completed
+[i]Ya abrí el cofre y obtuve el cucú.[/i]
+[i]No hay nada más que pueda hacer acá por ahora.[/i]
+=> END

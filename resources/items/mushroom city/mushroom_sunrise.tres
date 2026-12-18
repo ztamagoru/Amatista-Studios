@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://d0g603h1tr210"]
+
+[ext_resource type="Script" uid="uid://43121g5l01co" path="res://resources/items/item_resource.gd" id="1_ldu6m"]
+
+[resource]
+script = ExtResource("1_ldu6m")
+id = &"mushroom_sunrise"
+name = &"Hongo Rojo"
+metadata/_custom_type_script = "uid://43121g5l01co"

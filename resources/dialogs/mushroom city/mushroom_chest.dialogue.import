@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://dmetur06xibio"
+path="res://.godot/imported/mushroom_chest.dialogue-4a7c11398f3da649f60b51bc6bffc9b8.tres"
+
+[deps]
+
+source_file="res://resources/dialogs/mushroom city/mushroom_chest.dialogue"
+dest_files=["res://.godot/imported/mushroom_chest.dialogue-4a7c11398f3da649f60b51bc6bffc9b8.tres"]
+
+[params]
+
+defaults=true
