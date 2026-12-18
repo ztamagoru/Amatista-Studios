@@ -57,12 +57,16 @@ func make_healthy(environment : SickEnvironment) -> void:
 	if environment == null: return
 	
 	var map_state : Dictionary = SaveManager.load_section("map_state")
-	if not map_state.has(self.name): return
-	if not map_state[self.name].has(environment.name): return
+	var map_data : Dictionary = map_state.get(self.name, {})
+	var sick_trees : Array = map_data.get("trees", [])
 	
 	var index : int = map_state[self.name].find(environment.name)
-	if index != -1:
-		map_state[self.name].remove_at(index)
+	if index == -1: return
+	
+	sick_trees.remove_at(index)
+	
+	map_data["trees"] = sick_trees
+	map_state[self.name] = map_data
 	
 	SaveManager.save_section("map_state", map_state)
 	environment.is_cured = true
@@ -95,22 +99,23 @@ func _set_player_spawn() -> void:
 func _load_all_environment() -> void:
 	if all_environment.is_empty(): return
 	
-	for environment in all_environment: environment.level = self
+	for environment in all_environment:
+		environment.level = self
+		environment.quest_id = StringName("heal_" + self.name.to_snake_case())
 	
 	var map_state : Dictionary = SaveManager.load_section("map_state")
+	var map_data : Dictionary = map_state.get(self.name, {})
 	
-	if not map_state.has(self.name):
-		map_state[self.name] = _create_all_environment()
+	if not map_data.has("trees"):
+		map_data["trees"] = _create_all_environment()
+		map_state[self.name] = map_data
 		SaveManager.save_section("map_state", map_state)
 		return
 	
-	var sick_environment : Array = map_state.get(self.name, [])
-	if sick_environment.is_empty(): return
+	var sick_trees : Array = map_data["trees"]
 	
 	for environment in all_environment:
-		environment.quest_id = StringName("heal_" + self.name.to_snake_case())
-		
-		if sick_environment.has(environment.name): environment.set_sick()
+		if sick_trees.has(environment.name): environment.set_sick()
 		else: environment.set_healthy()
 
 func _create_all_environment() -> Array[String]:

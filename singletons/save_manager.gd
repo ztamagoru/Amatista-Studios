@@ -11,7 +11,9 @@ var game_data : Dictionary = {}
 func _ready():
 	game_data = load_game()
 	
-	if not game_data.is_empty(): call_deferred("_load_dependent_data")
+	if not game_data.is_empty():
+		_migrate_map_state()
+		call_deferred("_load_dependent_data")
 
 func _load_dependent_data() -> void:
 	QuestManager.load_save_data(game_data.get("quests", {}))
@@ -36,6 +38,32 @@ func load_array_section(section : StringName) -> Array:
 	
 	if data is Array: return data
 	return []
+
+func _migrate_map_state() -> void:
+	var map_state = game_data.get("map_state", {})
+	var changed : bool = false
+	
+	if not map_state is Dictionary:
+		map_state = {}
+		changed = true
+	
+	for map_name in map_state.keys():
+		var map_data = map_state[map_name]
+		
+		if map_data is Array:
+			map_state[map_name] = {
+				"trees": map_data
+			} 
+			changed = true
+		elif not map_data is Dictionary:
+			map_state[map_name] = {}
+			changed = true
+	
+	if changed:
+		game_data["map_state"] = map_state
+		save_game()
+
+# --
 
 func save_game() -> void:
 	var file := FileAccess.open(SAVE_FILE_PATH, FileAccess.WRITE)
