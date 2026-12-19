@@ -60,7 +60,7 @@ func make_healthy(environment : SickEnvironment) -> void:
 	var map_data : Dictionary = map_state.get(self.name, {})
 	var sick_trees : Array = map_data.get("trees", [])
 	
-	var index : int = map_state[self.name].find(environment.name)
+	var index : int = sick_trees.find(environment.name)
 	if index == -1: return
 	
 	sick_trees.remove_at(index)
