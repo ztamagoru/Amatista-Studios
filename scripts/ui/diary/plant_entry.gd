@@ -10,12 +10,7 @@ extends EntryTemplate
 # --
 
 func update_entry(index : int) -> void:
-	if DiaryEntriesManager.collection.is_empty(): await DiaryEntriesManager.diary_loaded
-	
 	var entries : Array = DiaryEntriesManager.collection[get_parent().current_cat]
-	
-	if entries.is_empty(): return
-	
 	var new_entry : DiaryEntry = entries[index]
 	
 	name_label.text = new_entry.name
