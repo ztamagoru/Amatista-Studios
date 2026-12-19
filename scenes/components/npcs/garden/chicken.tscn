@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://wwwquqc6xid8"]
+
+[ext_resource type="Script" uid="uid://cag6465cjhtbp" path="res://scenes/components/npcs/garden/chicken.gd" id="1_giayq"]
+[ext_resource type="PackedScene" uid="uid://bhat21c4dhknf" path="res://assets/models/levels/garden/chickens/chicken.glb" id="2_2dvjb"]
+[ext_resource type="PackedScene" uid="uid://i3fxps2kg6x6" path="res://assets/models/levels/garden/chickens/rooster.glb" id="3_rjirm"]
+[ext_resource type="PackedScene" uid="uid://dk4rfxo2o3cvw" path="res://assets/models/levels/garden/chickens/chick.glb" id="4_rkwn6"]
+[ext_resource type="PackedScene" uid="uid://ccka3y2ulo6ge" path="res://scenes/components/npcs/behaviors/movement/wander_react_to_player.tscn" id="5_rkwn6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(0.9716797, 2.15, 2.071289)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 6.0
+radius = 5.0
+
+[node name="Chicken" type="CharacterBody3D" unique_id=1266909227 node_paths=PackedStringArray("chicken_models", "nav_agent", "target_detection_area")]
+script = ExtResource("1_giayq")
+chicken_models = [NodePath("white-chicken"), NodePath("rooster"), NodePath("chick")]
+speed = 5.0
+nav_agent = NodePath("NavigationAgent3D")
+target_detection_area = NodePath("PlayerDetection")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1867979648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005270958, 1.0754637, 0.07990599)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1374545339]
+avoidance_enabled = true
+radius = 1.0
+
+[node name="PlayerDetection" type="Area3D" parent="." unique_id=397126445]
+collision_mask = 17
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayerDetection" unique_id=1895072858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+shape = SubResource("CylinderShape3D_g4v7s")
+
+[node name="white-chicken" parent="." unique_id=207729985 instance=ExtResource("2_2dvjb")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 1.3910154, 0)
+
+[node name="gallinablanca_010" parent="white-chicken" index="0" unique_id=1915243794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="rooster" parent="." unique_id=564801417 instance=ExtResource("3_rjirm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2897565, 0)
+visible = false
+
+[node name="gallinamarron_006" parent="rooster" index="0" unique_id=961707404]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="chick" parent="." unique_id=1260302573 instance=ExtResource("4_rkwn6")]
+visible = false
+
+[node name="pollito_007" parent="chick" index="0" unique_id=628796068]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.507352, 0)
+
+[node name="IdleTimer" type="Timer" parent="." unique_id=939136881]
+one_shot = true
+
+[node name="BehaviorTree" parent="." unique_id=204006586 instance=ExtResource("5_rkwn6")]
+
+[node name="LeafCheckTimer" parent="BehaviorTree/CompositeSelector/IdleMovement/IsWaiting" parent_id_path=PackedInt32Array(204006586, 983479136) index="0" unique_id=814160958 node_paths=PackedStringArray("timer")]
+timer = NodePath("../../../../../IdleTimer")
+
+[node name="SetTimer" parent="BehaviorTree/CompositeSelector/IdleMovement/ReachedDestiny" parent_id_path=PackedInt32Array(204006586, 630129433) index="2" unique_id=664655737 node_paths=PackedStringArray("timer")]
+timer = NodePath("../../../../../IdleTimer")
+
+[editable path="white-chicken"]
+[editable path="rooster"]
+[editable path="chick"]
+[editable path="BehaviorTree"]

@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://ccka3y2ulo6ge"]
+
+[ext_resource type="Script" uid="uid://bekj481qkmixn" path="res://scripts/components/npc/behavior tree/behavior_tree.gd" id="1_npxqg"]
+[ext_resource type="Script" uid="uid://clwtum3tidnac" path="res://scripts/components/npc/behavior tree/composite_selector.gd" id="2_lriso"]
+[ext_resource type="Script" uid="uid://cw6rbl2qgvt2s" path="res://scripts/components/npc/behavior tree/leafs/leaf_is_player_inside_area_3d.gd" id="3_swxee"]
+[ext_resource type="Script" uid="uid://cngo8lv5njg42" path="res://scripts/components/npc/behavior tree/composite_sequence.gd" id="4_pr0f2"]
+[ext_resource type="Script" uid="uid://bdjtcgbbrx454" path="res://scripts/components/npc/behavior tree/leafs/leaf_check_bool.gd" id="5_ster1"]
+[ext_resource type="Script" uid="uid://cg8yo6qx41d5d" path="res://scripts/components/npc/behavior tree/leafs/leaf_set_bool.gd" id="6_ek7c3"]
+[ext_resource type="Script" uid="uid://dxk7m6al3ob1u" path="res://scripts/components/npc/behavior tree/leafs/leaf_set_nav_target_position.gd" id="7_h1vsp"]
+[ext_resource type="Script" uid="uid://hi6u2m2tu6fe" path="res://scripts/components/npc/behavior tree/leafs/leaf_move_to_nav_target.gd" id="8_3yghe"]
+[ext_resource type="Script" uid="uid://dgi3fuytrorts" path="res://scripts/components/npc/behavior tree/leafs/leaf_look_at.gd" id="9_gy2bm"]
+[ext_resource type="Script" uid="uid://bxu3f71pipsjo" path="res://scripts/components/npc/behavior tree/leafs/leaf_is_nav_target_near.gd" id="10_mdkml"]
+[ext_resource type="Script" uid="uid://bon7fesi78kmu" path="res://scripts/components/npc/behavior tree/leafs/leaf_check_timer.gd" id="11_rgcxa"]
+[ext_resource type="Script" uid="uid://c2vyvfmm6gcfv" path="res://scripts/components/npc/behavior tree/leafs/leaf_is_nav_target_empty.gd" id="12_vp0ao"]
+[ext_resource type="Script" uid="uid://damc2axxj1jex" path="res://scripts/components/npc/behavior tree/leafs/leaf_set_timer.gd" id="13_ne5vc"]
+
+[node name="BehaviorTree" type="Node" unique_id=204006586]
+script = ExtResource("1_npxqg")
+metadata/_custom_type_script = "uid://bekj481qkmixn"
+
+[node name="CompositeSelector" type="Node" parent="." unique_id=339713695]
+script = ExtResource("2_lriso")
+metadata/_custom_type_script = "uid://clwtum3tidnac"
+
+[node name="CheckIfPlayerNear" type="Node" parent="CompositeSelector" unique_id=1748396477]
+script = ExtResource("4_pr0f2")
+metadata/_custom_type_script = "uid://cngo8lv5njg42"
+
+[node name="IsPlayernear" type="Node" parent="CompositeSelector/CheckIfPlayerNear" unique_id=1395141824]
+script = ExtResource("3_swxee")
+metadata/_custom_type_script = "uid://cw6rbl2qgvt2s"
+
+[node name="CompositeSelector" type="Node" parent="CompositeSelector/CheckIfPlayerNear" unique_id=85883389]
+script = ExtResource("2_lriso")
+metadata/_custom_type_script = "uid://clwtum3tidnac"
+
+[node name="ShyReaction" type="Node" parent="CompositeSelector/CheckIfPlayerNear/CompositeSelector" unique_id=1411514175]
+script = ExtResource("4_pr0f2")
+metadata/_custom_type_script = "uid://cngo8lv5njg42"
+
+[node name="IsShy" type="Node" parent="CompositeSelector/CheckIfPlayerNear/CompositeSelector/ShyReaction" unique_id=1703953527]
+script = ExtResource("5_ster1")
+property_name = "is_shy"
+metadata/_custom_type_script = "uid://bdjtcgbbrx454"
+
+[node name="IsNotAlerted" type="Node" parent="CompositeSelector/CheckIfPlayerNear/CompositeSelector/ShyReaction" unique_id=166911323]
+script = ExtResource("5_ster1")
+property_name = "is_alerted"
+expected_value = false
+metadata/_custom_type_script = "uid://bdjtcgbbrx454"
+
+[node name="SetAlertStateTrue" type="Node" parent="CompositeSelector/CheckIfPlayerNear/CompositeSelector/ShyReaction" unique_id=479091336]
+script = ExtResource("6_ek7c3")
+property_name = "is_alerted"
+turn_to = true
+metadata/_custom_type_script = "uid://cg8yo6qx41d5d"
+
+[node name="SetNavTargetPosition" type="Node" parent="CompositeSelector/CheckIfPlayerNear/CompositeSelector/ShyReaction" unique_id=563907146]
+script = ExtResource("7_h1vsp")
+metadata/_custom_type_script = "uid://dxk7m6al3ob1u"
+
+[node name="MoveToNavTarget" type="Node" parent="CompositeSelector/CheckIfPlayerNear/CompositeSelector/ShyReaction" unique_id=210358418]
+script = ExtResource("8_3yghe")
+metadata/_custom_type_script = "uid://hi6u2m2tu6fe"
+
+[node name="NonShyReaction" type="Node" parent="CompositeSelector/CheckIfPlayerNear/CompositeSelector" unique_id=1039805876]
+script = ExtResource("4_pr0f2")
+metadata/_custom_type_script = "uid://cngo8lv5njg42"
+
+[node name="IsShy" type="Node" parent="CompositeSelector/CheckIfPlayerNear/CompositeSelector/NonShyReaction" unique_id=1184298029]
+script = ExtResource("5_ster1")
+property_name = "is_shy"
+expected_value = false
+metadata/_custom_type_script = "uid://bdjtcgbbrx454"
+
+[node name="LookAtPlayer" type="Node" parent="CompositeSelector/CheckIfPlayerNear/CompositeSelector/NonShyReaction" unique_id=709209445]
+script = ExtResource("9_gy2bm")
+metadata/_custom_type_script = "uid://dgi3fuytrorts"
+
+[node name="CheckIfItsAlert" type="Node" parent="CompositeSelector" unique_id=1332764646]
+script = ExtResource("4_pr0f2")
+metadata/_custom_type_script = "uid://cngo8lv5njg42"
+
+[node name="IsAlert" type="Node" parent="CompositeSelector/CheckIfItsAlert" unique_id=823577945]
+script = ExtResource("5_ster1")
+property_name = "is_alerted"
+metadata/_custom_type_script = "uid://bdjtcgbbrx454"
+
+[node name="CompositeSelector" type="Node" parent="CompositeSelector/CheckIfItsAlert" unique_id=2012060677]
+script = ExtResource("2_lriso")
+metadata/_custom_type_script = "uid://clwtum3tidnac"
+
+[node name="ReachedFleeDestination" type="Node" parent="CompositeSelector/CheckIfItsAlert/CompositeSelector" unique_id=742038925]
+script = ExtResource("4_pr0f2")
+metadata/_custom_type_script = "uid://cngo8lv5njg42"
+
+[node name="IsNavTargetNear" type="Node" parent="CompositeSelector/CheckIfItsAlert/CompositeSelector/ReachedFleeDestination" unique_id=1578860894]
+script = ExtResource("10_mdkml")
+metadata/_custom_type_script = "uid://bxu3f71pipsjo"
+
+[node name="SetAlertStateFalse" type="Node" parent="CompositeSelector/CheckIfItsAlert/CompositeSelector/ReachedFleeDestination" unique_id=1878047638]
+script = ExtResource("6_ek7c3")
+property_name = "is_alerted"
+metadata/_custom_type_script = "uid://cg8yo6qx41d5d"
+
+[node name="SetNavTargetPosition" type="Node" parent="CompositeSelector/CheckIfItsAlert/CompositeSelector/ReachedFleeDestination" unique_id=116190342]
+script = ExtResource("7_h1vsp")
+metadata/_custom_type_script = "uid://dxk7m6al3ob1u"
+
+[node name="MoveToNavTarget" type="Node" parent="CompositeSelector/CheckIfItsAlert/CompositeSelector" unique_id=452749062]
+script = ExtResource("8_3yghe")
+metadata/_custom_type_script = "uid://hi6u2m2tu6fe"
+
+[node name="IdleMovement" type="Node" parent="CompositeSelector" unique_id=1358479109]
+script = ExtResource("2_lriso")
+metadata/_custom_type_script = "uid://clwtum3tidnac"
+
+[node name="IsWaiting" type="Node" parent="CompositeSelector/IdleMovement" unique_id=983479136]
+script = ExtResource("4_pr0f2")
+metadata/_custom_type_script = "uid://cngo8lv5njg42"
+
+[node name="LeafCheckTimer" type="Node" parent="CompositeSelector/IdleMovement/IsWaiting" unique_id=814160958]
+script = ExtResource("11_rgcxa")
+metadata/_custom_type_script = "uid://bon7fesi78kmu"
+
+[node name="NavTargetEmpty" type="Node" parent="CompositeSelector/IdleMovement" unique_id=191569255]
+script = ExtResource("4_pr0f2")
+metadata/_custom_type_script = "uid://cngo8lv5njg42"
+
+[node name="IsNavTargetEmpty" type="Node" parent="CompositeSelector/IdleMovement/NavTargetEmpty" unique_id=1616939702]
+script = ExtResource("12_vp0ao")
+metadata/_custom_type_script = "uid://c2vyvfmm6gcfv"
+
+[node name="SetNavTargetPosition" type="Node" parent="CompositeSelector/IdleMovement/NavTargetEmpty" unique_id=706868976]
+script = ExtResource("7_h1vsp")
+metadata/_custom_type_script = "uid://dxk7m6al3ob1u"
+
+[node name="ReachedDestiny" type="Node" parent="CompositeSelector/IdleMovement" unique_id=630129433]
+script = ExtResource("4_pr0f2")
+metadata/_custom_type_script = "uid://cngo8lv5njg42"
+
+[node name="IsNavTargetNear" type="Node" parent="CompositeSelector/IdleMovement/ReachedDestiny" unique_id=2082272548]
+script = ExtResource("10_mdkml")
+metadata/_custom_type_script = "uid://bxu3f71pipsjo"
+
+[node name="SetNavTargetPosition" type="Node" parent="CompositeSelector/IdleMovement/ReachedDestiny" unique_id=922926582]
+script = ExtResource("7_h1vsp")
+metadata/_custom_type_script = "uid://dxk7m6al3ob1u"
+
+[node name="SetTimer" type="Node" parent="CompositeSelector/IdleMovement/ReachedDestiny" unique_id=664655737]
+script = ExtResource("13_ne5vc")
+metadata/_custom_type_script = "uid://damc2axxj1jex"
+
+[node name="MoveToNavTarget" type="Node" parent="CompositeSelector/IdleMovement" unique_id=2114841946]
+script = ExtResource("8_3yghe")
+metadata/_custom_type_script = "uid://hi6u2m2tu6fe"

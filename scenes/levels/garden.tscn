@@ -48,6 +48,7 @@
 [ext_resource type="Resource" uid="uid://cmlosyxkw6hhw" path="res://resources/dialogs/garden/garden_info_panel.dialogue" id="40_lj7pv"]
 [ext_resource type="Script" uid="uid://ct6e558nydqdc" path="res://scripts/ui/diary/diary_prompt.gd" id="42_hr1ac"]
 [ext_resource type="Texture2D" uid="uid://bvlsgmd8cpjod" path="res://assets/ui/hud/diary_hud.png" id="43_hfha0"]
+[ext_resource type="PackedScene" uid="uid://wwwquqc6xid8" path="res://scenes/components/npcs/garden/chicken.tscn" id="43_p8dxg"]
 [ext_resource type="PackedScene" uid="uid://6dehscavk5p3" path="res://assets/models/levels/garden/New_Ambient/casa1.glb" id="49_eoksa"]
 [ext_resource type="PackedScene" uid="uid://dtjeyivtgr73n" path="res://assets/models/levels/garden/New_Ambient/casa2.glb" id="50_am6fb"]
 [ext_resource type="PackedScene" uid="uid://17ykol11511b" path="res://assets/models/levels/garden/New_Ambient/comedero.glb" id="51_p8dxg"]
@@ -81,24 +82,6 @@ size = Vector3(4.0510254, 18.09375, 71.353516)
 [sub_resource type="BoxShape3D" id="BoxShape3D_03sew"]
 size = Vector3(4.0510254, 18.09375, 30.03125)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_ae5ye"]
-size = Vector3(78.46564, 18.09375, 3.9899902)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_am6fb"]
-size = Vector3(3.3928223, 18.09375, 39.08941)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_p8dxg"]
-size = Vector3(3.3928223, 18.09375, 14.662818)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_ey753"]
-size = Vector3(3.3928223, 18.09375, 35.64346)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_241ex"]
-size = Vector3(14.531, 15, 13.541)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_32lya"]
-size = Vector3(4.0510254, 18.09375, 43.875244)
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_0qt43"]
 size = Vector3(4.0510254, 18.09375, 56.388977)
 
@@ -114,9 +97,6 @@ size = Vector3(12.388306, 18.09375, 77.70593)
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_jdv7m"]
 height = 12.348633
 radius = 3.2421875
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_c73ps"]
-size = Vector3(3.3928223, 18.09375, 67.06247)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
 size = Vector3(167, 29, 96)
@@ -166,6 +146,35 @@ albedo_texture = ExtResource("35_72k4p")
 material = SubResource("StandardMaterial3D_ljn8w")
 size = Vector2(5, 1.5)
 
+[sub_resource type="NavigationMesh" id="NavigationMesh_d0u6y"]
+vertices = PackedVector3Array(36.575302, 4.694174, -104.578606, 28.825302, 4.694174, -107.828606, 7.825302, 4.694174, -107.828606, 7.825302, 4.694174, -68.328606, 37.325302, 4.694174, -68.328606, 43.325302, 4.694174, -70.328606, 45.325302, 4.694174, -68.328606, 48.825302, 4.694174, -68.328606, 42.075302, 4.694174, -70.828606, 47.575302, 4.694174, -106.328606, 47.075302, 4.694174, -107.828606, 38.325302, 4.694174, -107.828606, 37.325302, 4.694174, -105.328606, 48.825302, 4.694174, -105.828606, 89.5753, 4.694174, -101.578606, 91.3253, 4.694174, -101.328606, 91.5753, 4.694174, -103.578606, 87.5753, 4.694174, -100.578606, 89.3253, 4.694174, -107.828606, 81.8253, 4.694174, -107.828606, 81.5753, 4.694174, -107.328606, 86.5753, 4.694174, -98.328606, 80.0753, 4.694174, -107.328606, 79.0753, 4.694174, -107.828606, 87.5753, 4.694174, -95.828606, 53.325302, 4.694174, -107.828606, 82.3253, 4.694174, -68.328606, 83.5753, 4.694174, -69.828606, 84.8253, 4.694174, -70.328606, 92.5753, 4.694174, -103.328606, 93.0753, 4.694174, -100.578606, 94.0753, 4.694174, -97.828606, 102.3253, 4.694174, -97.828606, 102.3253, 4.694174, -107.828606, 100.8253, 4.694174, -107.828606, 39.825302, 4.694174, -68.328606, 93.3253, 4.694174, -95.578606, 90.5753, 4.694174, -94.078606, 86.5753, 4.694174, -68.328606, 102.3253, 4.694174, -68.328606)
+polygons = [PackedInt32Array(1, 0, 2), PackedInt32Array(2, 0, 4), PackedInt32Array(2, 4, 3), PackedInt32Array(5, 7, 6), PackedInt32Array(8, 7, 5), PackedInt32Array(11, 10, 9), PackedInt32Array(9, 13, 11), PackedInt32Array(11, 13, 12), PackedInt32Array(12, 13, 8), PackedInt32Array(8, 13, 7), PackedInt32Array(16, 15, 14), PackedInt32Array(14, 17, 16), PackedInt32Array(16, 17, 18), PackedInt32Array(18, 17, 19), PackedInt32Array(19, 17, 20), PackedInt32Array(22, 21, 23), PackedInt32Array(23, 21, 24), PackedInt32Array(25, 23, 13), PackedInt32Array(13, 23, 24), PackedInt32Array(13, 24, 26), PackedInt32Array(13, 26, 7), PackedInt32Array(24, 28, 27), PackedInt32Array(20, 17, 22), PackedInt32Array(22, 17, 21), PackedInt32Array(26, 24, 27), PackedInt32Array(16, 29, 15), PackedInt32Array(15, 29, 30), PackedInt32Array(30, 29, 31), PackedInt32Array(31, 29, 32), PackedInt32Array(32, 29, 34), PackedInt32Array(32, 34, 33), PackedInt32Array(35, 4, 8), PackedInt32Array(8, 4, 0), PackedInt32Array(8, 0, 12), PackedInt32Array(36, 31, 32), PackedInt32Array(36, 32, 37), PackedInt32Array(37, 32, 28), PackedInt32Array(28, 32, 38), PackedInt32Array(38, 32, 39), PackedInt32Array(37, 28, 24)]
+region_min_size = 150.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ae5ye"]
+size = Vector3(78.46564, 18.09375, 3.9899902)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_am6fb"]
+size = Vector3(3.3928223, 18.09375, 39.08941)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p8dxg"]
+size = Vector3(3.3928223, 18.09375, 14.662818)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ey753"]
+size = Vector3(3.3928223, 18.09375, 35.64346)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_241ex"]
+size = Vector3(14.531, 15, 13.541)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c73ps"]
+size = Vector3(3.3928223, 18.09375, 67.06247)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_32lya"]
+size = Vector3(4.0510254, 18.09375, 43.875244)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_g4v7s"]
+size = Vector2(95.38, 40.33)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_57qmd"]
 size = Vector3(11.828552, 11.136017, 18.69629)
 
@@ -193,7 +202,7 @@ shadow_enabled = true
 directional_shadow_max_distance = 500.0
 
 [node name="Player" parent="." unique_id=242546826 node_paths=PackedStringArray("interactor_hud") instance=ExtResource("1_8i028")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.652573, 4.289, 4.6205606)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 70.37328, 4.289, -74.59563)
 interactor_hud = NodePath("../HUD/Control/MarginContainer/InteractionPromptHUD")
 
 [node name="Environment" type="Node3D" parent="." unique_id=228048704]
@@ -1327,58 +1336,6 @@ shape = SubResource("BoxShape3D_2dny5")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -82.82118, 9.241041, 35.249275)
 shape = SubResource("BoxShape3D_03sew")
 
-[node name="CollisionShape3D22" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=1355151178]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.464226, 9.241041, -150.9695)
-shape = SubResource("BoxShape3D_ae5ye")
-
-[node name="CollisionShape3D23" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=1134632395]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.212334, 9.241041, -170.13364)
-shape = SubResource("BoxShape3D_am6fb")
-
-[node name="CollisionShape3D34" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=558426056]
-transform = Transform3D(0.919994, 0, -0.39193246, 0, 1, 0, 0.39193246, 0, 0.919994, -34.573284, 9.241041, -195.37769)
-shape = SubResource("BoxShape3D_p8dxg")
-
-[node name="CollisionShape3D24" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=2057842985]
-transform = Transform3D(0.77342314, 0, -0.63389015, 0, 1, 0, 0.63389015, 0, 0.77342314, -22.708525, 12.380831, -212.77628)
-shape = SubResource("BoxShape3D_ey753")
-
-[node name="CollisionShape3D25" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=2117751120]
-transform = Transform3D(0.9222312, 0, -0.3866388, 0, 1, 0, 0.3866388, 0, 0.9222312, 3.4967575, 9.766565, -215.10165)
-shape = SubResource("BoxShape3D_241ex")
-
-[node name="CollisionShape3D26" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=410860222]
-transform = Transform3D(0.92608243, 0, 0.37732154, 0, 1, 0, -0.37732154, 0, 0.92608243, 23.683014, 9.766565, -216.28372)
-shape = SubResource("BoxShape3D_241ex")
-
-[node name="CollisionShape3D27" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=1280541558]
-transform = Transform3D(0.97562796, 0, -0.21943161, 0, 1, 0, 0.21943161, 0, 0.97562796, 46.688065, 9.766565, -216.92023)
-shape = SubResource("BoxShape3D_241ex")
-
-[node name="CollisionShape3D28" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=2012190166]
-transform = Transform3D(0.46877795, 0, -0.88331616, 0, 1, 0, 0.88331616, 0, 0.46877795, 65.78316, 9.766565, -214.3742)
-shape = SubResource("BoxShape3D_241ex")
-
-[node name="CollisionShape3D29" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=1200674336]
-transform = Transform3D(0.997561, 0, -0.0698013, 0, 1, 0, 0.0698013, 0, 0.997561, 69.96588, 9.766565, -160.99883)
-shape = SubResource("BoxShape3D_241ex")
-
-[node name="CollisionShape3D30" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=1267792977]
-transform = Transform3D(0.7557014, 0, 0.6549163, 0, 1, 0, -0.6549163, 0, 0.7557014, 54.68979, 9.766565, -160.54419)
-shape = SubResource("BoxShape3D_241ex")
-
-[node name="CollisionShape3D31" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=1422636285]
-transform = Transform3D(0.99319714, 0, 0.116445065, 0, 1, 0, -0.116445065, 0, 0.99319714, 31.77565, 9.766565, -160.72604)
-shape = SubResource("BoxShape3D_241ex")
-
-[node name="CollisionShape3D32" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=1937385269]
-transform = Transform3D(0.78034025, 0, -0.62535506, 0, 1, 0, 0.62535506, 0, 0.78034025, 14.680981, 9.766565, -161.08977)
-shape = SubResource("BoxShape3D_241ex")
-
-[node name="CollisionShape3D19" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=1949084324]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -82.82118, 9.241041, -29.671318)
-shape = SubResource("BoxShape3D_32lya")
-
 [node name="CollisionShape3D20" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=9631040]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -56.62041, 9.241041, -49.537865)
 shape = SubResource("BoxShape3D_0qt43")
@@ -1450,10 +1407,6 @@ shape = SubResource("CylinderShape3D_jdv7m")
 [node name="CollisionShape3D17" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=34044631]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.563957, 10.378248, -26.5598)
 shape = SubResource("CylinderShape3D_jdv7m")
-
-[node name="CollisionShape3D33" type="CollisionShape3D" parent="Environment/CropsZone/Collisions" unique_id=547456807]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.94505, 9.241041, -182.63228)
-shape = SubResource("BoxShape3D_c73ps")
 
 [node name="CameraArea" type="Area3D" parent="Environment/CropsZone" unique_id=1253692850 node_paths=PackedStringArray("camera")]
 script = ExtResource("3_jdv7m")
@@ -2020,6 +1973,185 @@ mesh = SubResource("QuadMesh_djj5o")
 script = ExtResource("33_jotw1")
 metadata/_custom_type_script = "uid://b7snot1w1wudx"
 
+[node name="ChickenCoopZone" type="Node3D" parent="Environment" unique_id=1498940407]
+
+[node name="Gallinero" type="Node3D" parent="Environment/ChickenCoopZone" unique_id=1900621518]
+
+[node name="casa1" parent="Environment/ChickenCoopZone/Gallinero" unique_id=1855598456 instance=ExtResource("49_eoksa")]
+transform = Transform3D(0.802323, 0, 0.5968902, 0, 1, 0, -0.5968902, 0, 0.802323, 78.461426, 9.271669, -101.994896)
+
+[node name="casa2" parent="Environment/ChickenCoopZone/Gallinero" unique_id=387203776 instance=ExtResource("49_eoksa")]
+transform = Transform3D(0.802323, 0, 0.5968902, 0, 1, 0, -0.5968902, 0, 0.802323, 36.535034, 9.271669, -103.71156)
+
+[node name="casa3" parent="Environment/ChickenCoopZone/Gallinero" unique_id=607146466 instance=ExtResource("49_eoksa")]
+transform = Transform3D(-0.62049794, 0, -0.7842082, 0, 1, 0, 0.7842082, 0, -0.62049794, 95.43001, 9.271669, -74.33792)
+
+[node name="casa4" parent="Environment/ChickenCoopZone/Gallinero" unique_id=152223478 instance=ExtResource("49_eoksa")]
+transform = Transform3D(-0.62049794, 0, -0.7842082, 0, 1, 0, 0.7842082, 0, -0.62049794, 56.80506, 9.271666, -76.10249)
+
+[node name="casa5" parent="Environment/ChickenCoopZone/Gallinero" unique_id=1165243832 instance=ExtResource("50_am6fb")]
+transform = Transform3D(0.976723, 0, -0.21450464, 0, 1, 0, 0.21450464, 0, 0.976723, 91.17374, 12.165235, -112.65998)
+
+[node name="casa6" parent="Environment/ChickenCoopZone/Gallinero" unique_id=1638330651 instance=ExtResource("50_am6fb")]
+transform = Transform3D(0.93028986, 0, -0.36682516, 0, 1, 0, 0.36682516, 0, 0.93028986, 47.129944, 11.662826, -109.1666)
+
+[node name="casa7" parent="Environment/ChickenCoopZone/Gallinero" unique_id=1112259660 instance=ExtResource("50_am6fb")]
+transform = Transform3D(-0.9958577, 0, 0.09092471, 0, 1, 0, -0.09092471, 0, -0.9958577, 83.199554, 11.662826, -60.558735)
+
+[node name="casa8" parent="Environment/ChickenCoopZone/Gallinero" unique_id=96919732 instance=ExtResource("50_am6fb")]
+transform = Transform3D(-0.98906726, 0, -0.14746508, 0, 1, 0, 0.14746508, 0, -0.98906726, 45.147594, 11.662826, -57.052494)
+
+[node name="comedero" parent="Environment/ChickenCoopZone/Gallinero" unique_id=829343922 instance=ExtResource("51_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107.36486, 4.979435, -113.9834)
+
+[node name="comedero2" parent="Environment/ChickenCoopZone/Gallinero" unique_id=868902536 instance=ExtResource("51_p8dxg")]
+transform = Transform3D(0.10370833, 0, -0.99460775, 0, 1, 0, 0.99460775, 0, 0.10370833, 91.33082, 4.979435, -124.815605)
+
+[node name="valla" parent="Environment/ChickenCoopZone/Gallinero" unique_id=1482835204 instance=ExtResource("52_ey753")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110.92755, 7.401634, -108.339874)
+
+[node name="valla2" parent="Environment/ChickenCoopZone/Gallinero" unique_id=925478129 instance=ExtResource("52_ey753")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110.92755, 7.401634, -70.49298)
+
+[node name="valla3" parent="Environment/ChickenCoopZone/Gallinero" unique_id=1786465596 instance=ExtResource("52_ey753")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 92.776955, 7.401634, -48.37149)
+
+[node name="valla4" parent="Environment/ChickenCoopZone/Gallinero" unique_id=2002408132 instance=ExtResource("52_ey753")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 54.833878, 7.401634, -48.37149)
+
+[node name="valla5" parent="Environment/ChickenCoopZone/Gallinero" unique_id=1046130686 instance=ExtResource("52_ey753")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -8.323509, 7.401634, -68.492134)
+
+[node name="valla6" parent="Environment/ChickenCoopZone/Gallinero" unique_id=1550098740 instance=ExtResource("52_ey753")]
+transform = Transform3D(-0.76665103, 0, 0.642064, 0, 1, 0, -0.642064, 0, -0.76665103, 6.862299, 7.401634, -112.86694)
+
+[node name="vallachica" parent="Environment/ChickenCoopZone/Gallinero" unique_id=31492457 instance=ExtResource("53_f8vev")]
+transform = Transform3D(0.93789095, 0, -0.3469302, 0, 1, 0, 0.3469302, 0, 0.93789095, -7.856037, 7.3132467, -90.2087)
+
+[node name="Cube_038" parent="Environment/ChickenCoopZone/Gallinero/vallachica" index="0" unique_id=491856561]
+transform = Transform3D(0, 2.9802322e-08, 0.5043548, -3.2969782, 3.2294487e-08, -1.7918281e-15, -1.9651522e-07, -0.5418116, 0, 0, 0, 0)
+
+[node name="Puente" parent="Environment/ChickenCoopZone/Gallinero" unique_id=544929701 instance=ExtResource("54_am6fb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -162.30383, 10.196686, 30.684523)
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="Environment/ChickenCoopZone" unique_id=374262247]
+navigation_mesh = SubResource("NavigationMesh_d0u6y")
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="Environment/ChickenCoopZone/NavigationRegion3D" unique_id=310220904]
+transform = Transform3D(-0.7637112, 0, 0.64555794, 0, 1, 0, -0.64555794, 0, -0.7637112, 90.34187, 4.2088203, -97.98233)
+vertices = PackedVector3Array(2.4509544, 0, 2.8457794, -0.40156174, 0, 3.6626282, -2.8399124, 0, 2.4021912, -3.7880669, 0, -0.029327393, -2.491661, 0, -2.8966675, 0.40053177, 0, -3.6141968, 2.890545, 0, -2.3974152, 3.6975594, 0, 0.28627014)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
+
+[node name="Collisions" type="StaticBody3D" parent="Environment/ChickenCoopZone/NavigationRegion3D" unique_id=1436229151]
+
+[node name="CollisionShape3D22" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=1355151178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70.38622, 9.241049, -50.16275)
+shape = SubResource("BoxShape3D_ae5ye")
+
+[node name="CollisionShape3D23" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=1134632395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.290337, 9.241049, -69.32689)
+shape = SubResource("BoxShape3D_am6fb")
+
+[node name="CollisionShape3D34" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=558426056]
+transform = Transform3D(0.919994, 0, -0.39193246, 0, 1, 0, 0.39193246, 0, 0.919994, -5.651287, 9.241049, -94.57094)
+shape = SubResource("BoxShape3D_p8dxg")
+
+[node name="CollisionShape3D24" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=2057842985]
+transform = Transform3D(0.77342314, 0, -0.63389015, 0, 1, 0, 0.63389015, 0, 0.77342314, 6.2134724, 12.380838, -111.96953)
+shape = SubResource("BoxShape3D_ey753")
+
+[node name="CollisionShape3D25" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=2117751120]
+transform = Transform3D(0.9222312, 0, -0.3866388, 0, 1, 0, 0.3866388, 0, 0.9222312, 32.418755, 9.766573, -114.29491)
+shape = SubResource("BoxShape3D_241ex")
+
+[node name="CollisionShape3D26" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=410860222]
+transform = Transform3D(0.92608243, 0, 0.37732154, 0, 1, 0, -0.37732154, 0, 0.92608243, 52.60501, 9.766573, -115.476974)
+shape = SubResource("BoxShape3D_241ex")
+
+[node name="CollisionShape3D27" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=1280541558]
+transform = Transform3D(0.97562796, 0, -0.21943161, 0, 1, 0, 0.21943161, 0, 0.97562796, 75.61006, 9.766573, -116.11348)
+shape = SubResource("BoxShape3D_241ex")
+
+[node name="CollisionShape3D28" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=2012190166]
+transform = Transform3D(0.46877795, 0, -0.88331616, 0, 1, 0, 0.88331616, 0, 0.46877795, 94.705154, 9.766573, -113.56746)
+shape = SubResource("BoxShape3D_241ex")
+
+[node name="CollisionShape3D29" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=1200674336]
+transform = Transform3D(0.997561, 0, -0.0698013, 0, 1, 0, 0.0698013, 0, 0.997561, 98.88788, 9.766573, -60.192078)
+shape = SubResource("BoxShape3D_241ex")
+
+[node name="CollisionShape3D30" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=1267792977]
+transform = Transform3D(0.7557014, 0, 0.6549163, 0, 1, 0, -0.6549163, 0, 0.7557014, 83.611786, 9.766573, -59.737442)
+shape = SubResource("BoxShape3D_241ex")
+
+[node name="CollisionShape3D31" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=1422636285]
+transform = Transform3D(0.99319714, 0, 0.116445065, 0, 1, 0, -0.116445065, 0, 0.99319714, 60.697647, 9.766573, -59.919296)
+shape = SubResource("BoxShape3D_241ex")
+
+[node name="CollisionShape3D32" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=1937385269]
+transform = Transform3D(0.78034025, 0, -0.62535506, 0, 1, 0, 0.62535506, 0, 0.78034025, 43.602978, 9.766573, -60.28302)
+shape = SubResource("BoxShape3D_241ex")
+
+[node name="CollisionShape3D33" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=547456807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110.86705, 9.241049, -81.82553)
+shape = SubResource("BoxShape3D_c73ps")
+
+[node name="CollisionShape3D19" type="CollisionShape3D" parent="Environment/ChickenCoopZone/NavigationRegion3D/Collisions" unique_id=1949084324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -53.899185, 9.241049, 71.13543)
+shape = SubResource("BoxShape3D_32lya")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Environment/ChickenCoopZone/NavigationRegion3D" unique_id=278826244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.047577, 4.208829, -88.10198)
+mesh = SubResource("PlaneMesh_g4v7s")
+
+[node name="Chickens" type="Node3D" parent="Environment/ChickenCoopZone" unique_id=372098805]
+
+[node name="Chicken" parent="Environment/ChickenCoopZone/Chickens" unique_id=1266909227 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 49.42551, 4.708829, -90.62622)
+nav_region = NodePath("../../NavigationRegion3D")
+target_look = NodePath("../../../../Player")
+
+[node name="Chicken2" parent="Environment/ChickenCoopZone/Chickens" unique_id=1145546663 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.148476, 4.708829, -76.10489)
+nav_region = NodePath("../../NavigationRegion3D")
+target_look = NodePath("../../../../Player")
+
+[node name="Chicken3" parent="Environment/ChickenCoopZone/Chickens" unique_id=2004660687 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.348236, 4.708829, -98.77103)
+nav_region = NodePath("../../NavigationRegion3D")
+target_look = NodePath("../../../../Player")
+
+[node name="Chicken4" parent="Environment/ChickenCoopZone/Chickens" unique_id=313811010 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.00134, 4.7088327, -83.96186)
+nav_region = NodePath("../../NavigationRegion3D")
+target_look = NodePath("../../../../Player")
+
+[node name="Chicken5" parent="Environment/ChickenCoopZone/Chickens" unique_id=190911926 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57.65741, 4.7088366, -80.44921)
+nav_region = NodePath("../../NavigationRegion3D")
+target_look = NodePath("../../../../Player")
+
+[node name="Chicken6" parent="Environment/ChickenCoopZone/Chickens" unique_id=646178768 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.09912, 4.7088366, -99.1009)
+nav_region = NodePath("../../NavigationRegion3D")
+target_look = NodePath("../../../../Player")
+
+[node name="Chicken7" parent="Environment/ChickenCoopZone/Chickens" unique_id=36490226 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 73.92723, 4.7088366, -89.21061)
+nav_region = NodePath("../../NavigationRegion3D")
+target_look = NodePath("../../../../Player")
+
+[node name="Chicken8" parent="Environment/ChickenCoopZone/Chickens" unique_id=1761370904 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.834435, 4.7088366, -75.74347)
+nav_region = NodePath("../../NavigationRegion3D")
+target_look = NodePath("../../../../Player")
+
+[node name="Chicken9" parent="Environment/ChickenCoopZone/Chickens" unique_id=285513756 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 92.190445, 4.7088366, -86.96567)
+nav_region = NodePath("../../NavigationRegion3D")
+target_look = NodePath("../../../../Player")
+
 [node name="Camera" parent="." unique_id=672466676 node_paths=PackedStringArray("player") instance=ExtResource("3_2dny5")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 57.36074, 23.484562, 0)
 player = NodePath("../Player")
@@ -2230,70 +2362,11 @@ script = ExtResource("5_0qt43")
 dialogue = ExtResource("40_lj7pv")
 metadata/_custom_type_script = "uid://c1bj0q5evhiei"
 
-[node name="Gallinero" type="Node3D" parent="." unique_id=1900621518]
-
-[node name="casa1" parent="Gallinero" unique_id=1855598456 instance=ExtResource("49_eoksa")]
-transform = Transform3D(0.802323, 0, 0.5968902, 0, 1, 0, -0.5968902, 0, 0.802323, 78.461426, 9.271669, -101.994896)
-
-[node name="casa2" parent="Gallinero" unique_id=387203776 instance=ExtResource("49_eoksa")]
-transform = Transform3D(0.802323, 0, 0.5968902, 0, 1, 0, -0.5968902, 0, 0.802323, 36.535034, 9.271669, -103.71156)
-
-[node name="casa3" parent="Gallinero" unique_id=607146466 instance=ExtResource("49_eoksa")]
-transform = Transform3D(-0.62049794, 0, -0.7842082, 0, 1, 0, 0.7842082, 0, -0.62049794, 95.43001, 9.271669, -74.33792)
-
-[node name="casa4" parent="Gallinero" unique_id=152223478 instance=ExtResource("49_eoksa")]
-transform = Transform3D(-0.62049794, 0, -0.7842082, 0, 1, 0, 0.7842082, 0, -0.62049794, 56.80506, 9.271666, -76.10249)
-
-[node name="casa5" parent="Gallinero" unique_id=1165243832 instance=ExtResource("50_am6fb")]
-transform = Transform3D(0.976723, 0, -0.21450464, 0, 1, 0, 0.21450464, 0, 0.976723, 91.17374, 12.165235, -112.65998)
-
-[node name="casa6" parent="Gallinero" unique_id=1638330651 instance=ExtResource("50_am6fb")]
-transform = Transform3D(0.93028986, 0, -0.36682516, 0, 1, 0, 0.36682516, 0, 0.93028986, 47.129944, 11.662826, -109.1666)
-
-[node name="casa7" parent="Gallinero" unique_id=1112259660 instance=ExtResource("50_am6fb")]
-transform = Transform3D(-0.9958577, 0, 0.09092471, 0, 1, 0, -0.09092471, 0, -0.9958577, 83.199554, 11.662826, -60.558735)
-
-[node name="casa8" parent="Gallinero" unique_id=96919732 instance=ExtResource("50_am6fb")]
-transform = Transform3D(-0.98906726, 0, -0.14746508, 0, 1, 0, 0.14746508, 0, -0.98906726, 45.147594, 11.662826, -57.052494)
-
-[node name="comedero" parent="Gallinero" unique_id=829343922 instance=ExtResource("51_p8dxg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107.36486, 4.979435, -113.9834)
-
-[node name="comedero2" parent="Gallinero" unique_id=868902536 instance=ExtResource("51_p8dxg")]
-transform = Transform3D(0.10370833, 0, -0.99460775, 0, 1, 0, 0.99460775, 0, 0.10370833, 91.33082, 4.979435, -124.815605)
-
-[node name="valla" parent="Gallinero" unique_id=1482835204 instance=ExtResource("52_ey753")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110.92755, 7.401634, -108.339874)
-
-[node name="valla2" parent="Gallinero" unique_id=925478129 instance=ExtResource("52_ey753")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110.92755, 7.401634, -70.49298)
-
-[node name="valla3" parent="Gallinero" unique_id=1786465596 instance=ExtResource("52_ey753")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 92.776955, 7.401634, -48.37149)
-
-[node name="valla4" parent="Gallinero" unique_id=2002408132 instance=ExtResource("52_ey753")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 54.833878, 7.401634, -48.37149)
-
-[node name="valla5" parent="Gallinero" unique_id=1046130686 instance=ExtResource("52_ey753")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -8.323509, 7.401634, -68.492134)
-
-[node name="valla6" parent="Gallinero" unique_id=1550098740 instance=ExtResource("52_ey753")]
-transform = Transform3D(-0.76665103, 0, 0.642064, 0, 1, 0, -0.642064, 0, -0.76665103, 6.862299, 7.401634, -112.86694)
-
-[node name="vallachica" parent="Gallinero" unique_id=31492457 instance=ExtResource("53_f8vev")]
-transform = Transform3D(0.93789095, 0, -0.3469302, 0, 1, 0, 0.3469302, 0, 0.93789095, -7.856037, 7.3132467, -90.2087)
-
-[node name="Cube_038" parent="Gallinero/vallachica" index="0" unique_id=491856561]
-transform = Transform3D(0, 2.9802322e-08, 0.5043548, -3.2969782, 3.2294487e-08, -1.7918281e-15, -1.9651522e-07, -0.5418116, 0, 0, 0, 0)
-
-[node name="Puente" parent="Gallinero" unique_id=544929701 instance=ExtResource("54_am6fb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -162.30383, 10.196686, 30.684523)
-
 [editable path="Environment/garden_scene"]
 [editable path="Environment/CropsZone/PumpkinPuzzleTrigger/StaticBody3D/calabazas(shellgame)"]
 [editable path="Environment/CropsZone/PumpkinPuzzleTrigger/StaticBody3D/calabazas(shellgame)2"]
 [editable path="Environment/CropsZone/PumpkinPuzzleTrigger/StaticBody3D/calabazas(shellgame)3"]
 [editable path="Environment/NPCs/Lucy/BehaviorTree"]
 [editable path="Environment/NPCs/Jorge/BehaviorTree"]
+[editable path="Environment/ChickenCoopZone/Gallinero/vallachica"]
 [editable path="InfoPanel/info_panel"]
-[editable path="Gallinero/vallachica"]

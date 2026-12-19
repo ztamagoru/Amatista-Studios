@@ -11,9 +11,9 @@ class_name LeafIsNavTargetNear
 @onready var npc : NPC3D = owner.get_parent() as NPC3D
 
 func step() -> Result:
-	if npc.global_position.distance_to(npc.nav_agent.target_position) < npc.velocity.length() * get_physics_process_delta_time():
-		npc.global_position = npc.nav_agent.target_position
+	if npc.nav_agent.is_navigation_finished():
 		npc.velocity = Vector3.ZERO
+		npc.nav_agent.velocity = Vector3.ZERO
 		return Result.SUCCESS
 	
 	return Result.FAILURE

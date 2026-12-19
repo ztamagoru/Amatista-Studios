@@ -14,6 +14,9 @@ class_name LeafLookAt
 # --
 
 func step() -> Result:
+	npc.nav_agent.velocity = Vector3.ZERO
+	npc.velocity = Vector3.ZERO
+	
 	var direction = (
 		npc.target_look.global_position - npc.global_position
 	).normalized()

@@ -9,6 +9,5 @@ class_name LeafIsPlayerInsideArea3D
 
 func step() -> Result:
 	for body in npc.target_detection_area.get_overlapping_bodies():
-		if body == Globals.player:
-			return Result.SUCCESS
+		if body is Player: return Result.SUCCESS
 	return Result.FAILURE

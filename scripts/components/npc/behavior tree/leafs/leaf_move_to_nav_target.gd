@@ -11,11 +11,10 @@ class_name LeafMoveToNavTarget
 @onready var npc : NPC3D = owner.get_parent() as NPC3D
 
 func step() -> Result:
-	var direction = (
-		npc.nav_agent.get_next_path_position() - npc.global_position
-	).normalized()
+	var next_position = npc.nav_agent.get_next_path_position()
+	var direction = (next_position - npc.global_position).normalized()
 	
-	npc.velocity = npc.speed * direction
+	var desired_velocity = npc.speed * direction
 	
 	var current_rotation = npc.global_transform.basis.get_rotation_quaternion()
 	var target_rotation = npc.basis.looking_at(direction, Vector3.UP).get_rotation_quaternion()
@@ -23,10 +22,10 @@ func step() -> Result:
 	
 	npc.global_transform.basis = Basis(new_rotation)
 	
-	if npc.global_position.distance_to(npc.nav_agent.target_position) < npc.velocity.length() * get_physics_process_delta_time():
-		npc.global_position = npc.nav_agent.target_position
-		npc.velocity = Vector3.ZERO
+	if npc.nav_agent.is_navigation_finished():
+		npc.nav_agent.velocity = Vector3.ZERO
 		return Result.SUCCESS
 	
-	npc.move_and_slide()
+	npc.nav_agent.velocity = desired_velocity
+	
 	return Result.RUNNING
