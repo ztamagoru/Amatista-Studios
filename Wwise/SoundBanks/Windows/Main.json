@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{B2AB37D9-0287-4B83-B475-5B48B6C26BCF}",
     "Language": "SFX",
-    "Hash": "{1B25C13B-2884-C1BB-DF93-7A6276131054}",
+    "Hash": "{93E29F9F-3A4F-06B1-AB39-2EAC45799E00}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -22,6 +22,14 @@
       "Location": "Memory",
       "ShortName": "footsteps-wood.wav",
       "CachePath": "C5/{C5FD9B5E-0862-B6B3-BB6D-3D6C6FF96153}.wem"
+     },
+     {
+      "Id": "57446833",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Bajo 82bpm.wav",
+      "CachePath": "3F/{3F0B22C5-AE24-1F5A-23FD-60AB3D868D0F}.wem"
      },
      {
       "Id": "78032548",
@@ -170,6 +178,14 @@
       "CachePath": "B6/{B66FD0BB-6D93-4803-91F3-C6AD28EE0D03}.wem"
      },
      {
+      "Id": "324294969",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Zona 2 entorno Melodia 1 90 bpm.wav",
+      "CachePath": "56/{56E20FE3-2EB0-85BC-D968-7B1C16FD1BD7}.wem"
+     },
+     {
       "Id": "353595088",
       "Language": "SFX",
       "Streaming": "false",
@@ -258,6 +274,14 @@
       "CachePath": "6C/{6C135D46-D2CA-C5EC-B911-E463300CF256}.wem"
      },
      {
+      "Id": "571634311",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Zona 2 entorno Melodia 2 90 bpm.wav",
+      "CachePath": "85/{857E89D3-EAD3-A321-0072-D58EB4193B4C}.wem"
+     },
+     {
       "Id": "624090607",
       "Language": "SFX",
       "Streaming": "false",
@@ -338,12 +362,28 @@
       "CachePath": "45/{45FED548-841D-31C8-58A3-90D9961442D2}.wem"
      },
      {
+      "Id": "890548172",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Percucion 1 82bpm.wav",
+      "CachePath": "85/{85E66B27-D720-C655-1BAA-1107CF10CA61}.wem"
+     },
+     {
       "Id": "895315454",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Zona 2 Percusion 90 bpm.wav",
       "CachePath": "7B/{7BCA9FD2-6859-3FC8-231D-4DAA46D134E0}.wem"
+     },
+     {
+      "Id": "912259476",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Percucion 2 82bpm.wav",
+      "CachePath": "1B/{1B5CAEDE-520D-49F3-8D91-A48EAB4BF525}.wem"
      },
      {
       "Id": "967699816",
@@ -384,6 +424,14 @@
       "Location": "Memory",
       "ShortName": "Bajo 1 bpm 85 menu.wav",
       "CachePath": "A2/{A284910A-B178-FA39-1655-BDD7E28EED5A}.wem"
+     },
+     {
+      "Id": "1057714445",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Zona 2 entorno Percusion 90 bpm.wav",
+      "CachePath": "81/{813FAFAF-923B-052C-D316-930FEC7BBD5B}.wem"
      }
     ],
     "Plugins": {
@@ -795,9 +843,9 @@
       ]
      },
      {
-      "Id": "3025897706",
-      "Name": "Play_Birds",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_Birds",
+      "Id": "278617630",
+      "Name": "Play_Ambience",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience\\Play_Ambience",
       "GUID": "{F631C07B-4151-4C39-A72B-E6A666C84331}",
       "DurationType": "Infinite",
       "MediaRefs": [
@@ -844,6 +892,9 @@
         },
         "MediaRefs": [
          {
+          "Id": "57446833"
+         },
+         {
           "Id": "405405491"
          },
          {
@@ -851,6 +902,12 @@
          },
          {
           "Id": "854920791"
+         },
+         {
+          "Id": "890548172"
+         },
+         {
+          "Id": "912259476"
          }
         ]
        },
@@ -927,7 +984,7 @@
         "SwitchValue": {
          "GroupType": "Switch",
          "GroupId": "2963455281",
-         "Id": "1941802987",
+         "Id": "634771247",
          "GUID": "{91BD4907-141F-416E-8350-273A670ED83A}"
         },
         "MediaRefs": [
@@ -942,6 +999,25 @@
          },
          {
           "Id": "895315454"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2963455281",
+         "Id": "2396170625",
+         "GUID": "{F28A9C89-7E83-4744-B67C-11422DB634C4}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "324294969"
+         },
+         {
+          "Id": "571634311"
+         },
+         {
+          "Id": "1057714445"
          }
         ]
        }
@@ -975,6 +1051,16 @@
         "Id": "126474508"
        }
       ]
+     },
+     {
+      "Id": "2477713992",
+      "Name": "Stop_Ambience",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience\\Stop_Ambience",
+      "GUID": "{B7EB1E0F-EBBC-48C1-807F-668CE27621DB}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
      },
      {
       "Id": "2837384057",
@@ -1069,16 +1155,22 @@
         "GUID": "{457D258B-C56F-475A-9C7A-0A95AA50B896}"
        },
        {
+        "Id": "634771247",
+        "Name": "Mushroom_city",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Mushroom_city",
+        "GUID": "{91BD4907-141F-416E-8350-273A670ED83A}"
+       },
+       {
         "Id": "1660104240",
         "Name": "Puzzle_pumpkin",
         "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Puzzle_pumpkin",
         "GUID": "{198ED24F-3AB6-40D3-A295-C39D809EDBBF}"
        },
        {
-        "Id": "1941802987",
-        "Name": "Mushroom",
-        "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Mushroom",
-        "GUID": "{91BD4907-141F-416E-8350-273A670ED83A}"
+        "Id": "2396170625",
+        "Name": "Mushroom_enviroment",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Mushroom_enviroment",
+        "GUID": "{F28A9C89-7E83-4744-B67C-11422DB634C4}"
        },
        {
         "Id": "2607556080",
@@ -1147,6 +1239,6 @@
     ]
    }
   ],
-  "FileHash": "{AF4382ED-83FD-5E8A-2959-0CDB744186C2}"
+  "FileHash": "{39A7B08E-DFFA-1673-F340-F9E54644C5AF}"
  }
 }

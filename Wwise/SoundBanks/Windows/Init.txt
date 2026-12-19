@@ -1,7 +1,12 @@
 State Group	ID	Name			Wwise Object Path	Notes
+	1992488372	State_Music			\Default Work Unit\State_Music	
 	3092587493	Pause			\Default Work Unit\Pause	
 
 State	ID	Name	State Group			Notes
+	58138747	Active	State_Music			
+	748895195	None	State_Music			
+	1160234136	Normal	State_Music			
+	3753286132	Calm	State_Music			
 	748895195	None	Pause			
 	3537680115	Pause_on	Pause			
 	3967028551	Pause_off	Pause			
