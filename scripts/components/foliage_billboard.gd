@@ -1,30 +1,42 @@
+@tool
 extends MeshInstance3D
 class_name FoliageBillboard
 
 # --
 
-@export var rotation_speed : float = 2.5
-@export_range(0.0, 180.0) var max_angle : float = 20.0
+enum GrassType {
+	TYPE_01,
+	TYPE_02,
+	TYPE_03,
+}
 
 # --
 
-@onready var camera : Camera3D = get_viewport().get_camera_3d()
+@export var grass_type : GrassType = GrassType.TYPE_01:
+	set(value):
+		grass_type = value
+		generate_grass()
+
+var grass_01 = load("res://assets/models/levels/ambient/grass_01.png")
+var grass_02 = load("res://assets/models/levels/ambient/grass_02.png")
+var grass_03 = load("res://assets/models/levels/ambient/grass_03.png")
 
 # --
 
-func _process(delta: float) -> void:
-	var direction : Vector3 = camera.global_position - self.global_position
-	direction.y = 0.0
+func _ready() -> void:
+	generate_grass()
+
+func generate_grass() -> void:
+	if not is_node_ready(): return
 	
-	if direction.length_squared() == 0.0: return
+	var textures = [grass_01, grass_02, grass_03]
+	var texture = textures[grass_type]
 	
-	var target_angle : float = atan2(direction.x, direction.z)
-	var angle_difference : float = wrapf(target_angle - self.global_rotation.y, -PI, PI)
-	var clamped_difference : float = clamp(angle_difference, deg_to_rad(-max_angle), deg_to_rad(max_angle))
-	var target_rotation : float = self.global_rotation.y + clamped_difference
+	var quad : QuadMesh = QuadMesh.new()
+	quad.size = Vector2(1.0,1.0)
 	
-	global_rotation.y = lerp_angle(
-		global_rotation.y,
-		target_rotation,
-		rotation_speed * delta
-	)
+	var material : StandardMaterial3D = StandardMaterial3D.new()
+	material.albedo_texture = texture
+	material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	material.billboard_mode = BaseMaterial3D.BILLBOARD_ENABLED
