@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{9CD2BA2F-E77A-C07F-B2B8-24B7184D7380}",
+    "Hash": "{C7EF6874-0AC9-5D1D-6119-3946B7BBBBD0}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -136,6 +136,38 @@
     ],
     "StateGroups": [
      {
+      "Id": "1992488372",
+      "Name": "State_Music",
+      "ObjectPath": "\\States\\Default Work Unit\\State_Music",
+      "GUID": "{84240F3B-A8D9-41CF-A0F2-0C00A85AA2F2}",
+      "States": [
+       {
+        "Id": "58138747",
+        "Name": "Active",
+        "ObjectPath": "\\States\\Default Work Unit\\State_Music\\Active",
+        "GUID": "{C648FD97-2821-4D64-8E5F-F25739D11B37}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\State_Music\\None",
+        "GUID": "{355B9FC2-2954-4E06-962A-57F56357FB21}"
+       },
+       {
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\State_Music\\Normal",
+        "GUID": "{131F0854-E738-4855-A6CF-67B32BFB5F31}"
+       },
+       {
+        "Id": "3753286132",
+        "Name": "Calm",
+        "ObjectPath": "\\States\\Default Work Unit\\State_Music\\Calm",
+        "GUID": "{5E80913C-C60C-4AB4-833F-6263E1696D5D}"
+       }
+      ]
+     },
+     {
       "Id": "3092587493",
       "Name": "Pause",
       "ObjectPath": "\\States\\Default Work Unit\\Pause",
@@ -176,16 +208,22 @@
         "GUID": "{457D258B-C56F-475A-9C7A-0A95AA50B896}"
        },
        {
+        "Id": "634771247",
+        "Name": "Mushroom_city",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Mushroom_city",
+        "GUID": "{91BD4907-141F-416E-8350-273A670ED83A}"
+       },
+       {
         "Id": "1660104240",
         "Name": "Puzzle_pumpkin",
         "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Puzzle_pumpkin",
         "GUID": "{198ED24F-3AB6-40D3-A295-C39D809EDBBF}"
        },
        {
-        "Id": "1941802987",
-        "Name": "Mushroom",
-        "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Mushroom",
-        "GUID": "{91BD4907-141F-416E-8350-273A670ED83A}"
+        "Id": "2396170625",
+        "Name": "Mushroom_enviroment",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Mushroom_enviroment",
+        "GUID": "{F28A9C89-7E83-4744-B67C-11422DB634C4}"
        },
        {
         "Id": "2607556080",
@@ -198,6 +236,44 @@
         "Name": "Tutorial",
         "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Tutorial",
         "GUID": "{D5A4ECF7-16C7-43CE-8C37-8E8777694837}"
+       }
+      ]
+     },
+     {
+      "Id": "3769747503",
+      "Name": "Notes_Simon_Say",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say",
+      "GUID": "{AB4550CF-D45F-41A2-BE5E-82BE070E0EEA}",
+      "Switches": [
+       {
+        "Id": "544238365",
+        "Name": "Sol",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Sol",
+        "GUID": "{C092655D-DC8D-4656-A81F-3EE3EE5ED42E}"
+       },
+       {
+        "Id": "1584861549",
+        "Name": "Si",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Si",
+        "GUID": "{804E8953-578D-45C6-957E-3A75EB75D3F7}"
+       },
+       {
+        "Id": "1685527071",
+        "Name": "Mi",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Mi",
+        "GUID": "{FEC08C76-6EC1-45A7-9EEF-74BAAC634113}"
+       },
+       {
+        "Id": "1702304872",
+        "Name": "La",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\La",
+        "GUID": "{1541A354-52B1-4496-BC79-272AAE83B496}"
+       },
+       {
+        "Id": "1836525774",
+        "Name": "Do",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Do",
+        "GUID": "{5989D93D-A06A-44CB-B3E2-4A34F75B62B1}"
        }
       ]
      },
@@ -731,6 +807,6 @@
     ]
    }
   ],
-  "FileHash": "{EA87C1D5-C842-EA29-B91D-329FA6B2A762}"
+  "FileHash": "{A2BE14E3-F252-C8C9-B6A8-1BFB6422A1CA}"
  }
 }

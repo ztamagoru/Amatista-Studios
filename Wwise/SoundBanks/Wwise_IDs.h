@@ -27,10 +27,11 @@ namespace AK
         static const AkUniqueID OPEN_DIARY = 1351238925U;
         static const AkUniqueID PAGES_TURN = 1666598327U;
         static const AkUniqueID PICK_UP = 467838998U;
-        static const AkUniqueID PLAY_BIRDS = 3025897706U;
+        static const AkUniqueID PLAY_AMBIENCE = 278617630U;
         static const AkUniqueID PLAY_MUSIC = 2932040671U;
         static const AkUniqueID PLAY_MUSIC_PUZZLE = 2649777630U;
         static const AkUniqueID SHOOT = 3038207054U;
+        static const AkUniqueID STOP_AMBIENCE = 2477713992U;
         static const AkUniqueID STOP_MUSIC = 2837384057U;
     } // namespace EVENTS
 
@@ -47,6 +48,19 @@ namespace AK
                 static const AkUniqueID PAUSE_ON = 3537680115U;
             } // namespace STATE
         } // namespace PAUSE
+
+        namespace STATE_MUSIC
+        {
+            static const AkUniqueID GROUP = 1992488372U;
+
+            namespace STATE
+            {
+                static const AkUniqueID ACTIVE = 58138747U;
+                static const AkUniqueID CALM = 3753286132U;
+                static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID NORMAL = 1160234136U;
+            } // namespace STATE
+        } // namespace STATE_MUSIC
 
     } // namespace STATES
 
@@ -68,6 +82,20 @@ namespace AK
             } // namespace SWITCH
         } // namespace MATERIAL
 
+        namespace NOTES_SIMON_SAY
+        {
+            static const AkUniqueID GROUP = 3769747503U;
+
+            namespace SWITCH
+            {
+                static const AkUniqueID DO = 1836525774U;
+                static const AkUniqueID LA = 1702304872U;
+                static const AkUniqueID MI = 1685527071U;
+                static const AkUniqueID SI = 1584861549U;
+                static const AkUniqueID SOL = 544238365U;
+            } // namespace SWITCH
+        } // namespace NOTES_SIMON_SAY
+
         namespace SWITCH_MUSIC
         {
             static const AkUniqueID GROUP = 2963455281U;
@@ -76,7 +104,8 @@ namespace AK
             {
                 static const AkUniqueID GARDEN = 278887670U;
                 static const AkUniqueID MENU = 2607556080U;
-                static const AkUniqueID MUSHROOM = 1941802987U;
+                static const AkUniqueID MUSHROOM_CITY = 634771247U;
+                static const AkUniqueID MUSHROOM_ENVIROMENT = 2396170625U;
                 static const AkUniqueID PUZZLE_PUMPKIN = 1660104240U;
                 static const AkUniqueID TUTORIAL = 3762955427U;
             } // namespace SWITCH

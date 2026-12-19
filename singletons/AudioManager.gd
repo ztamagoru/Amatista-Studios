@@ -39,11 +39,11 @@ func set_value(value_name : String, value : float) -> void:
 func on_footstep(surface: String) -> void:
 	if _audio_ready == null:
 		return
-	print("FOOTSTEP -> Superficie: ", surface)
+	#print("FOOTSTEP -> Superficie: ", surface)
 	Wwise.set_switch("Material", surface, self)
-	print("FOOTSTEP -> Switch enviado: Material / ", surface)
+	#print("FOOTSTEP -> Switch enviado: Material / ", surface)
 	Wwise.post_event("Footstep", self)
-	print("FOOTSTEP -> Evento enviado: Footstep")
+	#print("FOOTSTEP -> Evento enviado: Footstep")
 
 func on_shoot() -> void:
 	if _audio_ready == null:
@@ -116,7 +116,8 @@ const music_switchs := {
 	"tutorial": "Tutorial",
 	"garden": "Garden",
 	"puzzle_pumpkin": "Puzzle_pumpkin",
-	"mushroom": "Mushroom",
+	"mushroom_city": "Mushroom_city",
+	"mushroom": "Mushroom_enviroment",
 }
 
 var _music_playing := false
@@ -163,7 +164,13 @@ func unpaused():
 	#Wwise.set_state("Transition", "Normal_Volume")
 	#print("Transicion desactivada")
 
+#--------------------------------Ambience---------------------------------------
 func birds() -> void:
 	if _audio_ready == null:
 		return
-	Wwise.post_event("Play_Birds", self)
+	Wwise.post_event("Play_Ambience", self)
+
+func stop_ambience(_fade_ms: int = 1000) -> void:
+	Wwise.post_event("Stop_Ambience", self)
+	#_music_playing = false
+	#_current_music = ""
