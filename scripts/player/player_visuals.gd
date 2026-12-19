@@ -65,4 +65,6 @@ func detect_surface() -> String:
 		return "Mold"
 	if collider.is_in_group("Puddle"):
 		return "Puddle"
+	if collider.is_in_group("Rock"):
+		return "Rock"
 	return "Grass"
