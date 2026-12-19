@@ -28,7 +28,7 @@ Espantapájaro: Hasta algunos se visten raro y me dan risa.
 
 ~ veggie_hint
 Espantapájaro: Así que… [wait=0.5] buscas algo.
-Intenta mover su cuello hacia atrás, pero no lo logra.
+[i]Mmm... No parece poder mover el cuello hacia atrás.[/i]
 Espantapájaro: No me puedo dar la vuelta, pero aquí cerca hay unos... [wait=0.5] vegetales bastante traviesos. Quizá ellos lo tengan.
 Espantapájaro: Pero ten cuidado, no son de fiar.
 do report_event()

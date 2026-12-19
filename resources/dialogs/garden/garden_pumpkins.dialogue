@@ -1,8 +1,8 @@
 ~ completed
-Los zapallos dejaron de reírse.
-No les gustó que recuperes el anillo.
+[i]Los zapallos dejaron de reírse.[/i]
+[i]Creo que no les gustó que recupere el anillo.[/i]
 => END
 
 ~ exited
-Los zapallos se ríen de ti.
+[i]Los zapallos se están riendo.[/i]
 => END
