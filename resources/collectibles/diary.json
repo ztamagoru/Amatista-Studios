@@ -31,6 +31,46 @@
 			"title": "Roedor semiacuático de la Patagonia",
 			"description": "Famosos constructores de diques con ramas y barro. Donde allí crecen floresillas! (Pero este es muy vago..) Fan #1 de las flores, las protege de la enfermedad del bosque, aunque se duerma en el intento",
 			"fun_fact": "Datito: ¡Sus dientes nunca dejan de crecer!" 
+		},
+		{
+			"id": "duende_pepe",
+			"name": "Duende",
+			"species": "Laftrache",
+			"title": "Criatura del folclore",
+			"description": "Famosos por ser muy protectores de su hogar.\nSer tan protectores los puso en problemas... hay que ayudarlos a ceder un poco.",
+			"fun_fact": "Datito: Su nombre significa \"gente pequeña\" en mapudungun." 
+		},
+		{
+			"id": "chinchillon",
+			"name": "Chinchillón",
+			"species": "Roedor de las montañas y volcanes",
+			"title": "",
+			"description": "Un valiente animal que aunque viva en condiciones complicadas, se las arregla para seguir tomando sol",
+			"fun_fact": "Datito: ¡Tiene un silbido secreto que usa como alarma para avisar si ve un depredador! (por eso es tan buen alcalde)" 
+		},
+		{
+			"id": "milo",
+			"name": "Gato Montés",
+			"species": "Felino Silvestre",
+			"title": "",
+			"description": "Es un gatito ágil, trepador y aventurero.\n(Aunque este no)\n¡Ayúdalo a volver a ponerse en forma jugando su juego favorito!",
+			"fun_fact": "Datito: Por más salvajes que sean, no son un peligro para las personas." 
+		},
+		{
+			"id": "armadillo",
+			"name": "Armadillo",
+			"species": "Quirquincho Piche",
+			"title": "",
+			"description": "Es un mamífero prehistórico.\nHacen pgrandes madrigueras y pozos para comer y vivir.\nEsto es gracias a su gran olfato y poderosas garras.",
+			"fun_fact": "Datito: usa su caparazón como una pequeña armadura para sobrevivir en el bosque." 
+		},
+		{
+			"id": "witsi_witsi",
+			"name": "Araña",
+			"species": "Alpaida",
+			"title": "",
+			"description": "Tranquila y paciente, te ayudará rápido antes que te enteres.\n\nConstructores de la Patagonia, siempre un paso arriba nuestro!",
+			"fun_fact": "Datito: La seda que producen es más resistente que el acero." 
 		}
 	],
 	"plants": [
@@ -61,6 +101,27 @@
 			"title": "",
 			"description": "Resiste distintos climas y, al madurar, sus semillas forman una esfera blanca y esponjosa que el viento dispersa.",
 			"fun_fact": "Se dice que... \"Si solplás sus semillas y pedís un deseo, el viento lo llevará hasta hacerse realidad.\"" 
+		},
+		{
+			"id": "hongo",
+			"name": "Hongo",
+			"title": "Los más hermosos del Reino Fungi.",
+			"description": "No son plantas ni animales. Tampoco seres vivos. Pero para nosotros son una eminencia de la naturaleza.",
+			"fun_fact": "Se dice que... \"Son los grandes recicladores del bosque: nada se pierde, ¡todo se transforma!\"" 
+		}
+	],
+	"items": [
+		{
+			"id": "gorro_lana_merino",
+			"name": "Gorro de lana merino",
+			"description": "Una forma fácil de reconocer a un fan de la patagonia... si lleva uno de estos gorros termoreguladores",
+			"fun_fact": "Se dice que... \"Cada hebra de merino lleva el alma de los campos de Neuquén\"" 
+		},
+		{
+			"id": "soga_fibra",
+			"name": "Soga de fibra",
+			"description": "Es firme, cero elástica y se banca el sol, la lluvia y el uso diario sin chistar",
+			"fun_fact": "Se dice que.. \"Es de esas cosas que comprás una vez para salir del paso y te terminan durando toda la vida\"" 
 		}
 	]
 }

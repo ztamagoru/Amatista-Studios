@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cum16yn42bboq"
-path="res://.godot/imported/diary_tab_info.png-ce389e3b544210e170f622207c1ae55f.ctex"
+uid="uid://cmmva77wd37tx"
+path="res://.godot/imported/milo.png-8ddfa9e5959151dfac8b1f1d7165b800.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ui/diary/diary_tab_info.png"
-dest_files=["res://.godot/imported/diary_tab_info.png-ce389e3b544210e170f622207c1ae55f.ctex"]
+source_file="res://assets/ui/diary/drawings/milo.png"
+dest_files=["res://.godot/imported/milo.png-8ddfa9e5959151dfac8b1f1d7165b800.ctex"]
 
 [params]
 

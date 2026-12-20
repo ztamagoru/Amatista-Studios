@@ -11,15 +11,16 @@
 [ext_resource type="Script" uid="uid://tflk3oekoebt" path="res://scripts/ui/diary/tab_manager.gd" id="7_p3eiw"]
 [ext_resource type="Texture2D" uid="uid://n5nwe31v3lg8" path="res://assets/ui/diary/diary_tab_animals.png" id="8_6jtnm"]
 [ext_resource type="Script" uid="uid://curpqdwhe71dy" path="res://scripts/ui/diary/tab.gd" id="9_gev7q"]
-[ext_resource type="Texture2D" uid="uid://cum16yn42bboq" path="res://assets/ui/diary/diary_tab_info.png" id="9_whird"]
 [ext_resource type="Texture2D" uid="uid://c5174prq1yhh4" path="res://assets/ui/diary/diary_page.PNG" id="10_18vdf"]
 [ext_resource type="Texture2D" uid="uid://dwv1h74imq7ay" path="res://assets/ui/diary/diary_lines.PNG" id="11_nywfn"]
 [ext_resource type="Texture2D" uid="uid://ddxy0rg226pmv" path="res://assets/ui/diary/drawings/amancay.png" id="12_kxsei"]
+[ext_resource type="Texture2D" uid="uid://cum16yn42bboq" path="res://assets/ui/diary/diary_tab_item.png" id="12_nxa2a"]
 [ext_resource type="Texture2D" uid="uid://ttilmevk02if" path="res://assets/ui/diary/diary_spiral.PNG" id="12_yb08e"]
 [ext_resource type="FontFile" uid="uid://biu80sh4ufjyk" path="res://assets/fonts/CaveatBrush-Regular.ttf" id="14_p3eiw"]
 [ext_resource type="Script" uid="uid://hkfvogqiniqj" path="res://scripts/ui/diary/entry_manager.gd" id="15_gnhgv"]
 [ext_resource type="Script" uid="uid://dn1c2331x66n4" path="res://scripts/ui/diary/plant_entry.gd" id="16_6jtnm"]
 [ext_resource type="Script" uid="uid://bflk7anrp16tu" path="res://scripts/ui/diary/npc_entry.gd" id="19_whird"]
+[ext_resource type="Script" uid="uid://bpnhqq06vjg23" path="res://scripts/ui/diary/item_entry.gd" id="20_nywfn"]
 [ext_resource type="Texture2D" uid="uid://mxl5xd1rkci2" path="res://assets/ui/diary/diary_notes.PNG" id="21_kxsei"]
 [ext_resource type="Texture2D" uid="uid://dd5firt4lmy81" path="res://assets/ui/diary/diary_buttons.png" id="21_nywfn"]
 
@@ -33,9 +34,9 @@ region = Rect2(353.38638, 278.84082, 207.03677, 109.315216)
 atlas = ExtResource("8_6jtnm")
 region = Rect2(356.92953, 386.90613, 207.03677, 109.315216)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_gnhgv"]
-atlas = ExtResource("9_whird")
-region = Rect2(358.70102, 491.42834, 207.03677, 109.315216)
+[sub_resource type="AtlasTexture" id="AtlasTexture_jvv1v"]
+atlas = ExtResource("12_nxa2a")
+region = Rect2(354.92953, 491.90613, 207.03677, 109.315216)
 
 [sub_resource type="LabelSettings" id="LabelSettings_gev7q"]
 font = ExtResource("14_p3eiw")
@@ -152,7 +153,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("7_p3eiw")
-tabs = [NodePath("PlantTab"), NodePath("NPCTab")]
+tabs = [NodePath("PlantTab"), NodePath("NPCTab"), NodePath("ItemTab")]
 entry_manager = NodePath("../EntryManager")
 
 [node name="PlantTab" type="Button" parent="Tabs" unique_id=1861401583 node_paths=PackedStringArray("entry_template")]
@@ -203,13 +204,12 @@ entry_template = NodePath("../../EntryManager/NPCEntry")
 category = &"npc"
 metadata/_custom_type_script = "uid://curpqdwhe71dy"
 
-[node name="InfoTab" type="Button" parent="Tabs" unique_id=27892547]
-visible = false
+[node name="ItemTab" type="Button" parent="Tabs" unique_id=1564673035 node_paths=PackedStringArray("entry_template")]
 layout_mode = 0
-offset_left = 214.0
-offset_top = 296.0
-offset_right = 421.0
-offset_bottom = 405.0
+offset_left = 384.0
+offset_top = 443.0
+offset_right = 591.0
+offset_bottom = 552.0
 scale = Vector2(0.62, 0.62)
 theme_override_styles/normal = SubResource("StyleBoxEmpty_g4v7s")
 theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_g4v7s")
@@ -222,8 +222,10 @@ theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_g4v7s"
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_g4v7s")
 theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_g4v7s")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_g4v7s")
-icon = SubResource("AtlasTexture_gnhgv")
+icon = SubResource("AtlasTexture_jvv1v")
 script = ExtResource("9_gev7q")
+entry_template = NodePath("../../EntryManager/ItemEntry")
+category = &"items"
 metadata/_custom_type_script = "uid://curpqdwhe71dy"
 
 [node name="PageTexture" type="TextureRect" parent="." unique_id=210228825]
@@ -259,7 +261,7 @@ mouse_filter = 2
 texture = ExtResource("12_yb08e")
 expand_mode = 2
 
-[node name="EntryManager" type="MarginContainer" parent="." unique_id=1907789105 node_paths=PackedStringArray("plant_entry_template", "npc_entry_template", "default_entry", "button_previous_page", "button_next_page")]
+[node name="EntryManager" type="MarginContainer" parent="." unique_id=1907789105 node_paths=PackedStringArray("plant_entry_template", "npc_entry_template", "item_entry_template", "default_entry", "button_previous_page", "button_next_page")]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -274,12 +276,12 @@ theme_override_constants/margin_bottom = 265
 script = ExtResource("15_gnhgv")
 plant_entry_template = NodePath("PlantEntry")
 npc_entry_template = NodePath("NPCEntry")
+item_entry_template = NodePath("ItemEntry")
 default_entry = NodePath("DefaultEntry")
 button_previous_page = NodePath("Buttons/PreviousPageButton")
 button_next_page = NodePath("Buttons/NextPageButton")
 
 [node name="PlantEntry" type="Control" parent="EntryManager" unique_id=1976302706 node_paths=PackedStringArray("name_label", "desc_label", "fun_fact_label", "entry_rect")]
-visible = false
 layout_mode = 2
 mouse_filter = 2
 script = ExtResource("16_6jtnm")
@@ -347,6 +349,7 @@ horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="NPCEntry" type="Control" parent="EntryManager" unique_id=2045591524 node_paths=PackedStringArray("species_label", "title_label", "desc_label", "fun_fact_label", "entry_rect")]
+visible = false
 layout_mode = 2
 mouse_filter = 2
 script = ExtResource("19_whird")
@@ -414,6 +417,74 @@ horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="NPCFunFact" type="Label" parent="EntryManager/NPCEntry/MarginContainer2" unique_id=848400572]
+layout_mode = 2
+size_flags_vertical = 8
+text = "hola"
+label_settings = SubResource("LabelSettings_g4v7s")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ItemEntry" type="Control" parent="EntryManager" unique_id=878846867 node_paths=PackedStringArray("name_label", "desc_label", "fun_fact_label", "entry_rect")]
+visible = false
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("20_nywfn")
+name_label = NodePath("MarginContainer2/VBoxContainer/ItemName")
+desc_label = NodePath("MarginContainer2/VBoxContainer/ItemDescription")
+fun_fact_label = NodePath("MarginContainer2/ItemFunFact")
+entry_rect = NodePath("MarginContainer/ItemEntryTexture")
+
+[node name="MarginContainer" type="MarginContainer" parent="EntryManager/ItemEntry" unique_id=1169848872]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -184.5
+offset_right = 268.06097
+offset_bottom = 184.5
+grow_vertical = 2
+size_flags_horizontal = 0
+theme_override_constants/margin_left = 90
+
+[node name="ItemEntryTexture" type="TextureRect" parent="EntryManager/ItemEntry/MarginContainer" unique_id=942933089]
+layout_mode = 2
+texture = ExtResource("12_kxsei")
+expand_mode = 3
+
+[node name="MarginContainer2" type="MarginContainer" parent="EntryManager/ItemEntry" unique_id=963168448]
+custom_minimum_size = Vector2(400, 0)
+custom_maximum_size = Vector2(400, -1)
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 39
+theme_override_constants/margin_bottom = 27
+
+[node name="VBoxContainer" type="VBoxContainer" parent="EntryManager/ItemEntry/MarginContainer2" unique_id=226303461]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="ItemName" type="Label" parent="EntryManager/ItemEntry/MarginContainer2/VBoxContainer" unique_id=1753106461]
+layout_mode = 2
+text = "titulo"
+label_settings = SubResource("LabelSettings_gev7q")
+horizontal_alignment = 1
+
+[node name="ItemDescription" type="Label" parent="EntryManager/ItemEntry/MarginContainer2/VBoxContainer" unique_id=136389529]
+layout_mode = 2
+text = "subtitulo"
+label_settings = SubResource("LabelSettings_gnhgv")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ItemFunFact" type="Label" parent="EntryManager/ItemEntry/MarginContainer2" unique_id=629456070]
 layout_mode = 2
 size_flags_vertical = 8
 text = "hola"

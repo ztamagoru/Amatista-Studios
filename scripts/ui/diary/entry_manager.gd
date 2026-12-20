@@ -4,6 +4,7 @@ extends Control
 
 @export var plant_entry_template : Control
 @export var npc_entry_template : Control
+@export var item_entry_template : Control
 @export var default_entry : Control
 
 @export_group("Pages Buttons", "button_")
@@ -41,12 +42,16 @@ func update_entry():
 	elif current_cat == &"plants":
 		plant_entry_template.visible = true
 		plant_entry_template.update_entry(index)
+	elif current_cat == &"items":
+		item_entry_template.visible = true
+		item_entry_template.update_entry(index)
 
 # --
 
 func _show_default_entry() -> void:
 	plant_entry_template.visible = false
 	npc_entry_template.visible = false
+	item_entry_template.visible = false
 	default_entry.visible = true
 	
 	button_previous_page.visible = false
