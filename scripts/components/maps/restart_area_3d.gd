@@ -1,5 +1,5 @@
 extends Area3D
-class_name Restartarea3D
+class_name RestartArea3D
 
 # --
 
@@ -37,7 +37,7 @@ func _restart_player(player : Player) -> void:
 	await tween.finished
 	
 	player.global_position = restart_position.global_position
-	player.global_rotation = restart_position.global_rotation
+	#player.global_rotation = restart_position.global_rotation
 	player.velocity = Vector3.ZERO
 	
 	tween = create_tween()
