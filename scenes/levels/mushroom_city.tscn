@@ -40,6 +40,9 @@
 [ext_resource type="PackedScene" uid="uid://c6ewwenso8rw5" path="res://assets/models/levels/mushroom city/Enviroment/Piso_Test.glb" id="24_wcndy"]
 [ext_resource type="PackedScene" uid="uid://dcjdlndq8kqfs" path="res://scenes/components/puzzles/mushroom city/chest.tscn" id="29_jxnx2"]
 [ext_resource type="PackedScene" uid="uid://dshqciga2ngef" path="res://assets/models/levels/garden/New_Ambient/22.blend" id="32_swlaq"]
+[ext_resource type="PackedScene" uid="uid://bt4w2sivktwil" path="res://assets/models/levels/mushroom city/Enviroment/hongos/hongo amarillo.blend" id="41_skytt"]
+[ext_resource type="PackedScene" uid="uid://boener7krjvsi" path="res://assets/models/levels/mushroom city/Enviroment/hongos/hongoblanco.blend" id="42_7hoo1"]
+[ext_resource type="PackedScene" uid="uid://dn01oeawjs8jr" path="res://assets/models/levels/mushroom city/Enviroment/hongos/hongomarron.blend" id="43_sy6eb"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_v6nkf"]
 sky_top_color = Color(0.055368565, 0.46664757, 0.75038546, 1)
@@ -1605,6 +1608,390 @@ shape = SubResource("BoxShape3D_heay6")
 
 [node name="Mushroom1" parent="." unique_id=1917326129 instance=ExtResource("24_pi4pk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.33515, -3.9466515, 12.63698)
+
+[node name="Hongos amarillos" type="Node3D" parent="." unique_id=273388565]
+
+[node name="hongo amarillo" parent="Hongos amarillos" unique_id=1767072721 instance=ExtResource("41_skytt")]
+transform = Transform3D(0.666237, 0, 0.7457401, 0, 1, 0, -0.7457401, 0, 0.666237, 94.221115, 1.1123042, 89.37651)
+
+[node name="hongo amarillo2" parent="Hongos amarillos" unique_id=1093626107 instance=ExtResource("41_skytt")]
+transform = Transform3D(0.11665121, 0, 0.99317294, 0, 1, 0, -0.99317294, 0, 0.11665121, -21.690733, 0.5583646, 90.47861)
+
+[node name="hongo amarillo3" parent="Hongos amarillos" unique_id=1370676924 instance=ExtResource("41_skytt")]
+transform = Transform3D(0.7677687, 0, 0.6407272, 0, 1, 0, -0.6407272, 0, 0.7677687, -125.960884, -2.72895, 199.16568)
+
+[node name="hongo amarillo4" parent="Hongos amarillos" unique_id=93329884 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.74618596, 0, 0.66573775, 0, 1, 0, -0.66573775, 0, -0.74618596, -101.67762, -1.7442248, 199.16568)
+
+[node name="hongo amarillo5" parent="Hongos amarillos" unique_id=1625689161 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.74618596, 0, 0.66573775, 0, 1, 0, -0.66573775, 0, -0.74618596, -99.157524, -2.5217915, 85.680695)
+
+[node name="hongo amarillo6" parent="Hongos amarillos" unique_id=183847909 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.9802989, 0, -0.19752029, 0, 1, 0, 0.19752029, 0, -0.9802989, -16.88525, 0.06204319, 216.29572)
+
+[node name="hongo amarillo7" parent="Hongos amarillos" unique_id=957081662 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.2505659, 0, 0.9680996, 0, 1, 0, -0.9680996, 0, -0.2505659, 135.14172, -2.934174, -137.04327)
+
+[node name="hongo amarillo8" parent="Hongos amarillos" unique_id=1326814736 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.36169317, 0, 1.1179458, 0, 1.175, 0, -1.1179458, 0, -0.36169317, -18.854359, 0.60317016, -233.89818)
+
+[node name="hongo amarillo9" parent="Hongos amarillos" unique_id=1572969392 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.8629464, 0, 0.5052954, 0, 1, 0, -0.5052954, 0, -0.8629464, -155.00708, -4.676763, -134.95259)
+
+[node name="hongo amarillo10" parent="Hongos amarillos" unique_id=1332964038 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.9880731, 0, 0.15398484, 0, 1, 0, -0.15398484, 0, -0.9880731, -200.92468, -0.2175014, -67.29721)
+
+[node name="hongo amarillo11" parent="Hongos amarillos" unique_id=1244143466 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.96305907, 0, -0.26929033, 0, 1, 0, 0.26929033, 0, -0.96305907, -200.69492, -2.5610547, 146.97295)
+
+[node name="hongo amarillo12" parent="Hongos amarillos" unique_id=685694491 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.67416954, 0, -0.73857653, 0, 1, 0, 0.73857653, 0, -0.67416954, -201.76184, -2.2702074, 150.94841)
+
+[node name="hongo amarillo13" parent="Hongos amarillos" unique_id=1294878997 instance=ExtResource("41_skytt")]
+transform = Transform3D(0.25834563, 0, 0.96605253, 0, 1, 0, -0.96605253, 0, 0.25834563, 106.650276, -0.3339547, 223.41924)
+
+[node name="hongo amarillo14" parent="Hongos amarillos" unique_id=383062486 instance=ExtResource("41_skytt")]
+transform = Transform3D(0.9323324, 0, 0.3616024, 0, 1, 0, -0.3616024, 0, 0.9323324, 166.58577, 2.870074, 116.28493)
+
+[node name="hongo amarillo15" parent="Hongos amarillos" unique_id=1394397617 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.75757277, 0, 3.299373, 0, 3.385229, 0, -3.299373, 0, -0.75757277, -100.24681, 4.314974, -258.1326)
+
+[node name="hongo amarillo16" parent="Hongos amarillos" unique_id=661361724 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.8948429, 0, -0.4463811, 0, 1, 0, 0.4463811, 0, -0.8948429, -196.0469, -2.4856672, 147.82579)
+
+[node name="hongo amarillo17" parent="Hongos amarillos" unique_id=1247718221 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.5224986, 0, -0.85264003, 0, 1, 0, 0.85264003, 0, -0.5224986, -196.34357, -2.1756983, 151.93123)
+
+[node name="hongo amarillo18" parent="Hongos amarillos" unique_id=1773275208 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.80205977, 0, 0.59724367, 0, 1, 0, -0.59724367, 0, -0.80205977, -167.25099, -2.4468694, -59.016354)
+
+[node name="hongo amarillo19" parent="Hongos amarillos" unique_id=686214013 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.9966594, 0, 0.081668675, 0, 1, 0, -0.081668675, 0, -0.9966594, -171.04878, -2.312676, -57.42908)
+
+[node name="hongo amarillo20" parent="Hongos amarillos" unique_id=932800486 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.9004474, 0, 0.43496484, 0, 1, 0, -0.43496484, 0, -0.9004474, -165.08301, -2.769421, -54.817398)
+
+[node name="hongo amarillo21" parent="Hongos amarillos" unique_id=414090686 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.994141, 0, -0.108089596, 0, 1, 0, 0.108089596, 0, -0.994141, -168.51254, -2.6990008, -52.541225)
+
+[node name="hongo amarillo22" parent="Hongos amarillos" unique_id=1864951690 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.96305907, 0, -0.26929033, 0, 1, 0, 0.26929033, 0, -0.96305907, -93.2749, -5.0419135, -101.56733)
+
+[node name="hongo amarillo23" parent="Hongos amarillos" unique_id=1265408206 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.67416954, 0, -0.73857653, 0, 1, 0, 0.73857653, 0, -0.67416954, -94.34183, -5.0292077, -97.591866)
+
+[node name="hongo amarillo24" parent="Hongos amarillos" unique_id=418512011 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.8948429, 0, -0.4463811, 0, 1, 0, 0.4463811, 0, -0.8948429, -88.62689, -5.0635853, -100.714485)
+
+[node name="hongo amarillo25" parent="Hongos amarillos" unique_id=1730462483 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.5224986, 0, -0.85264003, 0, 1, 0, 0.85264003, 0, -0.5224986, -88.92355, -5.055115, -96.60905)
+
+[node name="hongo amarillo27" parent="Hongos amarillos" unique_id=800255811 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.67416954, 0, -0.73857653, 0, 1, 0, 0.73857653, 0, -0.67416954, -28.785147, -2.852251, -179.92252)
+
+[node name="hongo amarillo28" parent="Hongos amarillos" unique_id=2068358715 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.920527, 0, 0.390679, 0, 1, 0, -0.390679, 0, -0.920527, -23.701447, -2.8446608, -180.29593)
+
+[node name="hongo amarillo29" parent="Hongos amarillos" unique_id=865939048 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.82658005, 0, -0.5628188, 0, 1, 0, 0.5628188, 0, -0.82658005, -24.288507, -3.1192718, -175.73311)
+
+[node name="hongo amarillo30" parent="Hongos amarillos" unique_id=2081830983 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.77803725, 0, 0.6282181, 0, 1, 0, -0.6282181, 0, -0.77803725, -25.271225, -2.6151628, -184.17957)
+
+[node name="hongo amarillo31" parent="Hongos amarillos" unique_id=984860524 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.8124862, 0, -0.5829804, 0, 1, 0, 0.5829804, 0, -0.8124862, -26.705204, -2.766502, -181.35094)
+
+[node name="hongo amarillo32" parent="Hongos amarillos" unique_id=1883838580 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.8827091, 0, 0.46991974, 0, 1, 0, -0.46991974, 0, -0.8827091, -22.216099, -3.0290885, -177.45609)
+
+[node name="hongo amarillo33" parent="Hongos amarillos" unique_id=678336348 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.9095929, 0, -0.41550004, 0, 1, 0, 0.41550004, 0, -0.9095929, -27.16797, -3.1763835, -174.40173)
+
+[node name="hongo amarillo34" parent="Hongos amarillos" unique_id=1665608513 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.99371195, 0, 0.11196731, 0, 1, 0, -0.11196731, 0, -0.99371195, 149.38768, -2.5327787, -194.82103)
+
+[node name="hongo amarillo35" parent="Hongos amarillos" unique_id=1019895269 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.18546332, 0, 0.9826512, 0, 1, 0, -0.9826512, 0, -0.18546332, 152.6864, -2.296026, -187.5743)
+
+[node name="hongo amarillo36" parent="Hongos amarillos" unique_id=906169355 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.84189576, 0, 0.5396398, 0, 1, 0, -0.5396398, 0, -0.84189576, 147.29735, -2.5835958, -186.48155)
+
+[node name="hongo amarillo37" parent="Hongos amarillos" unique_id=1030561321 instance=ExtResource("41_skytt")]
+transform = Transform3D(0.27276516, 0, 0.96208066, 0, 1, 0, -0.96208066, 0, 0.27276516, 155.89009, -2.15179, -191.56927)
+
+[node name="hongo amarillo38" parent="Hongos amarillos" unique_id=1148834323 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.9239256, 0, 0.3825721, 0, 1, 0, -0.3825721, 0, -0.9239256, 152.13805, -2.3768, -191.82687)
+
+[node name="hongo amarillo39" parent="Hongos amarillos" unique_id=852192484 instance=ExtResource("41_skytt")]
+transform = Transform3D(0.08609831, 0, 0.9962866, 0, 1, 0, -0.9962866, 0, 0.08609831, 149.69505, -2.4284506, -184.1413)
+
+[node name="hongo amarillo40" parent="Hongos amarillos" unique_id=1509764733 instance=ExtResource("41_skytt")]
+transform = Transform3D(-0.73893416, 0, 0.67377716, 0, 1, 0, -0.67377716, 0, -0.73893416, 144.94337, -2.692377, -190.03275)
+
+[node name="Hongos marrones" type="Node3D" parent="." unique_id=565416509]
+
+[node name="hongomarron" parent="Hongos marrones" unique_id=931317038 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.85192, -2.9074883, -39.135036)
+
+[node name="hongomarron2" parent="Hongos marrones" unique_id=913047417 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.01437, -2.969112, -142.09111)
+
+[node name="hongomarron3" parent="Hongos marrones" unique_id=1742625640 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.78126705, 0, 0, 0, 0.8706173, 0, 0, 0, 0.8103184, 37.518936, -5.0546875, -153.87688)
+
+[node name="hongomarron4" parent="Hongos marrones" unique_id=1755909770 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.432262, -4.915753, -155.52531)
+
+[node name="hongomarron5" parent="Hongos marrones" unique_id=1347841110 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.149158, 0, 0, 0, 1.3471526, 0, 0, 0, 1.2214622, 35.978638, -4.2837873, -157.87444)
+
+[node name="hongomarron6" parent="Hongos marrones" unique_id=1985909389 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.149158, 0, 0, 0, 1.3471526, 0, 0, 0, 1.2214622, 32.474663, -2.923213, -195.46922)
+
+[node name="hongomarron7" parent="Hongos marrones" unique_id=1097683009 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.78126705, 0, 0, 0, 0.8706173, 0, 0, 0, 0.8103184, 37.518936, -5.0546875, -223.04247)
+
+[node name="hongomarron8" parent="Hongos marrones" unique_id=1990509021 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.691874, 0.08760548, -231.09741)
+
+[node name="hongomarron9" parent="Hongos marrones" unique_id=1745569153 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(3.4724422, 0, 0, 0, 3.4724422, 0, 0, 0, 3.4724422, -33.177483, 4.494561, -258.6056)
+
+[node name="hongomarron10" parent="Hongos marrones" unique_id=1943160762 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.707, 0, 0, 0, 1.707, 0, 0, 0, 1.707, -33.177483, 2.183205, -247.70715)
+
+[node name="hongomarron11" parent="Hongos marrones" unique_id=23692090 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(2.127, 0, 0, 0, 2.127, 0, 0, 0, 2.127, -27.891077, 3.1557987, -250.72522)
+
+[node name="hongomarron12" parent="Hongos marrones" unique_id=1573644552 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(2.2231555, 0, -2.667477, 0, 3.472442, 0, 2.667477, 0, 2.2231555, 137.91411, 1.0793228, -239.46913)
+
+[node name="hongomarron13" parent="Hongos marrones" unique_id=351798483 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.0928698, 0, -1.3112916, 0, 1.7070003, 0, 1.3112916, 0, 1.0928698, 129.5421, -2.0572078, -232.49164)
+
+[node name="hongomarron14" parent="Hongos marrones" unique_id=1693326292 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.3617656, 0, -1.633929, 0, 2.127, 0, 1.633929, 0, 1.3617656, 135.24504, -1.2332604, -230.36296)
+
+[node name="hongomarron15" parent="Hongos marrones" unique_id=1744235354 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-3.4723253, 0, -0.028508663, 0, 3.4724424, 0, 0.028508663, 0, -3.4723253, 19.819727, 2.8593488, 241.21695)
+
+[node name="hongomarron16" parent="Hongos marrones" unique_id=1287531611 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-1.7069426, 0, -0.014014304, 0, 1.707, 0, 0.014014304, 0, -1.7069426, 19.730232, 0.372504, 230.31888)
+
+[node name="hongomarron17" parent="Hongos marrones" unique_id=1953819337 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-2.1269286, 0, -0.017462611, 0, 2.1270003, 0, 0.017462611, 0, -2.1269286, 14.468798, 0.9057851, 233.38025)
+
+[node name="hongomarron18" parent="Hongos marrones" unique_id=1105068721 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-3.459695, 0, -0.29726136, 0, 3.4724422, 0, 0.29726136, 0, -3.459695, 12.836394, 2.8593488, 250.38411)
+
+[node name="hongomarron19" parent="Hongos marrones" unique_id=1050757065 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-1.5761926, 0, -0.13542832, 0, 1.582, 0, 0.13542832, 0, -1.5761926, 7.027807, 0.372504, 246.8748)
+
+[node name="hongomarron20" parent="Hongos marrones" unique_id=2043129287 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-2.2088616, 0, -0.189788, 0, 2.217, 0, 0.189788, 0, -2.2088616, 10.403885, 0.9057851, 239.5401)
+
+[node name="hongomarron21" parent="Hongos marrones" unique_id=143915989 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-1.5761926, 0, -0.13542832, 0, 1.582, 0, 0.13542832, 0, -1.5761926, 4.4267235, -0.3175044, 238.27496)
+
+[node name="hongomarron22" parent="Hongos marrones" unique_id=1844063528 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.8346274, 0, 2.94822, 0, 3.4724424, 0, -2.94822, 0, 1.8346274, -188.54099, 2.8593488, 215.35493)
+
+[node name="hongomarron23" parent="Hongos marrones" unique_id=864295952 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.901875, 0, 1.4493002, 0, 1.7070003, 0, -1.4493002, 0, 0.901875, -179.28784, 0.372504, 221.113)
+
+[node name="hongomarron24" parent="Hongos marrones" unique_id=244842909 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.1237774, 0, 1.8058944, 0, 2.1270006, 0, -1.8058944, 0, 1.1237774, -179.05728, 0.9057851, 215.0301)
+
+[node name="hongomarron25" parent="Hongos marrones" unique_id=673844832 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.6008599, 0, 3.0814128, 0, 3.4724414, 0, -3.0814128, 0, 1.6008599, -192.54607, 2.8593488, 204.54926)
+
+[node name="hongomarron26" parent="Hongos marrones" unique_id=1932458590 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.72933125, 0, 1.4038517, 0, 1.582, 0, -1.4038517, 0, 0.72933125, -186.4726, 0.372504, 201.52144)
+
+[node name="hongomarron27" parent="Hongos marrones" unique_id=1114500164 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.0220778, 0, 1.967345, 0, 2.2169995, 0, -1.967345, 0, 1.0220778, -182.0844, 0.9057851, 208.29929)
+
+[node name="hongomarron28" parent="Hongos marrones" unique_id=1825017297 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.72933125, 0, 1.4038517, 0, 1.582, 0, -1.4038517, 0, 0.72933125, -177.81624, -0.3175044, 203.92781)
+
+[node name="hongomarron29" parent="Hongos marrones" unique_id=942336294 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.72289556, 0, 0.3073294, 0, 0.8706173, 0, -0.2963111, 0, 0.7497765, 70.40668, -2.3336537, -32.519993)
+
+[node name="hongomarron30" parent="Hongos marrones" unique_id=650695641 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.9252861, 0, 0.3792699, 0, 1, 0, -0.3792699, 0, 0.9252861, 66.00013, -2.0504506, -32.495316)
+
+[node name="hongomarron31" parent="Hongos marrones" unique_id=1833599646 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(1.0632999, 0, 0.46326387, 0, 1.3471526, 0, -0.43584102, 0, 1.130202, 67.46531, -1.477241, -35.63469)
+
+[node name="hongomarron32" parent="Hongos marrones" unique_id=325211918 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.37929142, 0, 0.708418, 0, 0.87061715, 0, -0.6830199, 0, 0.39339548, 39.015823, 0.19911492, 74.901405)
+
+[node name="hongomarron33" parent="Hongos marrones" unique_id=642584700 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.48548245, 0, 0.8742464, 0, 1, 0, -0.8742464, 0, 0.48548245, 35.59067, 0.5474298, 77.673874)
+
+[node name="hongomarron34" parent="Hongos marrones" unique_id=1883917866 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.557896, 0, 1.0678589, 0, 1.3471526, 0, -1.0046473, 0, 0.5929985, 34.773182, 1.0479689, 74.30726)
+
+[node name="hongomarron35" parent="Hongos marrones" unique_id=714663074 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-0.28822276, 0, 0.75316054, 0, 0.87061715, 0, -0.72615826, 0, -0.2989403, 37.51717, 3.0632033, 145.07552)
+
+[node name="hongomarron36" parent="Hongos marrones" unique_id=626969034 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-0.36891714, 0, 0.9294623, 0, 1, 0, -0.9294623, 0, -0.36891714, 37.492653, 3.0767684, 149.48207)
+
+[node name="hongomarron37" parent="Hongos marrones" unique_id=1157399798 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(-0.42394406, 0, 1.135303, 0, 1.3471525, 0, -1.068099, 0, -0.4506183, 34.369827, 3.7143226, 147.98193)
+
+[node name="hongomarron38" parent="Hongos marrones" unique_id=697585602 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.5661416, 0, 0.55840814, 0, 0.87061715, 0, -0.53838825, 0, 0.58719367, 124.84743, 2.7863278, 162.06902)
+
+[node name="hongomarron39" parent="Hongos marrones" unique_id=984774005 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.72464544, 0, 0.68912196, 0, 1, 0, -0.68912196, 0, 0.72464544, 120.75005, 2.918797, 163.6907)
+
+[node name="hongomarron40" parent="Hongos marrones" unique_id=245476448 instance=ExtResource("43_sy6eb")]
+transform = Transform3D(0.8327321, 0, 0.8417363, 0, 1.3471526, 0, -0.79190993, 0, 0.88512695, 120.97645, 3.692082, 160.23364)
+
+[node name="Hongos blancos" type="Node3D" parent="." unique_id=683718432]
+
+[node name="hongoblanco" parent="Hongos blancos" unique_id=418083170 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.53679, -0.7300286, 45.53611)
+
+[node name="hongoblanco2" parent="Hongos blancos" unique_id=203482085 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.9440177, 0, 2.9054873, 0, 3.055, 0, -2.9054873, 0, 0.9440177, 158.31784, 0.82571554, 253.73639)
+
+[node name="hongoblanco3" parent="Hongos blancos" unique_id=437813149 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.36926404, 0, 1.1365162, 0, 1.195, 0, -1.1365162, 0, 0.36926404, 156.39198, -2.0958495, 248.52443)
+
+[node name="hongoblanco4" parent="Hongos blancos" unique_id=1214546019 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.5871141, 0, 1.8070133, 0, 1.9, 0, -1.8070133, 0, 0.5871141, 164.54962, -1.5279906, 249.58026)
+
+[node name="hongoblanco5" parent="Hongos blancos" unique_id=676684252 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.25029603, 0, 0.7703583, 0, 0.81, 0, -0.7703583, 0, 0.25029603, 160.32874, -3.0684133, 247.82219)
+
+[node name="hongoblanco6" parent="Hongos blancos" unique_id=353536229 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.17149913, 0, 0.5278381, 0, 0.555, 0, -0.5278381, 0, 0.17149913, 157.74232, -3.2713761, 245.99046)
+
+[node name="hongoblanco7" parent="Hongos blancos" unique_id=566441859 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(1.2889258, 0, -1.2778481, 0, 1.815, 0, 1.2778481, 0, 1.2889258, 104.060295, -1.0826495, -96.17759)
+
+[node name="hongoblanco8" parent="Hongos blancos" unique_id=1625577316 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.7101519, 0, -0.7040485, 0, 1, 0, 0.7040485, 0, 0.7101519, 107.30023, -2.5162196, -96.70102)
+
+[node name="hongoblanco9" parent="Hongos blancos" unique_id=2113151538 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.80957323, 0, -0.8026154, 0, 1.14, 0, 0.8026154, 0, 0.80957323, 103.22819, -2.227549, -92.19678)
+
+[node name="hongoblanco10" parent="Hongos blancos" unique_id=1983178671 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.46159875, 0, -0.45763153, 0, 0.65, 0, 0.45763153, 0, 0.46159875, 105.90891, -3.099156, -92.99373)
+
+[node name="hongoblanco11" parent="Hongos blancos" unique_id=746373303 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.31601757, 0, -0.31330156, 0, 0.44499996, 0, 0.31330156, 0, 0.31601757, 107.90995, -3.475398, -93.93565)
+
+[node name="hongoblanco12" parent="Hongos blancos" unique_id=961805987 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.5598436, 0, -1.7264996, 0, 1.815, 0, 1.7264996, 0, 0.5598436, 52.167233, -0.6985879, -232.80841)
+
+[node name="hongoblanco13" parent="Hongos blancos" unique_id=555831243 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.3084538, 0, -0.95123935, 0, 1, 0, 0.95123935, 0, 0.3084538, 55.286697, -2.2856796, -231.78856)
+
+[node name="hongoblanco14" parent="Hongos blancos" unique_id=1648261427 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.3516373, 0, -1.084413, 0, 1.1400001, 0, 1.084413, 0, 0.3516373, 49.603043, -1.9279044, -229.65178)
+
+[node name="hongoblanco15" parent="Hongos blancos" unique_id=758206397 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.20049497, 0, -0.61830556, 0, 0.65, 0, 0.61830556, 0, 0.20049497, 52.35088, -2.9147735, -229.13136)
+
+[node name="hongoblanco16" parent="Hongos blancos" unique_id=679815666 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.13726193, 0, -0.4233015, 0, 0.44499996, 0, 0.4233015, 0, 0.13726193, 54.561073, -3.3658447, -229.05133)
+
+[node name="hongoblanco17" parent="Hongos blancos" unique_id=569132232 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.5598436, 0, -1.7264996, 0, 1.815, 0, 1.7264996, 0, 0.5598436, -45.20179, 1.6887503, -232.80841)
+
+[node name="hongoblanco18" parent="Hongos blancos" unique_id=315214847 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.3084538, 0, -0.95123935, 0, 1, 0, 0.95123935, 0, 0.3084538, -42.082325, 0.3397169, -231.78856)
+
+[node name="hongoblanco19" parent="Hongos blancos" unique_id=1427452491 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.3516373, 0, -1.084413, 0, 1.1400001, 0, 1.084413, 0, 0.3516373, -47.76598, 0.3953867, -229.65178)
+
+[node name="hongoblanco20" parent="Hongos blancos" unique_id=1499198723 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.20049497, 0, -0.61830556, 0, 0.65, 0, 0.61830556, 0, 0.20049497, -45.018143, -0.39925528, -229.13136)
+
+[node name="hongoblanco21" parent="Hongos blancos" unique_id=1585336547 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.13726193, 0, -0.4233015, 0, 0.44499996, 0, 0.4233015, 0, 0.13726193, -42.80795, -0.76579523, -229.05133)
+
+[node name="hongoblanco22" parent="Hongos blancos" unique_id=1518608615 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(-0.08532268, 0, -1.8129933, 0, 1.8149998, 0, 1.8129933, 0, -0.08532268, -183.3037, -2.8179271, -140.47362)
+
+[node name="hongoblanco23" parent="Hongos blancos" unique_id=972853815 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(-0.047009796, 0, -0.99889433, 0, 1, 0, 0.99889433, 0, -0.047009796, -180.74469, -4.259307, -138.41869)
+
+[node name="hongoblanco24" parent="Hongos blancos" unique_id=939901633 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(-0.05359125, 0, -1.1387398, 0, 1.1400001, 0, 1.1387398, 0, -0.05359125, -186.81673, -3.950101, -138.4247)
+
+[node name="hongoblanco25" parent="Hongos blancos" unique_id=1578401746 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(-0.030556321, 0, -0.64928144, 0, 0.65000004, 0, 0.64928144, 0, -0.030556321, -184.42924, -4.8291693, -136.96823)
+
+[node name="hongoblanco26" parent="Hongos blancos" unique_id=589603077 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(-0.020919353, 0, -0.444508, 0, 0.44499996, 0, 0.444508, 0, -0.020919353, -182.38942, -5.211935, -136.11354)
+
+[node name="hongoblanco27" parent="Hongos blancos" unique_id=2064170120 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(1.8127196, 0, 0.090950586, 0, 1.8149998, 0, -0.090950586, 0, 1.8127196, -181.5791, -2.8273847, -144.73097)
+
+[node name="hongoblanco28" parent="Hongos blancos" unique_id=1530628507 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.9987437, 0, 0.050110467, 0, 1, 0, -0.050110467, 0, 0.9987437, -179.78209, -4.2030215, -147.47725)
+
+[node name="hongoblanco29" parent="Hongos blancos" unique_id=571082879 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(1.138568, 0, 0.057125863, 0, 1.14, 0, -0.057125863, 0, 1.138568, -179.19905, -4.0420575, -141.43327)
+
+[node name="hongoblanco30" parent="Hongos blancos" unique_id=733430174 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.64918345, 0, 0.03257186, 0, 0.65000004, 0, -0.03257186, 0, 0.64918345, -177.98106, -4.860633, -143.95078)
+
+[node name="hongoblanco31" parent="Hongos blancos" unique_id=486531711 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.4444409, 0, 0.02229916, 0, 0.44499996, 0, -0.02229916, 0, 0.4444409, -177.32828, -5.1924143, -146.06389)
+
+[node name="hongoblanco33" parent="Hongos blancos" unique_id=1063288238 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.9987437, 0, 0.050110467, 0, 1, 0, -0.050110467, 0, 0.9987437, -125.18233, -4.8051476, -65.60244)
+
+[node name="hongoblanco35" parent="Hongos blancos" unique_id=738548257 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.64918345, 0, 0.03257186, 0, 0.65000004, 0, -0.03257186, 0, 0.64918345, -123.3813, -5.407173, -62.075966)
+
+[node name="hongoblanco36" parent="Hongos blancos" unique_id=1991848273 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.4444409, 0, 0.02229916, 0, 0.44499996, 0, -0.02229916, 0, 0.4444409, -122.728516, -5.7611995, -64.18908)
+
+[node name="hongoblanco32" parent="Hongos blancos" unique_id=140246984 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(1.417815, 0, 1.1331481, 0, 1.8149996, 0, -1.1331481, 0, 1.417815, -92.979195, 0.5071459, 145.99268)
+
+[node name="hongoblanco34" parent="Hongos blancos" unique_id=1347767008 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.7811655, 0, 0.62432414, 0, 1, 0, -0.62432414, 0, 0.7811655, -93.1259, -0.77888155, 142.714)
+
+[node name="hongoblanco37" parent="Hongos blancos" unique_id=1652077325 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.8905288, 0, 0.7117296, 0, 1.14, 0, -0.7117296, 0, 0.8905288, -89.12071, -0.57530606, 147.27777)
+
+[node name="hongoblanco38" parent="Hongos blancos" unique_id=1608906966 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.5077575, 0, 0.4058107, 0, 0.65000004, 0, -0.4058107, 0, 0.5077575, -89.60357, -1.3343868, 144.52312)
+
+[node name="hongoblanco39" parent="Hongos blancos" unique_id=1938686213 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.34761858, 0, 0.2778242, 0, 0.44499996, 0, -0.2778242, 0, 0.34761858, -90.30874, -1.6357347, 142.4269)
+
+[node name="hongoblanco40" parent="Hongos blancos" unique_id=1362893374 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(1.0395455, 0, -1.4878068, 0, 1.8149998, 0, 1.4878068, 0, 1.0395455, 8.393002, 2.7490358, 92.14426)
+
+[node name="hongoblanco41" parent="Hongos blancos" unique_id=1006910562 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.5727525, 0, -0.8197285, 0, 1, 0, 0.8197285, 0, 0.5727525, 11.674316, 1.317078, 92.20888)
+
+[node name="hongoblanco42" parent="Hongos blancos" unique_id=646995866 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.6529378, 0, -0.9344906, 0, 1.1400001, 0, 0.9344906, 0, 0.6529378, 6.8622313, 1.7314588, 95.912025)
+
+[node name="hongoblanco43" parent="Hongos blancos" unique_id=1138545263 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.37228915, 0, -0.53282344, 0, 0.6499999, 0, 0.53282344, 0, 0.37228915, 9.642252, 0.8491993, 95.60747)
+
+[node name="hongoblanco44" parent="Hongos blancos" unique_id=2095844771 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.25487477, 0, -0.36477908, 0, 0.44499996, 0, 0.36477908, 0, 0.25487477, 11.779513, 0.453557, 95.03867)
+
+[node name="hongoblanco45" parent="Hongos blancos" unique_id=1651380381 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.5727525, 0, -0.8197285, 0, 1, 0, 0.8197285, 0, 0.5727525, 109.81145, 2.7710538, 117.60843)
+
+[node name="hongoblanco46" parent="Hongos blancos" unique_id=885816871 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.37228915, 0, -0.53282344, 0, 0.6499999, 0, 0.53282344, 0, 0.37228915, 107.77938, 2.3330085, 121.00702)
+
+[node name="hongoblanco47" parent="Hongos blancos" unique_id=556548679 instance=ExtResource("42_7hoo1")]
+transform = Transform3D(0.25487477, 0, -0.36477908, 0, 0.44499996, 0, 0.36477908, 0, 0.25487477, 109.91664, 1.977598, 120.43822)
 
 [connection signal="body_entered" from="Area" to="." method="_on_music_zone_entered"]
 [connection signal="body_exited" from="Area" to="." method="_on_music_zone_exited"]
