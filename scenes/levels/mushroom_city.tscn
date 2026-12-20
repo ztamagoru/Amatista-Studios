@@ -754,7 +754,7 @@ transform = Transform3D(0.39440662, 0, -0.918936, 0, 1, 0, 0.918936, 0, 0.394406
 metadata/_edit_group_ = true
 metadata/_edit_lock_ = true
 
-[node name="Cube" parent="Environment/City/piedradecamino" index="0" unique_id=1988283215]
+[node name="Cube" parent="Environment/City/piedradecamino" index="0" unique_id=73794111]
 transform = Transform3D(5.0330386, 0, 0, 0, 5.033038, 0, 0, 0, 5.0330386, -9.536743e-07, -0.33191824, -2.6788979)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Environment/City/piedradecamino/Cube" index="0" unique_id=1985106723 groups=["Tile"]]
@@ -936,91 +936,91 @@ shape = SubResource("ConcavePolygonShape3D_q5xpa")
 [node name="pueblo" parent="Environment/City" unique_id=541051305 instance=ExtResource("9_3uw73")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.8776817, 0)
 
-[node name="Cube_003" parent="Environment/City/pueblo" index="0" unique_id=805993514]
+[node name="Cube_003" parent="Environment/City/pueblo" index="0" unique_id=410083903]
 transform = Transform3D(0.16898327, 0, 0, 0, 0.055810925, 0, 0, 0, 0.17999293, 63.020103, 3.3106065, -21.843765)
 
-[node name="Cube_004" parent="Environment/City/pueblo" index="1" unique_id=1686515765]
+[node name="Cube_004" parent="Environment/City/pueblo" index="1" unique_id=849063772]
 transform = Transform3D(0.12660803, 0.004264209, -0.118414395, -0.014534645, 0.055595286, 0.0031917447, 0.11097073, 0.0024166252, 0.13551864, 55.979244, 4.3882265, 30.073458)
 
-[node name="Cube_005" parent="Environment/City/pueblo" index="2" unique_id=1817847333]
+[node name="Cube_005" parent="Environment/City/pueblo" index="2" unique_id=1979115150]
 transform = Transform3D(0.084491655, 0, 0.15587844, 0, 0.055810925, 0, -0.14634378, 0, 0.08999649, 56.365112, 3.4311612, -34.6853)
 
-[node name="Cube_006" parent="Environment/City/pueblo" index="3" unique_id=1086652132]
+[node name="Cube_006" parent="Environment/City/pueblo" index="3" unique_id=631085861]
 transform = Transform3D(0.24346794, 0, 0, 0, 0.12582782, 0, 0, 0, 0.24346794, 54.25763, 2.6337113, 8.479164)
 
-[node name="Cube_008" parent="Environment/City/pueblo" index="4" unique_id=1234806003]
+[node name="Cube_008" parent="Environment/City/pueblo" index="4" unique_id=1226009996]
 transform = Transform3D(0.29901102, 0, 0, 0, 0.16577667, 0, 0, 0, 0.3681576, 46.87908, 3.144535, 25.640388)
 
-[node name="Cube_009" parent="Environment/City/pueblo" index="5" unique_id=1293724770]
+[node name="Cube_009" parent="Environment/City/pueblo" index="5" unique_id=406516223]
 transform = Transform3D(0.24346794, 0, 0, 0, 0.12582782, 0, 0, 0, 0.24346794, 46.73771, 3.1370869, 22.025826)
 
-[node name="Cube_010" parent="Environment/City/pueblo" index="6" unique_id=219914196]
+[node name="Cube_010" parent="Environment/City/pueblo" index="6" unique_id=1344283521]
 transform = Transform3D(0.24346794, 0, 0, 0, 0.12582782, 0, 0, 0, 0.24346794, 54.25763, 2.4810257, -21.264889)
 
-[node name="Cube_011" parent="Environment/City/pueblo" index="7" unique_id=226318279]
+[node name="Cube_011" parent="Environment/City/pueblo" index="7" unique_id=665466627]
 transform = Transform3D(0.29901102, 0, 0, 0, 0.16577667, 0, 0, 0, 0.3681576, 54.399002, 2.389062, -24.865116)
 
-[node name="Cube_012" parent="Environment/City/pueblo" index="8" unique_id=1191292671]
+[node name="Cube_012" parent="Environment/City/pueblo" index="8" unique_id=2027236733]
 transform = Transform3D(0.24346794, 0, 0, 0, 0.12582782, 0, 0, 0, 0.24346794, 54.25763, 2.4952826, -28.479675)
 
-[node name="Cube_013" parent="Environment/City/pueblo" index="9" unique_id=747993147]
+[node name="Cube_013" parent="Environment/City/pueblo" index="9" unique_id=1257908633]
 transform = Transform3D(0.24346794, 0, 0, 0, 0.12582782, 0, 0, 0, 0.24346794, 57.514874, 2.4405017, -24.733965)
 
-[node name="Cube_014" parent="Environment/City/pueblo" index="10" unique_id=563554715]
+[node name="Cube_014" parent="Environment/City/pueblo" index="10" unique_id=1435623622]
 transform = Transform3D(0.24346794, 0, 0, 0, 0.12582782, 0, 0, 0, 0.24346794, 50.686054, 2.539832, -24.733965)
 
-[node name="Cube_015" parent="Environment/City/pueblo" index="11" unique_id=2055253159]
+[node name="Cube_015" parent="Environment/City/pueblo" index="11" unique_id=1666654000]
 transform = Transform3D(0.29901102, 0, 0, 0, 0.16577667, 0, 0, 0, 0.3681576, 46.87908, 2.5108767, -31.156445)
 
-[node name="Cube_016" parent="Environment/City/pueblo" index="12" unique_id=2078890090]
+[node name="Cube_016" parent="Environment/City/pueblo" index="12" unique_id=108632567]
 transform = Transform3D(0.24346794, 0, 0, 0, 0.12582782, 0, 0, 0, 0.24346794, 46.73771, 2.617097, -34.771008)
 
-[node name="Cube_017" parent="Environment/City/pueblo" index="13" unique_id=1519250421]
+[node name="Cube_017" parent="Environment/City/pueblo" index="13" unique_id=1793045283]
 transform = Transform3D(0.11097075, 0.0024166256, 0.13551863, -0.014534644, 0.055595286, 0.0031917456, -0.12660798, -0.0042642085, 0.11841442, -26.659473, 5.6210012, 82.04107)
 
-[node name="Cube_018" parent="Environment/City/pueblo" index="14" unique_id=324395242]
+[node name="Cube_018" parent="Environment/City/pueblo" index="14" unique_id=249326435]
 transform = Transform3D(0.105414666, 0.0037797834, -0.14014798, -0.014534641, 0.05559529, 0.0031917458, 0.13127008, 0.003120383, 0.11289734, 30.29802, 6.325635, 83.77181)
 
-[node name="Cube_019" parent="Environment/City/pueblo" index="15" unique_id=91852571]
+[node name="Cube_019" parent="Environment/City/pueblo" index="15" unique_id=917917415]
 transform = Transform3D(-0.0046103224, -0.0011244175, 0.17988938, -0.014534644, 0.055595286, 0.0031917456, -0.16829388, -0.0047706654, -0.005203629, 14.2716, 6.6755667, 88.24636)
 
-[node name="Cube_020" parent="Environment/City/pueblo" index="16" unique_id=31329322]
+[node name="Cube_020" parent="Environment/City/pueblo" index="16" unique_id=1779913279]
 transform = Transform3D(-0.0046103224, -0.0011244175, 0.17988938, -0.014534644, 0.055595286, 0.0031917456, -0.16829388, -0.0047706654, -0.005203629, -7.399144, 6.5601397, 88.24636)
 
-[node name="Cube_021" parent="Environment/City/pueblo" index="17" unique_id=1842816876]
+[node name="Cube_021" parent="Environment/City/pueblo" index="17" unique_id=2070557693]
 transform = Transform3D(0.11097073, 0.002416626, 0.13551863, -0.014534645, 0.055595286, 0.0031917456, 0.12660798, 0.00426421, -0.1184144, -26.659473, 0.4137478, -104.273964)
 
-[node name="Cube_022" parent="Environment/City/pueblo" index="18" unique_id=456140126]
+[node name="Cube_022" parent="Environment/City/pueblo" index="18" unique_id=289013424]
 transform = Transform3D(0.105414696, 0.0037797838, -0.14014797, -0.014534644, 0.05559529, 0.0031917435, -0.13127008, -0.0031203835, -0.11289738, 30.29802, 1.5895176, -106.00471)
 
-[node name="Cube_023" parent="Environment/City/pueblo" index="19" unique_id=1253251785]
+[node name="Cube_023" parent="Environment/City/pueblo" index="19" unique_id=2085161169]
 transform = Transform3D(-0.004610332, -0.0011244182, 0.17988938, -0.014534645, 0.055595286, 0.0031917463, 0.16829388, 0.004770666, 0.0052036396, 14.2716, 1.1568565, -110.479256)
 
-[node name="Cube_024" parent="Environment/City/pueblo" index="20" unique_id=1925929919]
+[node name="Cube_024" parent="Environment/City/pueblo" index="20" unique_id=552008748]
 transform = Transform3D(-0.004610332, -0.0011244182, 0.17988938, -0.014534645, 0.055595286, 0.0031917463, 0.16829388, 0.004770666, 0.0052036396, -7.399144, 0.7062111, -110.479256)
 
-[node name="Cube_025" parent="Environment/City/pueblo" index="21" unique_id=1462716446]
+[node name="Cube_025" parent="Environment/City/pueblo" index="21" unique_id=649888133]
 transform = Transform3D(-0.12660798, -0.00426421, 0.118414424, -0.014534645, 0.05559529, 0.003191748, 0.110970736, 0.0024166254, 0.13551864, -81.50067, 2.4930916, 14.957302)
 
-[node name="Cube_026" parent="Environment/City/pueblo" index="22" unique_id=159642655]
+[node name="Cube_026" parent="Environment/City/pueblo" index="22" unique_id=1365816197]
 transform = Transform3D(-0.084491655, 0, -0.15587844, 0, 0.055810925, 0, -0.14634378, 0, 0.08999649, -81.63565, 1.2783699, -25.92331)
 
-[node name="Cube_027" parent="Environment/City/pueblo" index="23" unique_id=1380717]
+[node name="Cube_027" parent="Environment/City/pueblo" index="23" unique_id=1989999102]
 transform = Transform3D(-0.12660798, -0.00426421, 0.118414424, -0.014534645, 0.05559529, 0.003191748, 0.110970736, 0.0024166254, 0.13551864, -66.54169, 3.0830173, 30.215645)
 
-[node name="Cube_028" parent="Environment/City/pueblo" index="24" unique_id=1106830455]
+[node name="Cube_028" parent="Environment/City/pueblo" index="24" unique_id=975761356]
 transform = Transform3D(-0.084491655, 0, -0.15587844, 0, 0.055810925, 0, -0.14634378, 0, 0.08999649, -66.67667, 1.3804665, -34.6853)
 
-[node name="Cube_083" parent="Environment/City/pueblo" index="25" unique_id=1264414001]
+[node name="Cube_083" parent="Environment/City/pueblo" index="25" unique_id=2003412031]
 transform = Transform3D(0.16898327, 0, 0, 0, 0.055810925, 0, 0, 0, 0.17999293, 63.020103, 3.6166725, 13.37994)
 
-[node name="Cube_090" parent="Environment/City/pueblo" index="26" unique_id=364522596]
+[node name="Cube_090" parent="Environment/City/pueblo" index="26" unique_id=2141434248]
 transform = Transform3D(1.4440626, 0, 0, 0, 1.4322672, 0, 0, 0, 2.123268, 64.52633, 15.430885, -3.4989586)
 
-[node name="Cube_091" parent="Environment/City/pueblo" index="27" unique_id=1821897422]
+[node name="Cube_091" parent="Environment/City/pueblo" index="27" unique_id=884014675]
 transform = Transform3D(0.24346794, 0, 0, 0, 0.12582782, 0, 0, 0, 0.24346794, 54.25763, 2.8461533, 15.693951)
 
-[node name="Cube_092" parent="Environment/City/pueblo" index="28" unique_id=2138866137]
+[node name="Cube_092" parent="Environment/City/pueblo" index="28" unique_id=317736319]
 transform = Transform3D(0.29901102, 0, 0, 0, 0.16577667, 0, 0, 0, 0.3681576, 54.399002, 2.6411562, 12.093723)
 
 [node name="CityCollisions" type="StaticBody3D" parent="Environment/City" unique_id=20623265]
@@ -1306,56 +1306,56 @@ shape = SubResource("CylinderShape3D_gkiak")
 metadata/_edit_lock_ = true
 metadata/_edit_group_ = true
 
-[node name="StaticBody3D" parent="mushroom_city_ground/pisoz2" parent_id_path=PackedInt32Array(1547497609, 1864326623) index="0" unique_id=2140928742 groups=["Mold"]]
+[node name="StaticBody3D" parent="mushroom_city_ground/pisoz2" parent_id_path=PackedInt32Array(1547497609, 1411624004) index="0" unique_id=419481296 groups=["Mold"]]
 
 [node name="Atrapasueños" type="Node3D" parent="." unique_id=898756986]
 
 [node name="atrapasueño2" parent="Atrapasueños" unique_id=205067888 instance=ExtResource("18_i2li2")]
 transform = Transform3D(0.9756723, -0.21923454, 0, 0.21923454, 0.9756723, 0, 0, 0, 1, 83.50518, 2.5872865, 71.19597)
 
-[node name="Cube_007" parent="Atrapasueños/atrapasueño2" index="0" unique_id=636435517]
+[node name="Cube_007" parent="Atrapasueños/atrapasueño2" index="0" unique_id=1389046701]
 transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
 
 [node name="atrapasueño1" parent="Atrapasueños" unique_id=1178590077 instance=ExtResource("18_ydlox")]
 transform = Transform3D(0.9710255, -0.23897569, 0, 0.23897569, 0.9710255, 0, 0, 0, 1, 126.88141, 1.0992846, -34.762882)
 
-[node name="Cube_001" parent="Atrapasueños/atrapasueño1" index="0" unique_id=29735417]
+[node name="Cube_001" parent="Atrapasueños/atrapasueño1" index="0" unique_id=1647021339]
 transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
 
 [node name="atrapasueño3" parent="Atrapasueños" unique_id=185602464 instance=ExtResource("20_goola")]
 transform = Transform3D(0.9784589, -0.2064417, 0, 0.2064417, 0.9784589, 0, 0, 0, 1, 93.165115, 2.0392008, -117.109795)
 
-[node name="Cube_012" parent="Atrapasueños/atrapasueño3" index="0" unique_id=955016344]
+[node name="Cube_012" parent="Atrapasueños/atrapasueño3" index="0" unique_id=624865123]
 transform = Transform3D(0.43546483, 1.4901161e-07, 0, -1.4901161e-08, 1.3366506, 0, 0, 0, 1.3366506, -2.3945541, 0.5052185, -2.112236)
 
 [node name="atrapasueño4" parent="Atrapasueños" unique_id=1010448781 instance=ExtResource("18_i2li2")]
 transform = Transform3D(0.9038726, -0.42780215, 0, 0.42780215, 0.9038726, 0, 0, 0, 1, 49.481342, 5.4105225, 117.94867)
 
-[node name="Cube_007" parent="Atrapasueños/atrapasueño4" index="0" unique_id=636435517]
+[node name="Cube_007" parent="Atrapasueños/atrapasueño4" index="0" unique_id=1389046701]
 transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
 
 [node name="atrapasueño5" parent="Atrapasueños" unique_id=1713877597 instance=ExtResource("18_ydlox")]
 transform = Transform3D(0.9710255, -0.23897569, 0, 0.23897569, 0.9710255, 0, 0, 0, 1, 28.383871, 1.0992846, -150.01553)
 
-[node name="Cube_001" parent="Atrapasueños/atrapasueño5" index="0" unique_id=29735417]
+[node name="Cube_001" parent="Atrapasueños/atrapasueño5" index="0" unique_id=1647021339]
 transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
 
 [node name="atrapasueño6" parent="Atrapasueños" unique_id=28624154 instance=ExtResource("18_i2li2")]
 transform = Transform3D(0.9038726, -0.42780215, 0, 0.42780215, 0.9038726, 0, 0, 0, 1, -32.529137, 5.4105225, 140.11276)
 
-[node name="Cube_007" parent="Atrapasueños/atrapasueño6" index="0" unique_id=636435517]
+[node name="Cube_007" parent="Atrapasueños/atrapasueño6" index="0" unique_id=1389046701]
 transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
 
 [node name="atrapasueño7" parent="Atrapasueños" unique_id=855924732 instance=ExtResource("20_goola")]
 transform = Transform3D(0.9784589, -0.2064417, 0, 0.2064417, 0.9784589, 0, 0, 0, 1, -82.57617, 2.0392008, -112.4158)
 
-[node name="Cube_012" parent="Atrapasueños/atrapasueño7" index="0" unique_id=955016344]
+[node name="Cube_012" parent="Atrapasueños/atrapasueño7" index="0" unique_id=624865123]
 transform = Transform3D(0.43546483, 1.4901161e-07, 0, -1.4901161e-08, 1.3366506, 0, 0, 0, 1.3366506, -2.3945541, 0.5052185, -2.112236)
 
 [node name="atrapasueño8" parent="Atrapasueños" unique_id=234385578 instance=ExtResource("18_ydlox")]
 transform = Transform3D(0.9710255, -0.23897569, 0, 0.23897569, 0.9710255, 0, 0, 0, 1, -97.8624, 1.0992846, -42.555832)
 
-[node name="Cube_001" parent="Atrapasueños/atrapasueño8" index="0" unique_id=29735417]
+[node name="Cube_001" parent="Atrapasueños/atrapasueño8" index="0" unique_id=1647021339]
 transform = Transform3D(0.43546468, 0, 0, 0, 1.3366506, 0, 0, 0, 1.3366506, 0, 0, 0)
 
 [node name="Zona_agua" type="Node3D" parent="." unique_id=1315307184]
@@ -1367,11 +1367,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -449.8628, 9.238134, -109.319
 [node name="Piso_Test" parent="Zona_agua" unique_id=206116664 instance=ExtResource("24_wcndy")]
 transform = Transform3D(9.901134, 0, 0, 0, 9.901134, 0, 0, 0, 5.1725683, -446.21295, 6.4507437, -106.22509)
 
+[node name="StaticBody3D" parent="Zona_agua/Piso_Test/Cube_001" parent_id_path=PackedInt32Array(206116664, 612867671) index="0" unique_id=2023658402 groups=["Mold"]]
+
 [node name="Cube_002" type="MeshInstance3D" parent="Zona_agua/Piso_Test" unique_id=2105905282]
 transform = Transform3D(0.13564439, 0, 0, 0, 0.10242513, 0, 0, 0, 0.16754897, 4.6160164, -1.2161334, 23.828468)
 mesh = SubResource("ArrayMesh_74s4v")
 
-[node name="StaticBody3D2" type="StaticBody3D" parent="Zona_agua/Piso_Test/Cube_002" unique_id=292751165]
+[node name="StaticBody3D2" type="StaticBody3D" parent="Zona_agua/Piso_Test/Cube_002" unique_id=292751165 groups=["Mold"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piso_Test/Cube_002/StaticBody3D2" unique_id=819080077]
 shape = SubResource("ConcavePolygonShape3D_ubjq2")
@@ -1380,7 +1382,7 @@ shape = SubResource("ConcavePolygonShape3D_ubjq2")
 transform = Transform3D(0.1028916, 0, 0.2332924, 0, 0.1999494, 0, -0.22692038, 0, 0.105780855, 0, -1.2647992, 36.8199)
 mesh = SubResource("ArrayMesh_74s4v")
 
-[node name="StaticBody3D2" type="StaticBody3D" parent="Zona_agua/Piso_Test/Cube_003" unique_id=1567321983]
+[node name="StaticBody3D2" type="StaticBody3D" parent="Zona_agua/Piso_Test/Cube_003" unique_id=1567321983 groups=["Mold"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piso_Test/Cube_003/StaticBody3D2" unique_id=1692779320]
 shape = SubResource("ConcavePolygonShape3D_ubjq2")
@@ -1389,7 +1391,7 @@ shape = SubResource("ConcavePolygonShape3D_ubjq2")
 transform = Transform3D(0.12263471, 0, 0, 0, 0.052569065, 0, 0, 0, 0.14066976, -5.1657753, -1.0746706, 23.816517)
 mesh = SubResource("ArrayMesh_74s4v")
 
-[node name="StaticBody3D2" type="StaticBody3D" parent="Zona_agua/Piso_Test/Cube_004" unique_id=1195075727]
+[node name="StaticBody3D2" type="StaticBody3D" parent="Zona_agua/Piso_Test/Cube_004" unique_id=1195075727 groups=["Mold"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piso_Test/Cube_004/StaticBody3D2" unique_id=1775295731]
 shape = SubResource("ConcavePolygonShape3D_ubjq2")
@@ -1397,11 +1399,13 @@ shape = SubResource("ConcavePolygonShape3D_ubjq2")
 [node name="Piedras" parent="Zona_agua" unique_id=1232062904 instance=ExtResource("22_1p1es")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.52242184, -331.46387, -4.9159594, -94.23422)
 
+[node name="StaticBody3D" parent="Zona_agua/Piedras/Cube" parent_id_path=PackedInt32Array(1232062904, 2075568394) index="0" unique_id=682214084 groups=["Rock"]]
+
 [node name="Cube2" type="MeshInstance3D" parent="Zona_agua/Piedras" unique_id=1679311995]
 transform = Transform3D(2.9328125, 0, 0, 0, 2.9328125, 0, 0, 0, 2.9328125, -8.664673, 2.6184225, -12.398834)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube2" unique_id=631583614]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube2" unique_id=631583614 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras/Cube2/StaticBody3D" unique_id=2059486871]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1410,7 +1414,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.2728124, 0, 0, 0, 2.2728124, 0, 0, 0, 2.2728124, -20.430359, 2.5570002, -7.11174)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube3" unique_id=1086228899]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube3" unique_id=1086228899 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras/Cube3/StaticBody3D" unique_id=2140686942]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1419,7 +1423,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.3667388, 0, 0, 0, 2.3667388, 0, 0, 0, 2.3667388, -28.328308, 2.3910122, -17.63472)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube4" unique_id=1603495870]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube4" unique_id=1603495870 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras/Cube4/StaticBody3D" unique_id=1971502342]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1428,7 +1432,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.2729776, 0, 0, 0, 2.2729776, 0, 0, 0, 2.2729776, -36.62857, 2.3931007, -26.552002)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube5" unique_id=410842730]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube5" unique_id=410842730 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras/Cube5/StaticBody3D" unique_id=1223973592]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1446,7 +1450,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(1.8744868, 0, 0, 0, 1.8744868, 0, 0, 0, 1.8744868, -55.144775, 2.0235176, -28.121323)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube7" unique_id=167933398]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras/Cube7" unique_id=167933398 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras/Cube7/StaticBody3D" unique_id=959111193]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1454,14 +1458,16 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 [node name="Piedras2" parent="Zona_agua" unique_id=765308842 instance=ExtResource("22_1p1es")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.52242184, -330.48047, -5.4706173, 56.51598)
 
-[node name="Cube" parent="Zona_agua/Piedras2" index="0" unique_id=1474371514]
+[node name="Cube" parent="Zona_agua/Piedras2" index="0" unique_id=2075568394]
 mesh = SubResource("ArrayMesh_dkg7t")
+
+[node name="StaticBody3D" parent="Zona_agua/Piedras2/Cube" index="0" unique_id=682214084 groups=["Rock"]]
 
 [node name="Cube2" type="MeshInstance3D" parent="Zona_agua/Piedras2" unique_id=21846257]
 transform = Transform3D(2.9328125, 0, 0, 0, 2.9328125, 0, 0, 0, 2.9328125, -8.664673, 2.6184225, -12.398834)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube2" unique_id=1803384732]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube2" unique_id=1803384732 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube2/StaticBody3D" unique_id=155025454]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1470,7 +1476,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.2728124, 0, 0, 0, 2.2728124, 0, 0, 0, 2.2728124, -20.430359, 2.5570002, -22.380508)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube3" unique_id=366886202]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube3" unique_id=366886202 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube3/StaticBody3D" unique_id=985349323]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1479,7 +1485,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.3667388, 0, 0, 0, 2.3667388, 0, 0, 0, 2.3667388, -28.328308, 2.3910122, -36.077393)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube4" unique_id=527768878]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube4" unique_id=527768878 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube4/StaticBody3D" unique_id=342400743]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1488,7 +1494,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.2729776, 0, 0, 0, 2.2729776, 0, 0, 0, 2.2729776, -36.62857, 2.3931007, -26.552002)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube5" unique_id=1240109249]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube5" unique_id=1240109249 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube5/StaticBody3D" unique_id=1183815782]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1497,7 +1503,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.740352, 0, 0, 0, 2.740352, 0, 0, 0, 2.740352, -44.829712, 2.4720402, -38.31095)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube6" unique_id=2075832254]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube6" unique_id=2075832254 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube6/StaticBody3D" unique_id=552566073]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1506,7 +1512,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.375213, 0, 0, 0, 2.375213, 0, 0, 0, 2.375213, -80.4606, 2.0883808, -32.958122)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube7" unique_id=1375024770]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube7" unique_id=1375024770 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube7/StaticBody3D" unique_id=979011079]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1515,7 +1521,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.0543382, 0, 0, 0, 2.0543382, 0, 0, 0, 2.0543382, -85.8627, 2.0893025, -24.683632)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube8" unique_id=361437992]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube8" unique_id=361437992 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube8/StaticBody3D" unique_id=1451288455]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1524,7 +1530,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.109605, 0, 0, 0, 2.109605, 0, 0, 0, 2.109605, -79.36966, 1.9876928, -16.84262)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube9" unique_id=246683246]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube9" unique_id=246683246 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube9/StaticBody3D" unique_id=927380768]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1533,7 +1539,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.070125, 0, 0, 0, 2.070125, 0, 0, 0, 2.070125, -86.2764, 1.8841848, -12.038391)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube10" unique_id=1025161845]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube10" unique_id=1025161845 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube10/StaticBody3D" unique_id=680000194]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1542,7 +1548,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.5628197, 0, 0, 0, 2.2938569, 0, 0, 0, 2.5628197, -94.4711, 1.8590732, -7.3560333)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube11" unique_id=572851195]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube11" unique_id=572851195 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube11/StaticBody3D" unique_id=1847076152]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1551,7 +1557,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(2.770485, 0, 0, 0, 2.2194855, 0, 0, 0, 2.770485, -160.3057, 2.9699621, -15.523094)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube12" unique_id=1120773377]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube12" unique_id=1120773377 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube12/StaticBody3D" unique_id=81117487]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
@@ -1560,7 +1566,7 @@ shape = SubResource("ConcavePolygonShape3D_o73kp")
 transform = Transform3D(3.1757922, 0, 0, 0, 2.0381923, 0, 0, 0, 3.1757922, -159.20865, 2.150299, -28.566444)
 mesh = SubResource("ArrayMesh_dkg7t")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube13" unique_id=601478213]
+[node name="StaticBody3D" type="StaticBody3D" parent="Zona_agua/Piedras2/Cube13" unique_id=601478213 groups=["Rock"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Zona_agua/Piedras2/Cube13/StaticBody3D" unique_id=2005219591]
 shape = SubResource("ConcavePolygonShape3D_o73kp")
