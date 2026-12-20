@@ -14,12 +14,13 @@ font = ExtResource("2_yninc")
 font_size = 18
 font_color = Color(0.39215687, 0.2, 0.45882353, 1)
 
-[node name="QuestEntry" type="VBoxContainer" unique_id=1649631985 node_paths=PackedStringArray("label_title", "label_description", "objectives_container")]
+[node name="QuestEntry" type="VBoxContainer" unique_id=1649631985 node_paths=PackedStringArray("label_title", "label_description", "objectives_container", "subquests_container")]
 script = ExtResource("1_simce")
 label_title = NodePath("QuestTitle")
 label_description = NodePath("QuestDescription")
 objectives_container = NodePath("ObjectivesContainer")
 objectives_entry_scene = ExtResource("2_8gge6")
+subquests_container = NodePath("MarginContainer/SubquestsContainer")
 
 [node name="QuestTitle" type="Label" parent="." unique_id=1661734011]
 layout_mode = 2
@@ -36,4 +37,12 @@ autowrap_mode = 2
 layout_mode = 2
 
 [node name="ObjectiveEntry" parent="ObjectivesContainer" unique_id=664600207 instance=ExtResource("2_8gge6")]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1035308451]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 24
+
+[node name="SubquestsContainer" type="VBoxContainer" parent="MarginContainer" unique_id=741101705]
 layout_mode = 2

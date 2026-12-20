@@ -27,4 +27,4 @@ func update_quests() -> void:
 	for quest_data in quests:
 		var quest_entry : QuestEntry = quest_entry_scene.instantiate()
 		quest_container.add_child(quest_entry)
-		quest_entry.setup(quest_data)
+		quest_entry.setup(quest_data, quest_entry_scene)

@@ -43,6 +43,7 @@ enum ObjectiveMode {
 	set(value):
 		subquests = value
 		notify_property_list_changed()
+@export var show_subquests_on_hud : bool = false
 @export var subquest_mode : SubquestMode = SubquestMode.ALL:
 	set(value):
 		if subquest_mode != value:
@@ -61,7 +62,7 @@ func _validate_property(property: Dictionary) -> void:
 		if objectives.is_empty():
 			property.usage &= ~PROPERTY_USAGE_EDITOR
 	
-	if property.name == "subquest_mode":
+	if property.name == "subquest_mode" or property.name == "show_subquests_on_hud":
 		if subquests.is_empty():
 			property.usage &= ~PROPERTY_USAGE_EDITOR
 	

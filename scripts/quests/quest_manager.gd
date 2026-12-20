@@ -289,7 +289,8 @@ func _get_quest_display_data(quest : QuestResource) -> Dictionary:
 		"title": quest.title,
 		"description": quest.description,
 		"objectives":  _get_objectives_display_data(quest),
-		"subquests": []
+		"subquests": [],
+		"show_subquests_on_hud": quest.show_subquests_on_hud,
 	}
 	
 	match quest.subquest_mode:

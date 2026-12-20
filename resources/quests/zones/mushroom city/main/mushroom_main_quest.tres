@@ -11,5 +11,6 @@ script = ExtResource("2_3l82u")
 id = &"mushroom_main_quest"
 title = "Ciudad Hongo"
 subquests = Array[ExtResource("2_3l82u")]([ExtResource("3_m5788"), ExtResource("4_c2030"), ExtResource("5_w2nkg")])
+show_subquests_on_hud = true
 subquest_mode = 1
 metadata/_custom_type_script = "uid://rau5swn7y6cm"
