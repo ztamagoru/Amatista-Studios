@@ -13,23 +13,23 @@
 [ext_resource type="PackedScene" uid="uid://16vq364ahfbr" path="res://scenes/components/puzzles/calabazas(shellgame).glb" id="6_cpbj6"]
 [ext_resource type="Resource" uid="uid://lchbrjx6xoyt" path="res://resources/dialogs/garden/garden_lucy.dialogue" id="6_ne1lt"]
 [ext_resource type="PackedScene" uid="uid://do4juj1x8a12b" path="res://scenes/components/sick environment/trees/tree_arrayan_1.tscn" id="7_330lt"]
-[ext_resource type="PackedScene" uid="uid://74paxdx57imv" path="res://scenes/components/npcs/jorge.tscn" id="7_sphon"]
+[ext_resource type="PackedScene" uid="uid://74paxdx57imv" path="res://scenes/components/npcs/garden/jorge.tscn" id="7_sphon"]
 [ext_resource type="PackedScene" uid="uid://qo42s8wkj658" path="res://scenes/components/sick environment/trees/tree_arrayan_2.tscn" id="8_2yqtw"]
 [ext_resource type="Resource" uid="uid://bn0lou4d1irth" path="res://resources/dialogs/garden/garden_pumpkins.dialogue" id="8_cjej2"]
 [ext_resource type="Script" uid="uid://diap6ybfuf56t" path="res://scripts/components/npc/garden/garden_jorge.gd" id="8_udanu"]
 [ext_resource type="PackedScene" uid="uid://cbfobuwmfg1rt" path="res://scenes/components/sick environment/trees/tree_arrayan_3.tscn" id="9_64guk"]
 [ext_resource type="Resource" uid="uid://3076rb6xddyu" path="res://resources/dialogs/garden/garden_jorge.dialogue" id="9_qf7ro"]
 [ext_resource type="PackedScene" uid="uid://ccy1cnrupwn6t" path="res://scenes/components/sick environment/trees/tree_arrayan_4.tscn" id="10_sphon"]
-[ext_resource type="PackedScene" uid="uid://5hpqayc4sgjw" path="res://scenes/components/npcs/scarecrow.tscn" id="11_4kk17"]
+[ext_resource type="PackedScene" uid="uid://5hpqayc4sgjw" path="res://scenes/components/npcs/garden/scarecrow.tscn" id="11_4kk17"]
 [ext_resource type="PackedScene" uid="uid://1ky4j7v5wk2o" path="res://scenes/components/npcs/behaviors/movement/wander_and_look_at_player.tscn" id="12_c73ps"]
 [ext_resource type="Resource" uid="uid://oc583hidbywk" path="res://resources/dialogs/garden/garden_scarecrow.dialogue" id="12_kswy4"]
-[ext_resource type="PackedScene" uid="uid://dxqim2mw0ctsj" path="res://scenes/components/npcs/chilla.tscn" id="13_ajom7"]
+[ext_resource type="PackedScene" uid="uid://dxqim2mw0ctsj" path="res://scenes/components/npcs/garden/chilla.tscn" id="13_ajom7"]
 [ext_resource type="Resource" uid="uid://dio50modyb475" path="res://resources/dialogs/garden/garden_chilla.dialogue" id="14_0vt6h"]
 [ext_resource type="PackedScene" uid="uid://dp5qx70trbskd" path="res://scenes/components/items/flower.tscn" id="14_udanu"]
 [ext_resource type="Resource" uid="uid://cs6328xhsxb1n" path="res://resources/items/garden/flower_lupina.tres" id="16_xl01p"]
 [ext_resource type="Resource" uid="uid://d2fc8wvs6ay02" path="res://resources/dialogs/pick_item_default.dialogue" id="17_b7uji"]
 [ext_resource type="Resource" uid="uid://dr78h574xujii" path="res://resources/items/garden/flower_amancay.tres" id="18_4kk17"]
-[ext_resource type="PackedScene" uid="uid://c8ll5udwkv8tk" path="res://scenes/components/npcs/gagabriela.tscn" id="19_h4k2x"]
+[ext_resource type="PackedScene" uid="uid://c8ll5udwkv8tk" path="res://scenes/components/npcs/garden/gagabriela.tscn" id="19_h4k2x"]
 [ext_resource type="Resource" uid="uid://fimcb747t2a4" path="res://resources/items/garden/flower_mutisia.tres" id="19_kswy4"]
 [ext_resource type="Resource" uid="uid://djrgmm08kpf17" path="res://resources/dialogs/garden/garden_gagabriela.dialogue" id="20_hii61"]
 [ext_resource type="PackedScene" uid="uid://6t8vh21bspra" path="res://scenes/components/npcs/behaviors/interaction/look_at_player.tscn" id="22_241ex"]
@@ -1587,6 +1587,7 @@ event_id = &""
 puzzle_objective_id = &""
 deliver_objective_id = &""
 deliver_dialogue_title = ""
+required_objective_id = &""
 dialogue_handler = NodePath("DialogueHandler")
 nav_region = NodePath("../JorgeNavRegion")
 target_look = NodePath("../../../Player")
@@ -2107,48 +2108,57 @@ mesh = SubResource("PlaneMesh_g4v7s")
 
 [node name="Chickens" type="Node3D" parent="Environment/ChickenCoopZone" unique_id=372098805]
 
-[node name="Chicken" parent="Environment/ChickenCoopZone/Chickens" unique_id=1266909227 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+[node name="Chicken" parent="Environment/ChickenCoopZone/Chickens" unique_id=1266909227 node_paths=PackedStringArray("chicken_models", "nav_region", "target_look") instance=ExtResource("43_p8dxg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 49.42551, 4.708829, -90.62622)
+chicken_models = []
 nav_region = NodePath("../../NavigationRegion3D")
 target_look = NodePath("../../../../Player")
 
-[node name="Chicken2" parent="Environment/ChickenCoopZone/Chickens" unique_id=1145546663 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+[node name="Chicken2" parent="Environment/ChickenCoopZone/Chickens" unique_id=1145546663 node_paths=PackedStringArray("chicken_models", "nav_region", "target_look") instance=ExtResource("43_p8dxg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.148476, 4.708829, -76.10489)
+chicken_models = []
 nav_region = NodePath("../../NavigationRegion3D")
 target_look = NodePath("../../../../Player")
 
-[node name="Chicken3" parent="Environment/ChickenCoopZone/Chickens" unique_id=2004660687 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+[node name="Chicken3" parent="Environment/ChickenCoopZone/Chickens" unique_id=2004660687 node_paths=PackedStringArray("chicken_models", "nav_region", "target_look") instance=ExtResource("43_p8dxg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.348236, 4.708829, -98.77103)
+chicken_models = []
 nav_region = NodePath("../../NavigationRegion3D")
 target_look = NodePath("../../../../Player")
 
-[node name="Chicken4" parent="Environment/ChickenCoopZone/Chickens" unique_id=313811010 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+[node name="Chicken4" parent="Environment/ChickenCoopZone/Chickens" unique_id=313811010 node_paths=PackedStringArray("chicken_models", "nav_region", "target_look") instance=ExtResource("43_p8dxg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.00134, 4.7088327, -83.96186)
+chicken_models = []
 nav_region = NodePath("../../NavigationRegion3D")
 target_look = NodePath("../../../../Player")
 
-[node name="Chicken5" parent="Environment/ChickenCoopZone/Chickens" unique_id=190911926 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+[node name="Chicken5" parent="Environment/ChickenCoopZone/Chickens" unique_id=190911926 node_paths=PackedStringArray("chicken_models", "nav_region", "target_look") instance=ExtResource("43_p8dxg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57.65741, 4.7088366, -80.44921)
+chicken_models = []
 nav_region = NodePath("../../NavigationRegion3D")
 target_look = NodePath("../../../../Player")
 
-[node name="Chicken6" parent="Environment/ChickenCoopZone/Chickens" unique_id=646178768 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+[node name="Chicken6" parent="Environment/ChickenCoopZone/Chickens" unique_id=646178768 node_paths=PackedStringArray("chicken_models", "nav_region", "target_look") instance=ExtResource("43_p8dxg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.09912, 4.7088366, -99.1009)
+chicken_models = []
 nav_region = NodePath("../../NavigationRegion3D")
 target_look = NodePath("../../../../Player")
 
-[node name="Chicken7" parent="Environment/ChickenCoopZone/Chickens" unique_id=36490226 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+[node name="Chicken7" parent="Environment/ChickenCoopZone/Chickens" unique_id=36490226 node_paths=PackedStringArray("chicken_models", "nav_region", "target_look") instance=ExtResource("43_p8dxg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 73.92723, 4.7088366, -89.21061)
+chicken_models = []
 nav_region = NodePath("../../NavigationRegion3D")
 target_look = NodePath("../../../../Player")
 
-[node name="Chicken8" parent="Environment/ChickenCoopZone/Chickens" unique_id=1761370904 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+[node name="Chicken8" parent="Environment/ChickenCoopZone/Chickens" unique_id=1761370904 node_paths=PackedStringArray("chicken_models", "nav_region", "target_look") instance=ExtResource("43_p8dxg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.834435, 4.7088366, -75.74347)
+chicken_models = []
 nav_region = NodePath("../../NavigationRegion3D")
 target_look = NodePath("../../../../Player")
 
-[node name="Chicken9" parent="Environment/ChickenCoopZone/Chickens" unique_id=285513756 node_paths=PackedStringArray("nav_region", "target_look") instance=ExtResource("43_p8dxg")]
+[node name="Chicken9" parent="Environment/ChickenCoopZone/Chickens" unique_id=285513756 node_paths=PackedStringArray("chicken_models", "nav_region", "target_look") instance=ExtResource("43_p8dxg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 92.190445, 4.7088366, -86.96567)
+chicken_models = []
 nav_region = NodePath("../../NavigationRegion3D")
 target_look = NodePath("../../../../Player")
 
