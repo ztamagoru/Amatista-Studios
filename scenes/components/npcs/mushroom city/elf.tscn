@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://c2ciygn4guo0k"]
+
+[ext_resource type="Script" uid="uid://cnjhbsrnlb0qf" path="res://scenes/components/npcs/mushroom city/elf.gd" id="1_6r6jd"]
+[ext_resource type="PackedScene" uid="uid://cimyjto5gom6x" path="res://assets/models/levels/mushroom city/npc/elves/duende1.blend" id="2_6r6jd"]
+[ext_resource type="PackedScene" uid="uid://dkgd2vsd4xd7e" path="res://assets/models/levels/mushroom city/npc/elves/duende2.blend" id="3_7jm0w"]
+[ext_resource type="PackedScene" uid="uid://d1t8tqjkecgaw" path="res://assets/models/levels/mushroom city/npc/elves/duende3.blend" id="4_bff1v"]
+[ext_resource type="PackedScene" uid="uid://ccka3y2ulo6ge" path="res://scenes/components/npcs/behaviors/movement/wander_react_to_player.tscn" id="5_hpwer"]
+[ext_resource type="PackedScene" uid="uid://cxsn6vkkeekiu" path="res://assets/models/levels/mushroom city/npc/elves/duende4.blend" id="5_ptmhp"]
+[ext_resource type="PackedScene" uid="uid://doee6n34cukeu" path="res://assets/models/levels/mushroom city/npc/elves/duende5.blend" id="6_3j2vu"]
+[ext_resource type="PackedScene" uid="uid://dc0ea8u6pbvcl" path="res://assets/models/levels/mushroom city/npc/elves/duende6.blend" id="7_gqrsr"]
+[ext_resource type="PackedScene" uid="uid://rt2ghn4b76a0" path="res://assets/models/levels/mushroom city/npc/elves/duende7.blend" id="8_sqe5y"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g4v7s"]
+radius = 1.3544922
+height = 6.3447266
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 6.0
+radius = 5.0
+
+[node name="Elf" type="CharacterBody3D" unique_id=268711232 node_paths=PackedStringArray("elf_models", "nav_agent", "target_detection_area")]
+script = ExtResource("1_6r6jd")
+elf_models = [NodePath("Models/duende1"), NodePath("Models/duende2"), NodePath("Models/duende3"), NodePath("Models/duende4"), NodePath("Models/duende5"), NodePath("Models/duende6"), NodePath("Models/duende7")]
+nav_agent = NodePath("NavigationAgent3D")
+target_detection_area = NodePath("PlayerDetection")
+metadata/_custom_type_script = "uid://csudaelv6ajs4"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1867979648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005270958, 3.1869507, 0.07990599)
+shape = SubResource("CapsuleShape3D_g4v7s")
+
+[node name="Models" type="Node3D" parent="." unique_id=1629633638]
+
+[node name="duende1" parent="Models" unique_id=282803744 instance=ExtResource("2_6r6jd")]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 0.047064897, 2.920003, -0.057824492)
+
+[node name="duende2" parent="Models" unique_id=355105508 instance=ExtResource("3_7jm0w")]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 0.047064897, 2.8959699, -0.057824492)
+
+[node name="duende3" parent="Models" unique_id=1355673241 instance=ExtResource("4_bff1v")]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 0.047064897, 3.4487276, -0.057824492)
+
+[node name="duende4" parent="Models" unique_id=1698461522 instance=ExtResource("5_ptmhp")]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 0.047064897, 3.4487274, -0.057824492)
+
+[node name="duende5" parent="Models" unique_id=447047143 instance=ExtResource("6_3j2vu")]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 0.047064897, 3.4246945, -0.057824492)
+
+[node name="duende6" parent="Models" unique_id=1481508177 instance=ExtResource("7_gqrsr")]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 0.047064897, 3.3646123, -0.057824492)
+
+[node name="duende7" parent="Models" unique_id=2039405233 instance=ExtResource("8_sqe5y")]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, -0.2823894, 2.8959699, 0.010485414)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1374545339]
+avoidance_enabled = true
+radius = 1.0
+
+[node name="PlayerDetection" type="Area3D" parent="." unique_id=397126445]
+collision_mask = 17
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayerDetection" unique_id=1895072858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+shape = SubResource("CylinderShape3D_g4v7s")
+
+[node name="IdleTimer" type="Timer" parent="." unique_id=939136881]
+one_shot = true
+
+[node name="BehaviorTree" parent="." unique_id=204006586 instance=ExtResource("5_hpwer")]
+
+[node name="LeafCheckTimer" parent="BehaviorTree/CompositeSelector/IdleMovement/IsWaiting" parent_id_path=PackedInt32Array(204006586, 983479136) index="0" unique_id=814160958 node_paths=PackedStringArray("timer")]
+timer = NodePath("../../../../../IdleTimer")
+
+[node name="SetTimer" parent="BehaviorTree/CompositeSelector/IdleMovement/ReachedDestiny" parent_id_path=PackedInt32Array(204006586, 630129433) index="2" unique_id=664655737 node_paths=PackedStringArray("timer")]
+timer = NodePath("../../../../../IdleTimer")
+
+[editable path="BehaviorTree"]

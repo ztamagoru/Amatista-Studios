@@ -59,6 +59,9 @@ one_shot = true
 
 [node name="BehaviorTree" parent="." unique_id=204006586 instance=ExtResource("5_rkwn6")]
 
+[node name="LookAtPlayer" parent="BehaviorTree/CompositeSelector/CheckIfPlayerNear/CompositeSelector/NonShyReaction" parent_id_path=PackedInt32Array(204006586, 1039805876) index="1" unique_id=709209445]
+only_rotate_horizontally = false
+
 [node name="LeafCheckTimer" parent="BehaviorTree/CompositeSelector/IdleMovement/IsWaiting" parent_id_path=PackedInt32Array(204006586, 983479136) index="0" unique_id=814160958 node_paths=PackedStringArray("timer")]
 timer = NodePath("../../../../../IdleTimer")
 
