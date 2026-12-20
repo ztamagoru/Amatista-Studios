@@ -1,2 +1,43 @@
 ~ start
+if is_quest_completed():
+	=> finished
+elif times_talked == 0:
+	=> introduction
+else:
+	=> idle
+
+~ introduction
+do start_city_quests()
+Lucy: ¡No puedo creer que logramos entrar!
+Lucy: Digo... [wait=0.5] Ugh, no sé cómo explicártelo, pero esta zona es algo complicada.
+Lucy: Antes estábamos en el Jardín, ¿te diste cuenta?
+Lucy: Por sus grandes cosechas, era el principal distribuidor de comida para los animales de este bosque.
+Lucy: Bueno, esta es la Ciudad Hongo. Vaya nombre, ¿eh?
+Lucy: Es la parte del bosque con la estructura más organizada. Como verás, en el centro hay un pequeño pueblo.
+Lucy: Es medio complicado que nos dejen entrar porque... [wait=0.5] Bueno, creo que yo no soy la indicada para contártelo.
+Lucy: Preguntale a algún otro animal de aquí qué fue lo que sucedió.
+Lucy: Ah, y por último, este lugar es... muy húmedo.
+Lucy: Caminar, moverse e incluso saltar puede resultar complicado.
+Lucy: ¡Pero no te preocupes! Tengo algo para vos.
+Lucy: Solo necesitás una suela para tu zapato de soga de fibra.
+Lucy: Es un material muy popular en la Patagonia para fabricar zapatos resistentes.
+Lucy: El problema es que solamente tengo la soga. Necesitás encontrar a alguien que pueda tejerla y mejorar tus zapatos.
+Lucy: ¡Buscá a algún animal que sepa tejer!
+do give_fibre_rope()
+=> END
+
+~ idle
+Lucy: Te voy a esperar acá para ir a la siguiente zona.
+Lucy: ¡Y acordate de curar el bosque!
+=> END
+
+~ finished
+Lucy: No me lo puedo creer...
+Lucy: Vos... [wait=0.5] ¡Le devolviste la vida a la Ciudad Hongo!
+Lucy: De hecho, ¡está incluso mejor que antes!
+Lucy: Gracias. Muchas gracias.
+if is_additional_quest_completed():
+	Lucy: Que su fiesta dure muchísimo.
+Lucy: Ahora sigamos, Sofía.
+Lucy: El Nahuelito debe estar cerca.
 => END

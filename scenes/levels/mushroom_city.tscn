@@ -40,9 +40,18 @@
 [ext_resource type="PackedScene" uid="uid://c6ewwenso8rw5" path="res://assets/models/levels/mushroom city/Enviroment/Piso_Test.glb" id="24_wcndy"]
 [ext_resource type="PackedScene" uid="uid://dcjdlndq8kqfs" path="res://scenes/components/puzzles/mushroom city/chest.tscn" id="29_jxnx2"]
 [ext_resource type="PackedScene" uid="uid://dshqciga2ngef" path="res://assets/models/levels/garden/New_Ambient/22.blend" id="32_swlaq"]
+[ext_resource type="Script" uid="uid://bw74y2v2bab20" path="res://scripts/components/npc/mushroom city/mushroom_city_lucy.gd" id="36_h6auh"]
+[ext_resource type="Resource" uid="uid://b2kklr00c63cv" path="res://resources/dialogs/mushroom city/npcs/mushroom_city_pepe.dialogue" id="36_uu3c2"]
+[ext_resource type="Resource" uid="uid://bp08muw7wer82" path="res://resources/items/mushroom city/fibre_rope.tres" id="37_i8fif"]
+[ext_resource type="Script" uid="uid://803wo2lv40ul" path="res://scripts/components/npc/mushroom city/mushroom_city_mayor.gd" id="37_skytt"]
+[ext_resource type="Script" uid="uid://c1bj0q5evhiei" path="res://scripts/components/dialogue_handler.gd" id="38_sy6eb"]
+[ext_resource type="Resource" uid="uid://dpteeryqvayg7" path="res://resources/dialogs/mushroom city/npcs/mushroom_city_lucy.dialogue" id="39_5dgsr"]
+[ext_resource type="Resource" uid="uid://cw2g6kwaxgwp8" path="res://resources/dialogs/mushroom city/npcs/mushroom_city_chinchillon.dialogue" id="39_h6auh"]
 [ext_resource type="PackedScene" uid="uid://bt4w2sivktwil" path="res://assets/models/levels/mushroom city/Enviroment/hongos/hongo amarillo.blend" id="41_skytt"]
 [ext_resource type="PackedScene" uid="uid://boener7krjvsi" path="res://assets/models/levels/mushroom city/Enviroment/hongos/hongoblanco.blend" id="42_7hoo1"]
 [ext_resource type="PackedScene" uid="uid://dn01oeawjs8jr" path="res://assets/models/levels/mushroom city/Enviroment/hongos/hongomarron.blend" id="43_sy6eb"]
+[ext_resource type="Script" uid="uid://dn4wdvjf48w3" path="res://scripts/components/npc/mushroom city/mushroom_city_armadillo.gd" id="45_b6pvj"]
+[ext_resource type="Resource" uid="uid://cobgnuv1u4vkk" path="res://resources/dialogs/mushroom city/npcs/mushroom_city_armadillo.dialogue" id="46_oen21"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_v6nkf"]
 sky_top_color = Color(0.055368565, 0.46664757, 0.75038546, 1)
@@ -557,6 +566,8 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 113.
 shape = SubResource("WorldBoundaryShape3D_3uw73")
 
 [node name="Trees" type="Node3D" parent="Environment" unique_id=513113240]
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
 
 [node name="Arrayan1" type="Node3D" parent="Environment/Trees" unique_id=636190985]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3.0409899, 0)
@@ -1580,20 +1591,70 @@ mesh = SubResource("ArrayMesh_8nove")
 
 [node name="NPCs" type="Node3D" parent="." unique_id=63198289]
 
-[node name="Pepe" parent="NPCs" unique_id=947225545 instance=ExtResource("10_f2vs7")]
+[node name="Pepe" parent="NPCs" unique_id=947225545 node_paths=PackedStringArray("dialogue_handler") instance=ExtResource("10_f2vs7")]
 transform = Transform3D(0.44626424, 0, -0.8949013, 0, 1, 0, 0.8949013, 0, 0.44626424, -118.77405, -7.5609307, 11.182681)
+dialogue_handler = NodePath("DialogueHandler")
+diary_entry_id = &""
 
-[node name="Lucy" parent="NPCs" unique_id=2062187427 instance=ExtResource("11_m2p5p")]
+[node name="DialogueHandler" type="Node" parent="NPCs/Pepe" unique_id=1697506183]
+script = ExtResource("38_sy6eb")
+dialogue = ExtResource("36_uu3c2")
+metadata/_custom_type_script = "uid://c1bj0q5evhiei"
+
+[node name="Lucy" parent="NPCs" unique_id=2062187427 node_paths=PackedStringArray("dialogue_handler") instance=ExtResource("11_m2p5p")]
 transform = Transform3D(-0.59658045, 0, -0.80255324, 0, 1, 0, 0.80255324, 0, -0.59658045, 216.17966, -3.4246619, -18.917583)
+script = ExtResource("36_h6auh")
+additional_quest_id = &"mushroom_main_quest"
+quest_item_id = ExtResource("37_i8fif")
+quest_id = &"heal_mushroom_city"
+can_offer_quest = true
+required_objective_id = null
+dialogue_handler = NodePath("DialogueHandler")
 
-[node name="Mayor" parent="NPCs" unique_id=1136648616 instance=ExtResource("12_wqprt")]
+[node name="DialogueHandler" type="Node" parent="NPCs/Lucy" unique_id=1602368035]
+script = ExtResource("38_sy6eb")
+dialogue = ExtResource("39_5dgsr")
+metadata/_custom_type_script = "uid://c1bj0q5evhiei"
+
+[node name="Mayor" parent="NPCs" unique_id=1136648616 node_paths=PackedStringArray("dialogue_handler") instance=ExtResource("12_wqprt")]
 transform = Transform3D(-0.58545583, 0, -0.8107043, 0, 1, 0, 0.8107043, 0, -0.58545583, -27.200125, -5.09422, -35.284195)
+script = ExtResource("37_skytt")
+first_deliver_objective_id = &"collect_fiber_rope"
+first_deliver_dialogue_title = "fibre_rope"
+second_deliver_objective_id = &"give_cuckoo"
+second_deliver_dialogue_title = "right_cuckoo"
+quest_id = &"mushroom_main_quest"
+required_objective_id = null
+dialogue_handler = NodePath("DialogueHandler")
 
-[node name="Arma" parent="NPCs" unique_id=974763538 instance=ExtResource("13_suvmh")]
+[node name="DialogueHandler" type="Node" parent="NPCs/Mayor" unique_id=1692291531]
+script = ExtResource("38_sy6eb")
+dialogue = ExtResource("39_h6auh")
+metadata/_custom_type_script = "uid://c1bj0q5evhiei"
+
+[node name="Arma" parent="NPCs" unique_id=974763538 node_paths=PackedStringArray("dialogue_handler") instance=ExtResource("13_suvmh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.913208, -1.6918024, 219.64001)
+script = ExtResource("45_b6pvj")
+twin = 0
+objective_id = &""
+dialogue_handler = NodePath("DialogueHandler")
 
-[node name="Dillo" parent="NPCs" unique_id=2094836041 instance=ExtResource("14_n6ofk")]
+[node name="DialogueHandler" type="Node" parent="NPCs/Arma" unique_id=1774735367]
+script = ExtResource("38_sy6eb")
+dialogue = ExtResource("46_oen21")
+metadata/_custom_type_script = "uid://c1bj0q5evhiei"
+
+[node name="Dillo" parent="NPCs" unique_id=2094836041 node_paths=PackedStringArray("dialogue_handler") instance=ExtResource("14_n6ofk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -404.70865, 4.373751, 191.90964)
+script = ExtResource("45_b6pvj")
+twin = 1
+objective_id = &""
+dialogue_handler = NodePath("DialogueHandler")
+
+[node name="DialogueHandler" type="Node" parent="NPCs/Dillo" unique_id=138022833]
+script = ExtResource("38_sy6eb")
+dialogue = ExtResource("46_oen21")
+metadata/_custom_type_script = "uid://c1bj0q5evhiei"
 
 [node name="MapTransition3D" type="Area3D" parent="." unique_id=676480466]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 259.68317, -6.3501673, 3.4567575)

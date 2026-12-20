@@ -42,3 +42,6 @@ func interact() -> void:
 			"start",
 			[self, dialogue_handler]
 		)
+
+func can_be_interacted_with() -> bool:
+	return true

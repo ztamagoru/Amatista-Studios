@@ -1,2 +1,89 @@
 ~ start
+if is_quest_completed():
+	if is_dillo():
+		=> dillo_finished
+	else:
+		=> arma_finished
+elif is_twin_objective_active():
+	if is_dillo():
+		=> dillo_introduction
+	else:
+		=> arma_introduction
+else:
+	if is_dillo():
+		=> dillo_idle
+	else:
+		=> arma_idle
+
+
+# DILLO
+
+~ dillo_introduction
+Dillo: ¡Ah! ¡Así que vos sos la visitante de la que tanto hablan!
+Dillo: Me llamo Dillo. ¿Qué te trae por estos lados?
+Sofía: Estoy buscando un cucú. Pepe me dijo que ustedes podrían saber dónde encontrarlo.
+Dillo: ...
+Dillo: Ya veo. Así que finalmente alguien vino a buscarlo.
+Dillo: No voy a mentirte, no estoy orgulloso de lo que hicimos.
+Dillo: Pero mi hermano y yo no siempre estuvimos de acuerdo con las decisiones que tomamos.
+Sofía: ¿Podrías ayudarme a encontrarlo?
+Dillo: ¡Claro! Aunque no puedo decirte exactamente dónde está...
+Dillo: Hay algo que tenés que entender primero.
+Dillo: La noche es de un color, y el amanecer y el atardecer son de otro.
+Dillo: Siempre le tenemos miedo a la noche, pero pocas veces nos detenemos a apreciar el atardecer o agradecer el amanecer.
+Sofía: ¿Y qué se supone que significa eso?
+Dillo: ¡Je, je! Eso tendrás que descubrirlo vos.
+Dillo: Pensalo bien. A veces, las cosas más importantes están justo delante de nuestros ojos.
+=> END
+
+
+~ dillo_idle
+Dillo: ¿Todavía no descubriste qué significa mi pista?
+Dillo: La noche es de un color, y el amanecer y el atardecer son de otro.
+Dillo: No deberíamos tenerle miedo a la noche y olvidarnos de apreciar los otros momentos del día.
+=> END
+
+
+~ dillo_finished
+Dillo: ¡Así que finalmente recuperaste el cucú!
+Dillo: Me alegra saber que todavía hay alguien dispuesto a hacer las cosas bien.
+Dillo: Me uniré a la danza más tarde.
+Dillo: Primero quiero ver ese cucú funcionando otra vez.
+=> END
+
+
+# ARMA
+
+~ arma_introduction
+Arma: ¿Qué querés?
+Sofía: ¿Vos sos Arma? Estoy buscando el cucú que ustedes escondieron.
+Arma: ...
+Arma: Así que Pepe finalmente abrió la boca.
+Sofía: No vine a discutir. Solo quiero recuperar el cucú.
+Arma: ¿Y para qué? ¿Para devolvérselo a esos duendes que nos trataron como si no valiéramos nada?
+Sofía: El alcalde quiere reunir a todos otra vez. Tu hermano también quiere que las cosas cambien.
+Arma: ¿Dillo?
+Sofía: Sí. Me dijo que no está orgulloso de lo que hicieron.
+Arma: ...
+Arma: Mi hermano siempre fue demasiado bueno para este lugar.
+Arma: Supongo que no tiene sentido seguir aferrándonos a lo que pasó.
+Arma: Escuchá bien. A los duendes no les gusta que arranquen las cosas de su identidad.
+Arma: Por eso, para abrir lo escondido, deberán dejar y arrancar su ego a un lado.
+Sofía: ¿Dejar su ego a un lado...?
+Arma: Es todo lo que voy a decirte.
+Arma: Si de verdad querés encontrarlo, vas a tener que pensar un poco.
+=> END
+
+
+~ arma_idle
+Arma: ¿Todavía no encontraste lo que buscás?
+Arma: Arrancá su ego y usalo.
+=> END
+
+
+~ arma_finished
+Arma: Así que lo encontraste...
+Arma: Supongo que ya no hay motivos para seguir escondiéndonos.
+Arma: Iré a festejar.
+Arma: Pero primero quiero ir a saludar a mi hermano.
 => END

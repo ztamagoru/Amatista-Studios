@@ -33,7 +33,7 @@ func _physics_process(_delta: float) -> void:
 			candidates.append(area)
 	
 	for body in get_overlapping_bodies():
-		if body is NPC3D and body.dialogue_handler != null:
+		if body is NPC3D and body.dialogue_handler != null and body.can_be_interacted_with():
 			candidates.append(body)
 	
 	candidates.sort_custom(func(a,b): return a.global_position.distance_to(global_position) < b.global_position.distance_to(global_position))

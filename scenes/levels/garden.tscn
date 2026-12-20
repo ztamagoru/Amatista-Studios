@@ -16,7 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://74paxdx57imv" path="res://scenes/components/npcs/jorge.tscn" id="7_sphon"]
 [ext_resource type="PackedScene" uid="uid://qo42s8wkj658" path="res://scenes/components/sick environment/trees/tree_arrayan_2.tscn" id="8_2yqtw"]
 [ext_resource type="Resource" uid="uid://bn0lou4d1irth" path="res://resources/dialogs/garden/garden_pumpkins.dialogue" id="8_cjej2"]
-[ext_resource type="Script" uid="uid://diap6ybfuf56t" path="res://scripts/components/npc/npcs/garden_jorge.gd" id="8_udanu"]
+[ext_resource type="Script" uid="uid://diap6ybfuf56t" path="res://scripts/components/npc/garden/garden_jorge.gd" id="8_udanu"]
 [ext_resource type="PackedScene" uid="uid://cbfobuwmfg1rt" path="res://scenes/components/sick environment/trees/tree_arrayan_3.tscn" id="9_64guk"]
 [ext_resource type="Resource" uid="uid://3076rb6xddyu" path="res://resources/dialogs/garden/garden_jorge.dialogue" id="9_qf7ro"]
 [ext_resource type="PackedScene" uid="uid://ccy1cnrupwn6t" path="res://scenes/components/sick environment/trees/tree_arrayan_4.tscn" id="10_sphon"]

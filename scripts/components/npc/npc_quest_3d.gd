@@ -20,6 +20,31 @@ class_name NPCQuest3D
 		notify_property_list_changed()
 @export var deliver_dialogue_title : String
 
+@export_group("Interaction")
+@export var required_objective_id : StringName
+
+# --
+
+func can_be_interacted_with() -> bool:
+	if required_objective_id.is_empty(): return true
+	
+	var quest := _get_quest()
+	if quest == null: return false
+	
+	for objective in quest.objectives:
+		if objective == null or objective.id != required_objective_id: continue
+		return QuestManager.can_progress_objective(quest, required_objective_id)
+	
+	for subquest in get_active_subquests():
+		if subquest == null: continue
+		
+		for objective in subquest.objectives:
+			if objective == null or objective.id != required_objective_id: continue
+			
+			return QuestManager.can_progress_objective(subquest, required_objective_id )
+	
+	return false
+
 # --
 
 func _get_quest() -> QuestResource:

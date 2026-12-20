@@ -1,2 +1,27 @@
 ~ start
+=> introduction
+
+
+~ introduction
+[i]Espera... ¡Ese hongo se movió![/i]
+Pepe: H... hola.
+[i]Es un pequeño duende, muy tierno.[/i]
+Pepe: Sé que no me conocés, pero... escuché la conversación que tuviste con el alcalde.
+[i]... ¿Huh?[/i]
+Pepe: ¡N... no porque sea un chismoso!
+Pepe: ¡Es que sé dónde podría estar el cucú que estás buscando!
+Pepe: Verás, yo soy el Hongo Pepe. Soy un duende que se identifica como hongo. ¿Te digo por qué?
+Pepe: ¡Porque los duendes de aquí son muy malos! Siempre critican a los animales que van y vienen.
+Pepe: Ni siquiera tienen respeto por el mismísimo alcalde.
+[i]Pepe se enojó y dio una pequeña patadita al suelo.[/i]
+Pepe: Por eso no quiero volver a esa aldea... pero, la verdad, me gustaría arreglar las cosas.
+Pepe: Quién sabe, ¡hasta podría dejar de estar solito aquí!
+Sofía: Dime, Pepe, ¿dónde está el cucú?
+Pepe: Lo tienen encerrado en algún lugar de esta zona. En una especie de... cofre.
+Pepe: Pero tenés que saber que la llave está en manos de dos animales: los Gemelos Armadillos.
+Pepe: Son rudos y engañosos.
+Sofía: Encontraré el cofre y a los gemelos. ¿Sabés algo más?
+[i]Pepe negó con la cabeza.[/i]
+Pepe: G... gracias por escucharme.
+do report_event()
 => END

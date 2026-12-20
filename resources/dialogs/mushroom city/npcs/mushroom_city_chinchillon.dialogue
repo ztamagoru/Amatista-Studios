@@ -1,2 +1,135 @@
 ~ start
+if is_quest_completed():
+	=> idle_finished
+elif is_any_objective_completed(second_deliver_objective_id):
+	=> idle_festival
+elif is_any_objective_completed(first_deliver_objective_id):
+	=> cuckoo_hint
+elif times_talked == 0:
+	=> introduction
+else:
+	=> idle_intro
+
+
+~ introduction
+Alcalde: ¿Un visitante?
+Alcalde: No suelo recibir muchos por aquí últimamente.
+Alcalde: Escuché unos rumores sobre alguien que entró al bosque recientemente para... [wait=0.5] intentar curarlo.
+Alcalde: Es una tarea difícil... [wait=0.5] y más en este lugar.
+Alcalde: ¿Sabes lo que ocurre aquí, verdad?
+Sofía: No, todavía no.
+Alcalde: Como alcalde, conozco muy bien la historia de este lugar.
+Alcalde: La Ciudad Hongo solía estar llena de habitantes. [wait=0.5] Duendes por todas partes, en esta plaza y sus alrededores.
+Alcalde: Vivían en una comunidad cerrada, pero feliz. Tenían sus propias costumbres y tradiciones.
+Alcalde: Una de las más populares era reunirse cada tanto para bailar en la plaza, acompañados por la música del reloj cucú.
+Alcalde: Era todo un espectáculo para ellos.
+Witsi-Witsi: Psspspsps...
+Alcalde: ¡Sí, sí! Ya estoy llegando a esa parte.
+[i]A veces parece que el alcalde habla solo... ¿De dónde vendrá ese sonido?[/i]
+Alcalde: Cuando el bosque enfermó, algunos animales comenzaron a emigrar hacia distintas zonas.
+Alcalde: Pero aquí no fueron muy bien recibidos.
+Alcalde: Los duendes empezaron a despreciarlos, no los invitaban a sus fiestas y querían que se fueran a toda costa.
+Alcalde: Y los animales, en respuesta, les robaron el cucú al reloj.
+Alcalde: Los duendes, frustrados, dejaron de festejar e incluso comenzaron a pelearse entre ellos.
+Alcalde: Todo... [wait=0.5] se derrumbó.
+Sofía: Lo lamento mucho. Debió ser lindo mientras duró.
+Alcalde: Lo era...
+Sofía: Pero puede volver a serlo. Esos tiempos podrán regresar, y hasta ser mejores.
+Sofía: Voy a hacer lo que pueda. Te lo prometo.
+Witsi-Witsi: Psspsps...
+[i]Una pequeña araña salió del bolsillo del alcalde.[/i]
+[i]Ahora entiendo de dónde venían esos susurros.[/i]
+Witsi-Witsi: Va a ser un largo viaje. Dinos si podemos ayudarte en algo.
+=> END
+
+
+~ idle_intro
+Alcalde: ¡Qué bueno recibir una visita!
+Witsi-Witsi: Psspsps...
+Alcalde: ¡Ya sé, ya sé! No hace falta que me lo recuerdes.
+Alcalde: Si necesitas algo, no dudes en acercarte.
+=> END
+
+~ fibre_rope
+[i]Le mostré la soga de fibra que tenía encima.[/i]
+Alcalde: ¡Ah! ¡Una soga de fibra! ¡Justo lo que necesitábamos!
+Alcalde: Witsi-Witsi, ¿crees que podrías ayudarnos?
+Witsi-Witsi: ¡Por supuesto! ¡Dámela!
+[i]La araña tomó la soga y comenzó a tejer a toda velocidad.[/i]
+Alcalde: Mi compañera es muy útil, ¿no crees? Teje abrigos para mí y para los habitantes que lo necesitan.
+Witsi-Witsi: ¡No me digas mascota, viejo!
+[i]En unos instantes, Witsi-Witsi terminó de fabricar una plantilla para el zapato de Sofía.[/i]
+Witsi-Witsi: ¡Sofía, aquí tienes!
+do Globals.player.unlock_skill(&"jump")
+Alcalde: Con esto podrás moverte mucho mejor por aquí.
+Witsi-Witsi: ¡Y saltar más alto! Mis habilidades para tejer están a otro nivel.
+=> cuckoo_hint
+
+~ cuckoo_hint
+Alcalde: Todavía queda mucho por hacer por acá.
+Alcalde: ¿Has descubierto algo sobre el reloj cucú?
+Sofía: Todavía no, pero voy a encontrarlo.
+Alcalde: Ese reloj era muy importante para los habitantes de aquí.
+Alcalde: Sin su música, las reuniones dejaron de tener sentido.
+Witsi-Witsi: Y sin las reuniones, todos terminaron distanciándose todavía más.
+Alcalde: Si logras recuperar el cucú, quizás podamos hacer que las cosas vuelvan a ser como antes.
+Alcalde: Aunque primero tendremos que conseguir que todos vuelvan a confiar entre ellos.
+=> END
+
+
+~ right_cuckoo
+Alcalde: ¿Qué es eso que traes?
+[i]Le mostré el cucú.[/i]
+Alcalde: ¡El cucú! ¡Lo encontraste!
+Alcalde: ¡Por todos los hongos de este bosque! ¡No puedo creerlo!
+Alcalde: Después de tanto tiempo...
+Witsi-Witsi: ¡Dámelo! ¡Tenemos que devolverlo a su lugar!
+[i]Entre los dos, colocaron nuevamente el cucú en el reloj.[/i]
+Alcalde: Ahora... [wait=0.5] creo que debería funcionar.
+[i]Una música comenzó a salir del reloj, seguida por el característico sonido del cucú.[/i]
+[i]Cu-Cú... Cu-Cú...[/i]
+Witsi-Witsi: ¡Muchas gracias, Sofía!
+Alcalde: ¡Lo conseguiste! ¡El reloj vuelve a funcionar!
+Alcalde: Pero... [wait=0.5] todavía falta algo.
+Alcalde: Los habitantes siguen sin acercarse. Después de tanto tiempo, no será fácil que vuelvan a confiar entre ellos.
+Witsi-Witsi: ¡Alguien tiene que dar el primer paso!
+Alcalde: Tienes razón. Necesitamos que alguien les demuestre que pueden volver a estar juntos.
+=> END
+
+
+~ idle_festival
+Alcalde: ¿Has visto a alguno de los habitantes acercarse al reloj?
+Alcalde: La música volvió, pero todavía necesitamos que todos se animen a participar.
+Witsi-Witsi: ¡No podemos organizar un festival si nadie quiere bailar!
+Alcalde: Alguien tendrá que dar el primer paso...
+=> END
+
+
+~ festival_start
+Alcalde: ¡Ah! ¡Justo estábamos hablando de ti!
+Alcalde: El reloj ya está funcionando, pero los habitantes todavía no se animan a acercarse.
+Witsi-Witsi: ¡Alguien tiene que empezar a bailar!
+Sofía: ¡Yo puedo intentarlo!
+Alcalde: ¿De verdad? ¡Eso sería maravilloso!
+Alcalde: ¡Bien! Presta atención a mis indicaciones y podrás seguir los pasos.
+Alcalde: ¡Vamos a mostrarles cómo se hace!
+=> END
+
+
+~ festival_completed
+[i]Los animales comenzaron a acercarse al reloj. Incluso los duendes se animaron a salir de sus escondites.[/i]
+[i]Poco a poco, todos comenzaron a bailar juntos en la plaza.[/i]
+Alcalde: No lo puedo creer... ¡Está funcionando!
+[i]El alcalde se quitó el monóculo para secarse una pequeña lágrima.[/i]
+Alcalde: Muchas gracias, Sofía... [wait=0.5] Estamos eternamente agradecidos.
+Witsi-Witsi: ¡Y siempre serás bienvenida aquí!
+Sofía: Me alegra haber podido ayudar.
+Alcalde: ¡Ahora sí! ¡A disfrutar de la fiesta!
+=> END
+
+
+~ idle_finished
+Alcalde: ¡A disfrutar de la fiesta!
+Witsi-Witsi: ¡Y no te olvides de visitarnos de vez en cuando!
+Alcalde: ¡Esta plaza siempre tendrá un lugar para ti!
 => END

@@ -29,13 +29,8 @@ transitions = ["Start", "ArmatureAction", SubResource("AnimationNodeStateMachine
 [sub_resource type="BoxShape3D" id="BoxShape3D_fbwj1"]
 size = Vector3(7, 10.528986, 7)
 
-[node name="Mayor" type="CharacterBody3D" unique_id=2062187427 node_paths=PackedStringArray("nav_agent", "target_detection_area", "anim_tree")]
+[node name="Mayor" type="CharacterBody3D" unique_id=2062187427]
 script = ExtResource("1_ftbox")
-diary_entry_id = &"lucy"
-speed = 5.0
-nav_agent = NodePath("NavigationAgent3D")
-target_detection_area = NodePath("PlayerDetection")
-anim_tree = NodePath("AnimationTree")
 metadata/_custom_type_script = "uid://jcqyuur4jml2"
 
 [node name="InteractionMarker" type="AnimatedSprite3D" parent="." unique_id=1065127807]
@@ -48,8 +43,8 @@ metadata/_custom_type_script = "uid://dbyh0ac8p2iqp"
 [node name="mayor" parent="." unique_id=489601962 instance=ExtResource("4_ftbox")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.1475415, -5.536281, 0)
 
-[node name="Skeleton3D" parent="mayor/Armature" parent_id_path=PackedInt32Array(489601962, 1220872107) index="0" unique_id=783207005]
-bones/0/position = Vector3(0, 0, 0)
+[node name="Skeleton3D" parent="mayor/Armature" parent_id_path=PackedInt32Array(489601962, 1174374893) index="0" unique_id=304339570]
+bones/0/position = Vector3(0, 0.18011472, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1748639179]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.7895813, 0)
