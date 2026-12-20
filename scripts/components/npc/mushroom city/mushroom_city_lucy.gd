@@ -8,6 +8,7 @@ extends NPCQuest3D
 
 @export_group("Quest Item")
 @export var quest_item_id : ItemResource
+@export var quest_item_diary_entry : StringName
 
 # --
 

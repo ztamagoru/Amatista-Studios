@@ -2041,6 +2041,7 @@ transform = Transform3D(-0.59658045, 0, -0.80255324, 0, 1, 0, 0.80255324, 0, -0.
 script = ExtResource("36_h6auh")
 additional_quest_id = &"mushroom_main_quest"
 quest_item_id = ExtResource("37_i8fif")
+quest_item_diary_entry = &"fibre_rope"
 quest_id = &"heal_mushroom_city"
 can_offer_quest = true
 required_objective_id = null

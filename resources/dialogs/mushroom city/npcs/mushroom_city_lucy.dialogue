@@ -24,6 +24,7 @@ Lucy: Es un material muy popular en la Patagonia para fabricar zapatos resistent
 Lucy: El problema es que solamente tengo la soga. Necesitás encontrar a alguien que pueda tejerla y mejorar tus zapatos.
 Lucy: ¡Buscá a algún animal que sepa tejer!
 do give_fibre_rope()
+do DiaryEntriesManager.unlock_entry(quest_item_diary_entry) 
 => END
 
 ~ idle
