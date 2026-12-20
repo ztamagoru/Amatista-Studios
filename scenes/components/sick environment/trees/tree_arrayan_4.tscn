@@ -9,9 +9,10 @@
 height = 4.983528
 radius = 0.43066406
 
-[node name="TreeArrayan4" type="StaticBody3D" unique_id=1920819113 groups=["sick_environment"]]
+[node name="TreeArrayan4" type="StaticBody3D" unique_id=1920819113 node_paths=PackedStringArray("meshes") groups=["sick_environment"]]
 transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
 script = ExtResource("1_yjqbq")
+meshes = [NodePath("arbolarrayan22/arbolarrayan22")]
 metadata/_custom_type_script = "uid://c3q2ehkn7jdg5"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2116187680]
@@ -21,7 +22,7 @@ shape = SubResource("CylinderShape3D_ppyta")
 [node name="arbolarrayan22" parent="." unique_id=948649414 instance=ExtResource("6_c12gf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.1882544, 0.18667674)
 
-[node name="arbolarrayan22" parent="arbolarrayan22" index="0" unique_id=576811625]
+[node name="arbolarrayan22" parent="arbolarrayan22" index="0" unique_id=1567468445]
 lod_bias = 0.25
 surface_material_override/0 = ExtResource("3_3tumg")
 surface_material_override/1 = ExtResource("4_skpa0")
