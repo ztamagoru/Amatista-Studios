@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://bp08muw7wer82"]
+
+[ext_resource type="Script" uid="uid://43121g5l01co" path="res://resources/items/item_resource.gd" id="1_s3nqs"]
+
+[resource]
+script = ExtResource("1_s3nqs")
+id = &"fibre_rope"
+name = &"Soga de fibra"
+metadata/_custom_type_script = "uid://43121g5l01co"

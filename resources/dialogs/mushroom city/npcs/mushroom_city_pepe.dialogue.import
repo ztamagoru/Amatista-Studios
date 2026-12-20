@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://b2kklr00c63cv"
+path="res://.godot/imported/mushroom_city_pepe.dialogue-91241d98e4d2022677874c53c0888803.tres"
+
+[deps]
+
+source_file="res://resources/dialogs/mushroom city/npcs/mushroom_city_pepe.dialogue"
+dest_files=["res://.godot/imported/mushroom_city_pepe.dialogue-91241d98e4d2022677874c53c0888803.tres"]
+
+[params]
+
+defaults=true

@@ -7,6 +7,8 @@
 script = ExtResource("1_wrp7o")
 id = &"collect_fiber_rope"
 description = "Lucy me entregó una soga de fibra. Debo encontrar a alguien que pueda utilizarla para fabricar una suela."
+type = 2
+item_id = &"fibre_rope"
 metadata/_custom_type_script = "uid://irg1osbq3q4l"
 
 [resource]

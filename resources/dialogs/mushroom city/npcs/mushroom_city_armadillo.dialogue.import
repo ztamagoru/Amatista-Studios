@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cobgnuv1u4vkk"
+path="res://.godot/imported/mushroom_city_armadillo.dialogue-973255940b4c5f303b53573dd5c39c6b.tres"
+
+[deps]
+
+source_file="res://resources/dialogs/mushroom city/npcs/mushroom_city_armadillo.dialogue"
+dest_files=["res://.godot/imported/mushroom_city_armadillo.dialogue-973255940b4c5f303b53573dd5c39c6b.tres"]
+
+[params]
+
+defaults=true

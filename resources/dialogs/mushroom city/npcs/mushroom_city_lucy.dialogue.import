@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://dpteeryqvayg7"
+path="res://.godot/imported/mushroom_city_lucy.dialogue-53913cefcd60890c8e1af3d3947ca302.tres"
+
+[deps]
+
+source_file="res://resources/dialogs/mushroom city/npcs/mushroom_city_lucy.dialogue"
+dest_files=["res://.godot/imported/mushroom_city_lucy.dialogue-53913cefcd60890c8e1af3d3947ca302.tres"]
+
+[params]
+
+defaults=true

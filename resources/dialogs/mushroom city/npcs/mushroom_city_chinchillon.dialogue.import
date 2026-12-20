@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cw2g6kwaxgwp8"
+path="res://.godot/imported/mushroom_city_chinchillon.dialogue-039c11af025a270821666315bb26d0bb.tres"
+
+[deps]
+
+source_file="res://resources/dialogs/mushroom city/npcs/mushroom_city_chinchillon.dialogue"
+dest_files=["res://.godot/imported/mushroom_city_chinchillon.dialogue-039c11af025a270821666315bb26d0bb.tres"]
+
+[params]
+
+defaults=true
