@@ -16,7 +16,7 @@ func remove_item(item : ItemResource, amount : int = 1) -> bool:
 	
 	items[item] -= amount
 	
-	if items[item] >= 0: items.erase(item)
+	if items[item] <= 0: items.erase(item)
 	
 	save_inventory()
 	

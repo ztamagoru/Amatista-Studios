@@ -2170,6 +2170,8 @@ shape = SubResource("CylinderShape3D_gkiak")
 
 [node name="Pepe" parent="NPCs" unique_id=947225545 node_paths=PackedStringArray("dialogue_handler") instance=ExtResource("10_f2vs7")]
 transform = Transform3D(0.44626424, 0, -0.8949013, 0, 1, 0, 0.8949013, 0, 0.44626424, -118.77405, -7.5609307, 11.182681)
+quest_id = &"mushroom_cuckoo_quest"
+event_id = &"pepe_talked"
 dialogue_handler = NodePath("DialogueHandler")
 diary_entry_id = &""
 
@@ -2212,7 +2214,8 @@ metadata/_custom_type_script = "uid://c1bj0q5evhiei"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.913208, -1.6918024, 219.64001)
 script = ExtResource("45_b6pvj")
 twin = 0
-objective_id = &""
+objective_id = &"open_cuckoo_chest"
+quest_id = &"mushroom_cuckoo_quest"
 dialogue_handler = NodePath("DialogueHandler")
 
 [node name="DialogueHandler" type="Node" parent="NPCs/Arma" unique_id=1774735367]
@@ -2224,7 +2227,8 @@ metadata/_custom_type_script = "uid://c1bj0q5evhiei"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -404.70865, 4.373751, 191.90964)
 script = ExtResource("45_b6pvj")
 twin = 1
-objective_id = &""
+objective_id = &"open_cuckoo_chest"
+quest_id = &"mushroom_cuckoo_quest"
 dialogue_handler = NodePath("DialogueHandler")
 
 [node name="DialogueHandler" type="Node" parent="NPCs/Dillo" unique_id=138022833]

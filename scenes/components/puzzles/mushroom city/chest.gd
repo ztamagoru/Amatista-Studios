@@ -47,15 +47,11 @@ func interact() -> void:
 		_execute_dialogue(self, "idle")
 		return
 	
-	var available_indices : Array[ItemResource] = []
+	var available_indices : Array[int] = []
 	
 	for i in range(required_items.size()):
 		var item = required_items[i]
 		var placed_count : int = placed_item_indices.count(i)
-		var required_count : int = 0
-		
-		for j in range(required_items.size()):
-			if required_items[j] == item: required_count += 1
 		
 		if placed_count > 0: continue
 		if InventoryManager.get_amount(item) > 0:
@@ -71,6 +67,8 @@ func interact() -> void:
 	if not InventoryManager.remove_item(selected_item): return
 	
 	placed_item_indices.append(selected_index)
+	placed_items.append(selected_item)
+	
 	_place_item_visual(selected_index)
 	
 	_save_state()
@@ -87,6 +85,7 @@ func _complete_puzzle() -> void:
 	if anim_player.has_animation(completed_animation): anim_player.play(completed_animation)
 	
 	InventoryManager.add_items(reward_item)
+	QuestManager.report_item_collected(reward_item.id)
 	
 	_save_state()
 
