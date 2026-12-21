@@ -82,10 +82,17 @@ func _complete_puzzle() -> void:
 	can_interact = false
 	
 	if anim_player == null: return
-	if anim_player.has_animation(completed_animation): anim_player.play(completed_animation)
+	if anim_player.has_animation(completed_animation):
+		anim_player.play(completed_animation)
+		
+		# acá metés el sonido de que se abre el cofre
+		
+		await anim_player.animation_finished
 	
 	InventoryManager.add_items(reward_item)
 	QuestManager.report_item_collected(reward_item.id)
+	
+	# acá no sé si es que querés agregar un sonido como cuando obtiene el item
 	
 	_save_state()
 
