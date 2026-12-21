@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://d1fi6lekpsbkn"
-path="res://.godot/imported/Reloj_cucu.glb-8dea0a8546f6fef4bd20b4e816b768de.scn"
+uid="uid://bee3h6fur04b"
+path="res://.godot/imported/Reloj_cucu.glb-129bcefdd29679d7688ccb300020ceb9.scn"
 
 [deps]
 
-source_file="res://assets/models/levels/mushroom city/Reloj/Reloj_cucu.glb"
-dest_files=["res://.godot/imported/Reloj_cucu.glb-8dea0a8546f6fef4bd20b4e816b768de.scn"]
+source_file="res://assets/models/levels/mushroom city/Reloj  cucu/Reloj_cucu.glb"
+dest_files=["res://.godot/imported/Reloj_cucu.glb-129bcefdd29679d7688ccb300020ceb9.scn"]
 
 [params]
 

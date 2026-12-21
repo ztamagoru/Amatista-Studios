@@ -8,6 +8,7 @@
 [ext_resource type="Resource" uid="uid://cq5mcco6o40x4" path="res://resources/items/mushroom city/mushroom_sunset.tres" id="5_6u18p"]
 [ext_resource type="Resource" uid="uid://2nhnbenqvboa" path="res://resources/items/mushroom city/cuckoo.tres" id="6_8hrrv"]
 [ext_resource type="Script" uid="uid://c1bj0q5evhiei" path="res://scripts/components/dialogue_handler.gd" id="7_eug58"]
+[ext_resource type="PackedScene" uid="uid://pis38a2e1a03" path="res://assets/models/levels/mushroom city/Reloj  cucu/cucu.blend" id="8_bxcq3"]
 [ext_resource type="Resource" uid="uid://dmetur06xibio" path="res://resources/dialogs/mushroom city/mushroom_chest.dialogue" id="9_6u18p"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
@@ -36,7 +37,7 @@ metadata/_custom_type_script = "uid://1u8ydfc5yiss"
 [node name="Cofre" parent="." unique_id=1403501235 instance=ExtResource("2_1tjrj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0920314, -0.59383535, 0)
 
-[node name="Cube_001" parent="Cofre" index="1" unique_id=542419613]
+[node name="Cube_001" parent="Cofre" index="1" unique_id=1083077298]
 transform = Transform3D(1.5062785, 0, 0, 0, -1.2594632, -3.531247e-07, 0, 1.9017365e-07, -2.3386393, -2.601169, 1.8907528, 0.19816317)
 
 [node name="Marker3D" type="Marker3D" parent="Cofre/Cube_001" index="0" unique_id=594820639]
@@ -47,6 +48,12 @@ transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0.99684095, -0.900403
 
 [node name="Marker3D3" type="Marker3D" parent="Cofre/Cube_001" index="2" unique_id=1895224371]
 transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0.99684095, -0.9004035, 0.62448084)
+
+[node name="Cucu" type="Node3D" parent="Cofre" unique_id=149631126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0920314, 0.59383535, 0)
+
+[node name="cucu2" parent="Cofre/Cucu" unique_id=416291242 instance=ExtResource("8_bxcq3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5465946, 0.25904799)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=985266866]
 
