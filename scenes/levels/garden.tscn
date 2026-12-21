@@ -1544,7 +1544,7 @@ navigation_mesh = SubResource("NavigationMesh_241ex")
 mesh = SubResource("CylinderMesh_yf5fn")
 
 [node name="Lucy" parent="Environment/NPCs" unique_id=460240726 node_paths=PackedStringArray("dialogue_handler", "nav_region", "target_look") instance=ExtResource("4_32lya")]
-transform = Transform3D(0.69110036, 0, -0.7227589, 0, 1, 0, 0.7227589, 0, 0.69110036, 75.11682, 3.4753456, -16.071283)
+transform = Transform3D(0.69110036, 0, -0.7227589, 0, 1, 0, 0.7227589, 0, 0.69110036, 75.117, 4.291, -16.071)
 quest_id = &"heal_garden"
 can_offer_quest = true
 event_id = &"talked_to_lucy"
@@ -1578,7 +1578,7 @@ min_duration = 0.5
 max_duration = 3.0
 
 [node name="Jorge" parent="Environment/NPCs" unique_id=1709419815 node_paths=PackedStringArray("dialogue_handler", "nav_region", "target_look") instance=ExtResource("7_sphon")]
-transform = Transform3D(-0.061048593, 0, -0.9981348, 0, 1, 0, 0.9981348, 0, -0.061048593, -88.48565, 4.2832656, -77.9451)
+transform = Transform3D(-0.061048593, 0, -0.9981348, 0, 1, 0, 0.9981348, 0, -0.061048593, -88.486, 4.291, -77.945)
 script = ExtResource("8_udanu")
 reward_collectible_id = &"diente_de_leon"
 quest_id = &"jorge_flowers"

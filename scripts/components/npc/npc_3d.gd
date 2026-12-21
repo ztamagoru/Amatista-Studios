@@ -30,7 +30,7 @@ var is_closest : bool = false
 # --
 
 func _ready() -> void:
-	pass
+	if not nav_agent == null: nav_agent.velocity_computed.connect(_on_velocity_computed)
 
 func interact() -> void:
 	if not diary_entry_id.is_empty():
@@ -45,3 +45,9 @@ func interact() -> void:
 
 func can_be_interacted_with() -> bool:
 	return true
+
+# --
+
+func _on_velocity_computed(safe_velocity : Vector3) -> void:
+	velocity = safe_velocity
+	move_and_slide()

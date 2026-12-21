@@ -58,11 +58,11 @@ metadata/_custom_type_script = "uid://dbyh0ac8p2iqp"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.0484836, 0.20967007)
 metadata/_edit_group_ = true
 
-[node name="Armature_001" parent="jorge" index="0" unique_id=1793877808]
+[node name="Armature_001" parent="jorge" index="0" unique_id=1846811435]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36282945, 5.6507044, -0.2381401)
 
-[node name="Skeleton3D" parent="jorge/Armature_001" index="0" unique_id=1840092614]
-bones/0/position = Vector3(0.18057226, 0.0016496044, -5.6464614e-11)
+[node name="Skeleton3D" parent="jorge/Armature_001" index="0" unique_id=1585371071]
+bones/0/position = Vector3(0.18057226, 0.034693778, -1.1875184e-09)
 bones/1/rotation = Quaternion(1.3191172e-16, 2.0050967e-23, -1.2377698e-23, 1)
 bones/2/rotation = Quaternion(0.7301548, 0.019998826, -0.6821259, 0.034326766)
 bones/3/rotation = Quaternion(-0.70622706, 0.028142149, 0.7065466, 0.035261042)
@@ -74,6 +74,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.857971, 0)
 shape = SubResource("CapsuleShape3D_g4v7s")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=935345919]
+avoidance_enabled = true
+radius = 2.9
 
 [node name="PlayerDetection" type="Area3D" parent="." unique_id=256158338]
 collision_mask = 17
