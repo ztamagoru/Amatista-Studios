@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b5sfowdw3juyd"]
+
+[ext_resource type="Script" uid="uid://c3q2ehkn7jdg5" path="res://scripts/components/interactable/sick_environment.gd" id="1_cnyhh"]
+[ext_resource type="PackedScene" uid="uid://ddimkb8fjmneu" path="res://assets/models/levels/mushroom city/mushrooms/mushroom_03.glb" id="2_fbf5d"]
+[ext_resource type="Material" uid="uid://bchehpoanyp8a" path="res://scenes/components/sick environment/mushrooms/purple_mushroom_sickness_material.tres" id="3_cnyhh"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ppyta"]
+height = 16.576912
+radius = 4.5527344
+
+[node name="PurpleMushroom1" type="StaticBody3D" unique_id=1442680852 node_paths=PackedStringArray("meshes") groups=["sick_environment"]]
+script = ExtResource("1_cnyhh")
+meshes = [NodePath("mushroom_03/Cube_004"), NodePath("mushroom_03/Cube_005")]
+metadata/_custom_type_script = "uid://c3q2ehkn7jdg5"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1715950630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.236016, 0)
+shape = SubResource("CylinderShape3D_ppyta")
+
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." unique_id=1778838393]
+
+[node name="mushroom_03" parent="." unique_id=396586757 instance=ExtResource("2_fbf5d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.211091, 0)
+
+[node name="Cube_004" parent="mushroom_03" index="0" unique_id=1596140437]
+surface_material_override/0 = ExtResource("3_cnyhh")
+
+[node name="Cube_005" parent="mushroom_03" index="1" unique_id=995339420]
+surface_material_override/0 = ExtResource("3_cnyhh")
+
+[editable path="mushroom_03"]

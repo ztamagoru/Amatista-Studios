@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://or5pmo5t54ol"
-path="res://.godot/imported/mushroom_02_sick.glb-73f641ab416d77806b8b0d77271109cb.scn"
+uid="uid://dcy1ug6wl7ykx"
+path="res://.godot/imported/mushroom_01.glb-cdfb21232d088cb6fd38f0750ac718d4.scn"
 
 [deps]
 
-source_file="res://assets/models/levels/mushroom city/mushrooms/mushroom_02_sick.glb"
-dest_files=["res://.godot/imported/mushroom_02_sick.glb-73f641ab416d77806b8b0d77271109cb.scn"]
+source_file="res://assets/models/levels/mushroom city/mushrooms/mushroom_01.glb"
+dest_files=["res://.godot/imported/mushroom_01.glb-cdfb21232d088cb6fd38f0750ac718d4.scn"]
 
 [params]
 
