@@ -75,6 +75,7 @@
 [ext_resource type="Script" uid="uid://devkng6iaf5do" path="res://addons/proton_scatter/src/shapes/box_shape.gd" id="56_ftwcl"]
 [ext_resource type="PackedScene" uid="uid://1ky4j7v5wk2o" path="res://scenes/components/npcs/behaviors/movement/wander_and_look_at_player.tscn" id="57_bvw0h"]
 [ext_resource type="Script" uid="uid://ba7ljvtfgk4cp" path="res://addons/proton_scatter/src/shapes/sphere_shape.gd" id="57_scmfj"]
+[ext_resource type="PackedScene" uid="uid://dq00uhgbkltwg" path="res://scenes/components/items/mushroom_item.tscn" id="76_n7t1x"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_v6nkf"]
 sky_top_color = Color(0.055368565, 0.46664757, 0.75038546, 1)
@@ -486,99 +487,99 @@ ray_length = 5.0
 ray_offset = 5.0
 remove_points_on_miss = false
 
-[sub_resource type="Resource" id="Resource_x41u5"]
+[sub_resource type="Resource" id="Resource_rnhmh"]
 script = ExtResource("51_cgsum")
 position = Vector3(0.15, 0.75, 0.15)
 rotation = Vector3(0, 360, 0)
 scale = Vector3(0.01, 0.01, 0.01)
 reference_frame = 2
 
-[sub_resource type="Resource" id="Resource_rnhmh"]
+[sub_resource type="Resource" id="Resource_2jjhs"]
 script = ExtResource("54_x41u5")
 scale = Vector3(0.5, 0.5, 0.5)
 reference_frame = 2
 
-[sub_resource type="Resource" id="Resource_2jjhs"]
+[sub_resource type="Resource" id="Resource_orbb4"]
 script = ExtResource("48_scmfj")
-stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_n7t1x"), SubResource("Resource_cgsum"), SubResource("Resource_5fgtd"), SubResource("Resource_x41u5"), SubResource("Resource_rnhmh")])
+stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_n7t1x"), SubResource("Resource_cgsum"), SubResource("Resource_5fgtd"), SubResource("Resource_rnhmh"), SubResource("Resource_2jjhs")])
 
 [sub_resource type="Resource" id="Resource_ts30k"]
 script = ExtResource("57_scmfj")
 radius = 98.06293
 metadata/_custom_type_script = "uid://ba7ljvtfgk4cp"
 
-[sub_resource type="Resource" id="Resource_orbb4"]
+[sub_resource type="Resource" id="Resource_ftwcl"]
 script = ExtResource("50_n7t1x")
 amount = 100
 restrict_height = true
 reference_frame = 1
 
-[sub_resource type="Resource" id="Resource_ftwcl"]
+[sub_resource type="Resource" id="Resource_sumon"]
 script = ExtResource("52_5fgtd")
 offset_step = 0.2
 consecutive_step_multiplier = 0.75
 restrict_height = true
 
-[sub_resource type="Resource" id="Resource_xy1h6"]
+[sub_resource type="Resource" id="Resource_ugr31"]
 script = ExtResource("53_rnhmh")
 ray_length = 5.0
 ray_offset = 5.0
 remove_points_on_miss = false
 
-[sub_resource type="Resource" id="Resource_f60oc"]
+[sub_resource type="Resource" id="Resource_rirv3"]
 script = ExtResource("51_cgsum")
 position = Vector3(0.15, 0.75, 0.15)
 rotation = Vector3(0, 360, 0)
 scale = Vector3(0.01, 0.01, 0.01)
 reference_frame = 2
 
-[sub_resource type="Resource" id="Resource_8rerb"]
+[sub_resource type="Resource" id="Resource_vna5m"]
 script = ExtResource("54_x41u5")
 scale = Vector3(0.5, 0.5, 0.5)
 reference_frame = 2
 
-[sub_resource type="Resource" id="Resource_2sars"]
+[sub_resource type="Resource" id="Resource_o4t4x"]
 script = ExtResource("48_scmfj")
-stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_orbb4"), SubResource("Resource_ftwcl"), SubResource("Resource_xy1h6"), SubResource("Resource_f60oc"), SubResource("Resource_8rerb")])
+stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_ftwcl"), SubResource("Resource_sumon"), SubResource("Resource_ugr31"), SubResource("Resource_rirv3"), SubResource("Resource_vna5m")])
 
 [sub_resource type="Resource" id="Resource_kh5pl"]
 script = ExtResource("57_scmfj")
 radius = 92.7724
 metadata/_custom_type_script = "uid://ba7ljvtfgk4cp"
 
-[sub_resource type="Resource" id="Resource_sumon"]
+[sub_resource type="Resource" id="Resource_xy1h6"]
 script = ExtResource("50_n7t1x")
 amount = 130
 restrict_height = true
 reference_frame = 1
 
-[sub_resource type="Resource" id="Resource_ugr31"]
+[sub_resource type="Resource" id="Resource_f60oc"]
 script = ExtResource("52_5fgtd")
 offset_step = 0.2
 consecutive_step_multiplier = 0.75
 restrict_height = true
 
-[sub_resource type="Resource" id="Resource_rirv3"]
+[sub_resource type="Resource" id="Resource_8rerb"]
 script = ExtResource("53_rnhmh")
 ray_length = 5.0
 ray_offset = 5.0
 remove_points_on_miss = false
 
-[sub_resource type="Resource" id="Resource_vna5m"]
+[sub_resource type="Resource" id="Resource_2sars"]
 script = ExtResource("51_cgsum")
 position = Vector3(0.15, 0.75, 0.15)
 rotation = Vector3(0, 360, 0)
 scale = Vector3(0.01, 0.01, 0.01)
 reference_frame = 2
 
-[sub_resource type="Resource" id="Resource_o4t4x"]
+[sub_resource type="Resource" id="Resource_jb6w0"]
 script = ExtResource("54_x41u5")
 scale = Vector3(0.5, 0.5, 0.5)
 reference_frame = 2
 
-[sub_resource type="Resource" id="Resource_ugaf2"]
+[sub_resource type="Resource" id="Resource_mhe3e"]
 script = ExtResource("48_scmfj")
-stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_sumon"), SubResource("Resource_ugr31"), SubResource("Resource_rirv3"), SubResource("Resource_vna5m"), SubResource("Resource_o4t4x")])
+stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_xy1h6"), SubResource("Resource_f60oc"), SubResource("Resource_8rerb"), SubResource("Resource_2sars"), SubResource("Resource_jb6w0")])
 
 [sub_resource type="Resource" id="Resource_i6pjg"]
 script = ExtResource("57_scmfj")
@@ -592,29 +593,29 @@ radius = 29.912476
 script = ExtResource("57_scmfj")
 radius = 29.912476
 
-[sub_resource type="Resource" id="Resource_jb6w0"]
+[sub_resource type="Resource" id="Resource_jpv2e"]
 script = ExtResource("50_n7t1x")
 amount = 30
 restrict_height = true
 reference_frame = 1
 
-[sub_resource type="Resource" id="Resource_mhe3e"]
+[sub_resource type="Resource" id="Resource_n7jpr"]
 script = ExtResource("52_5fgtd")
 offset_step = 0.20000000000000284
 consecutive_step_multiplier = 0.75
 enabled = false
 restrict_height = true
 
-[sub_resource type="Resource" id="Resource_jpv2e"]
+[sub_resource type="Resource" id="Resource_ugaf2"]
 script = ExtResource("53_rnhmh")
 ray_length = 5.0
 ray_offset = 5.0
 remove_points_on_miss = false
 align_with_collision_normal = true
 
-[sub_resource type="Resource" id="Resource_n7jpr"]
+[sub_resource type="Resource" id="Resource_na4h1"]
 script = ExtResource("48_scmfj")
-stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_jb6w0"), SubResource("Resource_mhe3e"), SubResource("Resource_jpv2e")])
+stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_jpv2e"), SubResource("Resource_n7jpr"), SubResource("Resource_ugaf2")])
 
 [sub_resource type="Resource" id="Resource_l6xtp"]
 script = ExtResource("56_ftwcl")
@@ -2711,7 +2712,7 @@ transform = Transform3D(0.25487477, 0, -0.36477908, 0, 0.44499996, 0, 0.36477908
 script = ExtResource("47_qogua")
 render_mode = 1
 keep_static_colliders = true
-modifier_stack = SubResource("Resource_2jjhs")
+modifier_stack = SubResource("Resource_orbb4")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
@@ -2735,7 +2736,7 @@ shape = SubResource("Resource_ts30k")
 script = ExtResource("47_qogua")
 render_mode = 1
 keep_static_colliders = true
-modifier_stack = SubResource("Resource_2sars")
+modifier_stack = SubResource("Resource_o4t4x")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
@@ -2759,7 +2760,7 @@ shape = SubResource("Resource_kh5pl")
 script = ExtResource("47_qogua")
 render_mode = 1
 keep_static_colliders = true
-modifier_stack = SubResource("Resource_ugaf2")
+modifier_stack = SubResource("Resource_mhe3e")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
@@ -2793,7 +2794,7 @@ shape = SubResource("Resource_x0bot")
 script = ExtResource("47_qogua")
 render_mode = 1
 keep_static_colliders = true
-modifier_stack = SubResource("Resource_n7jpr")
+modifier_stack = SubResource("Resource_na4h1")
 Performance/use_chunks = true
 Performance/chunk_dimensions = Vector3(15, 15, 15)
 metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
@@ -3148,6 +3149,10 @@ shape = SubResource("CylinderShape3D_na4h1")
 
 [node name="Mushroom1" parent="." unique_id=1917326129 instance=ExtResource("24_pi4pk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.33515, -3.9466515, 12.63698)
+
+[node name="Mushroom" parent="." unique_id=244075112 instance=ExtResource("76_n7t1x")]
+required_objective_id = &"open_cuckoo_chest"
+quest_id = &"mushroom_cuckoo_quest"
 
 [connection signal="body_entered" from="Area" to="." method="_on_music_zone_entered"]
 [connection signal="body_exited" from="Area" to="." method="_on_music_zone_exited"]

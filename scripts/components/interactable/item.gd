@@ -4,7 +4,7 @@ class_name Item
 # --
 
 @export_group("Quest Info")
-@export var quest_id : StringName
+@export var quest_id : StringName = &""
 
 @export_group("Item Info")
 @export var item : ItemResource
@@ -57,8 +57,12 @@ func _update_quest_state() -> void:
 	if quest_id.is_empty():
 		can_interact = true
 		return
-	
+
 	can_interact = (
 		QuestManager.is_accepted(quest_id)
 		and not QuestManager.is_completed(quest_id)
+		and _is_objective_available()
 	)
+
+func _is_objective_available() -> bool:
+	return true
