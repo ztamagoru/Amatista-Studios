@@ -8,7 +8,7 @@
 script = ExtResource("1_fe2o3")
 continue_button = NodePath("CanvasLayer/Control/AspectRatioContainer/MarginContainer/VBoxContainer/ContinueButton")
 new_save_button = NodePath("CanvasLayer/Control/AspectRatioContainer/MarginContainer/VBoxContainer/NewGameButton")
-new_save_scene = "res://scenes/levels/intro_cinematic.tscn"
+new_save_scene = "res://scenes/levels/cinematics/intro_cinematic.tscn"
 save_map = false
 metadata/_custom_type_script = "uid://xqfthocmw71o"
 
