@@ -47,9 +47,13 @@ func _update_unlocks() -> void:
 				collection[cat].append(DiaryEntry.NPCEntry.new(
 					item.id, item.name, item.species, item.title, item.description, item.fun_fact
 				))
-			else:
+			elif cat == "plants":
 				collection[cat].append(DiaryEntry.PlantEntry.new(
 					item.id, item.name, item.title, item.description, item.fun_fact
+				))
+			elif cat == "items":
+				collection[cat].append(DiaryEntry.ItemEntry.new(
+					item.id, item.name, item.description, item.fun_fact
 				))
 
 func unlock_entry(entry_id : StringName) -> void:

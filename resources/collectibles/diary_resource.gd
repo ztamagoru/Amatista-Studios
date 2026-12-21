@@ -29,3 +29,13 @@ class PlantEntry extends DiaryEntry:
 		title = _title
 		description = _description
 		fun_fact = _fun_fact
+
+# --
+
+class ItemEntry extends DiaryEntry:
+	func _init(_id : StringName, _name : StringName, _description : String, _fun_fact : String) -> void:
+		id = _id
+		name = _name
+		description = _description
+		fun_fact = _fun_fact
+	
