@@ -332,7 +332,7 @@ radius = 4.9248047
 size = Vector3(2.3603516, 0.5473633, 2.359375)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_3gngh"]
-size = Vector3(1.5, 0.972625, 1.5)
+size = Vector3(1.5, 1.1624677, 1.5)
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
 height = 8.373535
@@ -1302,7 +1302,7 @@ shadow_enabled = true
 omni_range = 1.1512452
 
 [node name="SimonTileBlue" type="StaticBody3D" parent="Environment/City/SimonSays" unique_id=1561654673 node_paths=PackedStringArray("stepping_area", "light_source")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.94503784, -0.8047917, 8.869492)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.94503784, -0.68701434, 8.869492)
 script = ExtResource("38_bvw0h")
 stepping_area = NodePath("SteppingArea")
 tile_color = 1
@@ -1332,7 +1332,7 @@ shadow_enabled = true
 omni_range = 1.1512452
 
 [node name="SimonTilePink" type="StaticBody3D" parent="Environment/City/SimonSays" unique_id=2116326553 node_paths=PackedStringArray("stepping_area", "light_source")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8692818, -1.101758, -2.1711178)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8692818, -1.0463421, -2.1711178)
 script = ExtResource("38_bvw0h")
 stepping_area = NodePath("SteppingArea")
 tile_color = 2
@@ -1376,7 +1376,7 @@ shadow_enabled = true
 omni_range = 1.1512452
 
 [node name="SimonTileGreen" type="StaticBody3D" parent="Environment/City/SimonSays" unique_id=1861753837 node_paths=PackedStringArray("stepping_area", "light_source")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9660301, -0.9876809, -5.3402643)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9660301, -0.95702887, -5.3402643)
 script = ExtResource("38_bvw0h")
 stepping_area = NodePath("SteppingArea")
 tile_color = 3
@@ -1394,7 +1394,7 @@ shape = SubResource("BoxShape3D_d0u6y")
 collision_mask = 16
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/City/SimonSays/SimonTileGreen/SteppingArea" unique_id=1027255576]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14944386, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.054522753, 0)
 shape = SubResource("BoxShape3D_3gngh")
 debug_color = Color(1, 0, 0, 1)
 
@@ -2769,7 +2769,7 @@ dialogue = ExtResource("39_5dgsr")
 metadata/_custom_type_script = "uid://c1bj0q5evhiei"
 
 [node name="Mayor" parent="NPCs" unique_id=1136648616 node_paths=PackedStringArray("dialogue_handler", "nav_region", "target_look") instance=ExtResource("12_wqprt")]
-transform = Transform3D(-0.58545583, 0, -0.8107043, 0, 1, 0, 0.8107043, 0, -0.58545583, -27.200125, -5.09422, -35.284195)
+transform = Transform3D(-0.58545583, 0, -0.8107043, 0, 1, 0, 0.8107043, 0, -0.58545583, -27.222906, -4.1072974, -35.311558)
 script = ExtResource("37_skytt")
 first_deliver_objective_id = &"collect_fiber_rope"
 first_deliver_dialogue_title = "fibre_rope"
