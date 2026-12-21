@@ -76,6 +76,9 @@
 [ext_resource type="PackedScene" uid="uid://1ky4j7v5wk2o" path="res://scenes/components/npcs/behaviors/movement/wander_and_look_at_player.tscn" id="57_bvw0h"]
 [ext_resource type="Script" uid="uid://ba7ljvtfgk4cp" path="res://addons/proton_scatter/src/shapes/sphere_shape.gd" id="57_scmfj"]
 [ext_resource type="PackedScene" uid="uid://dq00uhgbkltwg" path="res://scenes/components/items/mushroom_item.tscn" id="76_n7t1x"]
+[ext_resource type="Resource" uid="uid://d0g603h1tr210" path="res://resources/items/mushroom city/mushroom_sunrise.tres" id="77_rnhmh"]
+[ext_resource type="Resource" uid="uid://cq5mcco6o40x4" path="res://resources/items/mushroom city/mushroom_sunset.tres" id="78_2jjhs"]
+[ext_resource type="Resource" uid="uid://e3qm2dkf1pfe" path="res://resources/items/mushroom city/mushroom_night.tres" id="79_orbb4"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_v6nkf"]
 sky_top_color = Color(0.055368565, 0.46664757, 0.75038546, 1)
@@ -3038,7 +3041,7 @@ dialogue = ExtResource("36_uu3c2")
 metadata/_custom_type_script = "uid://c1bj0q5evhiei"
 
 [node name="Lucy" parent="NPCs" unique_id=2062187427 node_paths=PackedStringArray("dialogue_handler") instance=ExtResource("11_m2p5p")]
-transform = Transform3D(-0.59658045, 0, -0.80255324, 0, 1, 0, 0.80255324, 0, -0.59658045, 215.84839, -3.4353313, -19.24891)
+transform = Transform3D(-0.59658045, 0, -0.80255324, 0, 1, 0, 0.80255324, 0, -0.59658045, 181.2939, -3.915584, -14.510698)
 script = ExtResource("36_h6auh")
 additional_quest_id = &"mushroom_main_quest"
 quest_item_id = ExtResource("37_i8fif")
@@ -3151,8 +3154,27 @@ shape = SubResource("CylinderShape3D_na4h1")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.33515, -3.9466515, 12.63698)
 
 [node name="Mushroom" parent="." unique_id=244075112 instance=ExtResource("76_n7t1x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.28432, -4.2570887, 213.33377)
 required_objective_id = &"open_cuckoo_chest"
 quest_id = &"mushroom_cuckoo_quest"
+item = ExtResource("77_rnhmh")
+diary_entry_id = &"hongo"
+
+[node name="Mushroom2" parent="." unique_id=684855683 instance=ExtResource("76_n7t1x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 214.7264, -1.4851892, -207.4927)
+required_objective_id = &"open_cuckoo_chest"
+mushroom_type = 1
+quest_id = &"mushroom_cuckoo_quest"
+item = ExtResource("78_2jjhs")
+diary_entry_id = &"hongo"
+
+[node name="Mushroom3" parent="." unique_id=775529382 instance=ExtResource("76_n7t1x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -196.70299, -5.0443015, -204.35675)
+required_objective_id = &"open_cuckoo_chest"
+mushroom_type = 2
+quest_id = &"mushroom_cuckoo_quest"
+item = ExtResource("79_orbb4")
+diary_entry_id = &"hongo"
 
 [connection signal="body_entered" from="Area" to="." method="_on_music_zone_entered"]
 [connection signal="body_exited" from="Area" to="." method="_on_music_zone_exited"]
