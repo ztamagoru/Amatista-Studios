@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{B2AB37D9-0287-4B83-B475-5B48B6C26BCF}",
     "Language": "SFX",
-    "Hash": "{93E29F9F-3A4F-06B1-AB39-2EAC45799E00}",
+    "Hash": "{558EFFE2-4CC2-6AF9-10AB-71A1323E7B80}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -56,12 +56,28 @@
       "CachePath": "EC/{ECF7F68C-2767-54A5-CA61-122429F11081}.wem"
      },
      {
+      "Id": "99759847",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Humahuaque Carnavalito - Percusion 120 bpm.wav",
+      "CachePath": "58/{5864360A-6413-F17D-68F8-18B76D795AAB}.wem"
+     },
+     {
       "Id": "126474508",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Shoot.wav",
       "CachePath": "DB/{DB92B09F-A485-F9FE-A5A9-FCB1E48D1600}.wem"
+     },
+     {
+      "Id": "138498856",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sol.wav",
+      "CachePath": "54/{54CB05C1-646A-70E9-CEFF-7A7E7B0E845E}.wem"
      },
      {
       "Id": "193042708",
@@ -186,6 +202,14 @@
       "CachePath": "56/{56E20FE3-2EB0-85BC-D968-7B1C16FD1BD7}.wem"
      },
      {
+      "Id": "325528815",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Humahuaque Carnavalito - Melodia 120 bpm.wav",
+      "CachePath": "3A/{3A15B968-01CE-BFAE-90A6-488579E6B44D}.wem"
+     },
+     {
       "Id": "353595088",
       "Language": "SFX",
       "Streaming": "false",
@@ -242,6 +266,14 @@
       "CachePath": "66/{66E4D70D-C1C4-D598-AFEC-1DF8871038C1}.wem"
      },
      {
+      "Id": "465329937",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Open chest.wav",
+      "CachePath": "3E/{3ECD6F58-2E9B-DEA8-714A-81E9DBFD5501}.wem"
+     },
+     {
       "Id": "476459709",
       "Language": "SFX",
       "Streaming": "false",
@@ -256,6 +288,14 @@
       "Location": "Memory",
       "ShortName": "Bajo 1 85bpm tutorial.wav",
       "CachePath": "C3/{C3AF5293-F09F-1809-A491-B6A857A1FF96}.wem"
+     },
+     {
+      "Id": "504733601",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Mi.wav",
+      "CachePath": "5F/{5F2F4576-7511-AE60-D56C-E3A087A52AA1}.wem"
      },
      {
       "Id": "510905034",
@@ -280,6 +320,14 @@
       "Location": "Memory",
       "ShortName": "Zona 2 entorno Melodia 2 90 bpm.wav",
       "CachePath": "85/{857E89D3-EAD3-A321-0072-D58EB4193B4C}.wem"
+     },
+     {
+      "Id": "605955726",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Si.wav",
+      "CachePath": "BF/{BF71F0E9-F2E5-3E87-97E3-63C27B01493C}.wem"
      },
      {
       "Id": "624090607",
@@ -312,6 +360,22 @@
       "Location": "Memory",
       "ShortName": "Melodia 3 82bpm.wav",
       "CachePath": "23/{23A174E2-D1CB-E241-F73F-C4DBC5002F19}.wem"
+     },
+     {
+      "Id": "701199706",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "La.wav",
+      "CachePath": "F9/{F960BEC0-2676-B501-F167-DBDD0D3E43D1}.wem"
+     },
+     {
+      "Id": "716906353",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Do.wav",
+      "CachePath": "7A/{7A8D4C82-6F89-A948-024D-D7A9F23F9015}.wem"
      },
      {
       "Id": "718658735",
@@ -801,6 +865,20 @@
       ]
      },
      {
+      "Id": "3966605691",
+      "Name": "Open_Chest",
+      "ObjectPath": "\\Events\\Default Work Unit\\Game\\Open_Chest",
+      "GUID": "{B98CF0A1-D57B-4BAE-B501-8511F7B2DF5D}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.0913379",
+      "DurationMax": "1.0913379",
+      "MediaRefs": [
+       {
+        "Id": "465329937"
+       }
+      ]
+     },
+     {
       "Id": "1351238925",
       "Name": "Open_Diary",
       "ObjectPath": "\\Events\\Default Work Unit\\Diary\\Open_Diary",
@@ -1020,6 +1098,22 @@
           "Id": "1057714445"
          }
         ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2963455281",
+         "Id": "3606429480",
+         "GUID": "{75673FFF-B607-4B95-AE19-D60E3D7F9056}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "99759847"
+         },
+         {
+          "Id": "325528815"
+         }
+        ]
        }
       ]
      },
@@ -1049,6 +1143,82 @@
       "MediaRefs": [
        {
         "Id": "126474508"
+       }
+      ]
+     },
+     {
+      "Id": "1022773140",
+      "Name": "Simon_Tile",
+      "ObjectPath": "\\Events\\Default Work Unit\\Musics\\Simon_Tile",
+      "GUID": "{0615B135-6603-42EB-B96B-7B4D3059E707}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.96259",
+      "DurationMax": "1.13321",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "3769747503",
+         "Id": "1836525774",
+         "GUID": "{5989D93D-A06A-44CB-B3E2-4A34F75B62B1}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "716906353"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "3769747503",
+         "Id": "1584861549",
+         "GUID": "{804E8953-578D-45C6-957E-3A75EB75D3F7}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "605955726"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "3769747503",
+         "Id": "1702304872",
+         "GUID": "{1541A354-52B1-4496-BC79-272AAE83B496}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "701199706"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "3769747503",
+         "Id": "544238365",
+         "GUID": "{C092655D-DC8D-4656-A81F-3EE3EE5ED42E}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "138498856"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "3769747503",
+         "Id": "1685527071",
+         "GUID": "{FEC08C76-6EC1-45A7-9EEF-74BAAC634113}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "504733601"
+         }
+        ]
        }
       ]
      },
@@ -1179,10 +1349,54 @@
         "GUID": "{A64D2BE7-CFB4-4C2F-8A35-74CCC0F84EC7}"
        },
        {
+        "Id": "3606429480",
+        "Name": "Simon_says",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Simon_says",
+        "GUID": "{75673FFF-B607-4B95-AE19-D60E3D7F9056}"
+       },
+       {
         "Id": "3762955427",
         "Name": "Tutorial",
         "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Tutorial",
         "GUID": "{D5A4ECF7-16C7-43CE-8C37-8E8777694837}"
+       }
+      ]
+     },
+     {
+      "Id": "3769747503",
+      "Name": "Notes_Simon_Say",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say",
+      "GUID": "{AB4550CF-D45F-41A2-BE5E-82BE070E0EEA}",
+      "Switches": [
+       {
+        "Id": "544238365",
+        "Name": "Sol",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Sol",
+        "GUID": "{C092655D-DC8D-4656-A81F-3EE3EE5ED42E}"
+       },
+       {
+        "Id": "1584861549",
+        "Name": "Si",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Si",
+        "GUID": "{804E8953-578D-45C6-957E-3A75EB75D3F7}"
+       },
+       {
+        "Id": "1685527071",
+        "Name": "Mi",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Mi",
+        "GUID": "{FEC08C76-6EC1-45A7-9EEF-74BAAC634113}"
+       },
+       {
+        "Id": "1702304872",
+        "Name": "La",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\La",
+        "GUID": "{1541A354-52B1-4496-BC79-272AAE83B496}"
+       },
+       {
+        "Id": "1836525774",
+        "Name": "Do",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Do",
+        "GUID": "{5989D93D-A06A-44CB-B3E2-4A34F75B62B1}"
        }
       ]
      },
@@ -1239,6 +1453,6 @@
     ]
    }
   ],
-  "FileHash": "{39A7B08E-DFFA-1673-F340-F9E54644C5AF}"
+  "FileHash": "{33134F8E-E22F-C151-990C-AB06E557F39E}"
  }
 }

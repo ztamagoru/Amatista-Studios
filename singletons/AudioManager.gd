@@ -94,6 +94,11 @@ func incorrect_puzzle()-> void:
 		return
 	Wwise.post_event("Incorrect_Puzzle", self)
 
+func open_chest()-> void:
+	if _audio_ready == null:
+		return
+	Wwise.post_event("Open_Chest", self)
+
 #------------------------------------Hud--------------------------------------
 func on_page_turn() -> void:
 	if _audio_ready == null:
@@ -118,6 +123,7 @@ const music_switchs := {
 	"puzzle_pumpkin": "Puzzle_pumpkin",
 	"mushroom_city": "Mushroom_city",
 	"mushroom": "Mushroom_enviroment",
+	"simon_says": "Simon_says",
 }
 
 var _music_playing := false
@@ -146,6 +152,13 @@ func stop_music(_fade_ms: int = 1000) -> void:
 	Wwise.post_event("Stop_Music", self)
 	_music_playing = false
 	_current_music = ""
+
+#-----------------------------Simon Says---------------------------------------
+func on_simon_tile(note: String) -> void:
+	if not _audio_ready:
+		return
+	Wwise.set_switch("Notes_Simon_Say", note, self)
+	Wwise.post_event("Simon_Tile", self)
 
 #-----------------------------Pause and Despause-----------------------------
 func paused():

@@ -24,6 +24,7 @@ namespace AK
         static const AkUniqueID LAND = 674522502U;
         static const AkUniqueID OFF_PAUSE = 474894035U;
         static const AkUniqueID ON_PAUSE = 4046835429U;
+        static const AkUniqueID OPEN_CHEST = 3966605691U;
         static const AkUniqueID OPEN_DIARY = 1351238925U;
         static const AkUniqueID PAGES_TURN = 1666598327U;
         static const AkUniqueID PICK_UP = 467838998U;
@@ -31,6 +32,7 @@ namespace AK
         static const AkUniqueID PLAY_MUSIC = 2932040671U;
         static const AkUniqueID PLAY_MUSIC_PUZZLE = 2649777630U;
         static const AkUniqueID SHOOT = 3038207054U;
+        static const AkUniqueID SIMON_TILE = 1022773140U;
         static const AkUniqueID STOP_AMBIENCE = 2477713992U;
         static const AkUniqueID STOP_MUSIC = 2837384057U;
     } // namespace EVENTS
@@ -107,6 +109,7 @@ namespace AK
                 static const AkUniqueID MUSHROOM_CITY = 634771247U;
                 static const AkUniqueID MUSHROOM_ENVIROMENT = 2396170625U;
                 static const AkUniqueID PUZZLE_PUMPKIN = 1660104240U;
+                static const AkUniqueID SIMON_SAYS = 3606429480U;
                 static const AkUniqueID TUTORIAL = 3762955427U;
             } // namespace SWITCH
         } // namespace SWITCH_MUSIC
