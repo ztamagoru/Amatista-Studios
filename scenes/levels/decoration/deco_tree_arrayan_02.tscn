@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://fqa082xkj36u"]
+
+[ext_resource type="PackedScene" uid="uid://bfnmolm4s4gv8" path="res://assets/models/levels/garden/trees/tree_arrayan_2.glb" id="1_jsv68"]
+
+[node name="DecoTreeArrayan01" type="Node3D" unique_id=1005284946]
+
+[node name="tree_arrayan_2" parent="." unique_id=2135583056 instance=ExtResource("1_jsv68")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.6095886, 23.850183, 0)

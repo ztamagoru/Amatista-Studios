@@ -1,0 +1,51 @@
+[gd_scene format=4 uid="uid://cdddoe7ib82dp"]
+
+[ext_resource type="Texture2D" uid="uid://bi24msqj375tf" path="res://assets/models/levels/garden/textures/arbusto1.png" id="1_iqthg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d1ar0"]
+resource_name = "arbusto-base"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_iqthg")
+roughness = 0.5
+texture_repeat = false
+metadata/extras = {
+"yp": {}
+}
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_50s6y"]
+_surfaces = [{
+"aabb": AABB(-0.5412005, -0.47915268, -0.3555556, 1.0175674, 1.0394974, 0.6355759),
+"format": 34896613377,
+"index_count": 66,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJAAnACUAKAApACoAKAArACkA"),
+"name": "arbusto-base",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 44,
+"vertex_data": PackedByteArray("2iI0j///AAAc0DSPAAAAABzQNI///wAA2iI0jwAAAAA6tvEuY8kAAFBun7BjyQAAC0dNdGPJAAB/3UNrY8kAAPcomV48+wAAIr8tj4wRAAAivy2PPPsAAPcomV6MEQAAhkecLI/wAACBhRCW7DgAAIGFEJaP8AAAhkecLOw4AAAWlwAAMP8AABmC1aX3AgAAGYLVpTD/AAAWlwAA9wIAAAAAJmMe9AAAKYBqjs4rAAApgGqOHvQAAAAAJmPOKwAA//+Kkb79AAAxf90qTwgAADF/3Sq+/QAA//+KkU8IAAD5d9SaH/UAAFL0i14XKAAAUvSLXh/1AAD5d9SaFygAAH9OAVyD9QAAeNpzXqkmAAB42nNeg/UAAH9OAVypJgAAJb/5v/r1AABHjL4+8CQAAEeMvj769QAAJb/5v/AkAAAZVf//mfwAAGiYO2+FDAAAaJg7b5n8AAAZVf//hQwAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_gccv3"]
+resource_name = "garden_scene_arbusto1_005"
+_surfaces = [{
+"aabb": AABB(-0.5412005, -0.47915268, -0.3555556, 1.0175674, 1.0394974, 0.6355759),
+"attribute_data": PackedByteArray("AAC0ojOwAAAzsLSiAAAAAAAAtKIzsAAAM7C0ogAAAAAAALSiM7AAADOwtKIAAAAAAAC0ojOwAAAzsLSiAAAAAAAAtKIzsAAAM7C0ogAAAAAAALSiM7AAADOwtKIAAAAAAAC0ojOwAAAzsLSiAAAAAAAAtKIzsAAAM7C0ogAAAAAAALSiM7AAADOwtKIAAAAAAAC0ojOwAAAzsLSiAAAAAAAAtKIzsAAAM7C0ogAAAAA="),
+"format": 34896613399,
+"index_count": 66,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJAAnACUAKAApACoAKAArACkA"),
+"material": SubResource("StandardMaterial3D_d1ar0"),
+"name": "arbusto-base",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 44,
+"vertex_data": PackedByteArray("2iI0j////78c0DSPAAD/vxzQNI////+/2iI0jwAA/786tvEuY8n//1Bun7Bjyf//C0dNdGPJ//9/3UNrY8n///comV48+wbBIr8tj4wRBsEivy2PPPsGwfcomV6MEQbBhkecLI/wUcqBhRCW7DhRyoGFEJaP8FHKhkecLOw4UcoWlwAAMP9J2BmC1aX3AknYGYLVpTD/SdgWlwAA9wJJ2AAAJmMe9BzBKYBqjs4rHMEpgGqOHvQcwQAAJmPOKxzB//+Kkb79gOwxf90qTwiA7DF/3Sq+/YDs//+KkU8IgOz5d9SaH/UdwlL0i14XKB3CUvSLXh/1HcL5d9SaFygdwn9OAVyD9QDAeNpzXqkmAMB42nNeg/UAwH9OAVypJgDAJb/5v/r1c95HjL4+8CRz3keMvj769XPeJb/5v/Akc94ZVf//mfwbzGiYO2+FDBvMaJg7b5n8G8wZVf//hQwbzP///3////9/////f////3/knBrj5Jwa4+ScGuPknBrjafArn2nwK59p8CufafArn6vdpcSr3aXEq92lxKvdpcSc08TYnNPE2JzTxNic08TY7u8goO7vIKDu7yCg7u8goFOTqUlTk6lJU5OpSVOTqUku15drLteXay7Xl2su15dr4P48guD+PILg/jyC4P48grOgWVCzoFlQs6BZULOgWVD1t/pb9bf6W/W3+lv1t/pb")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_50s6y")
+
+[node name="arbusto_01" type="MeshInstance3D" unique_id=882345543]
+transform = Transform3D(-10.666048, 6.7972846, -3.1787295e-07, 3.7693474e-07, 1.12335305e-14, -12.647831, -6.797284, -10.666049, -2.0257484e-07, 0, 0, 0)
+mesh = SubResource("ArrayMesh_gccv3")

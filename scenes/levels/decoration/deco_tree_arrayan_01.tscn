@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dooyu8bt6llu4"]
+
+[ext_resource type="PackedScene" uid="uid://u5yirbyeaif" path="res://assets/models/levels/garden/trees/tree_arrayan_1.glb" id="1_f6snr"]
+
+[node name="DecoTreeArrayan01" type="Node3D" unique_id=1005284946]
+
+[node name="arbolarrayan1" parent="." unique_id=939108832 instance=ExtResource("1_f6snr")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 21.203758, 0)
+
+[node name="arbolarrayan1" parent="arbolarrayan1" index="0" unique_id=217097907]
+lod_bias = 0.25
+
+[editable path="arbolarrayan1"]

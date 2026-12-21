@@ -62,7 +62,19 @@
 [ext_resource type="PackedScene" uid="uid://dn01oeawjs8jr" path="res://assets/models/levels/mushroom city/Enviroment/hongos/hongomarron.blend" id="43_sy6eb"]
 [ext_resource type="Script" uid="uid://dn4wdvjf48w3" path="res://scripts/components/npc/mushroom city/mushroom_city_armadillo.gd" id="45_b6pvj"]
 [ext_resource type="Resource" uid="uid://cobgnuv1u4vkk" path="res://resources/dialogs/mushroom city/npcs/mushroom_city_armadillo.dialogue" id="46_oen21"]
+[ext_resource type="Script" uid="uid://dgqq1tf8prx5s" path="res://addons/proton_scatter/src/scatter.gd" id="47_qogua"]
+[ext_resource type="Script" uid="uid://ba8jou0xje0c7" path="res://addons/proton_scatter/src/stack/modifier_stack.gd" id="48_scmfj"]
+[ext_resource type="Script" uid="uid://b5s7ggmsi8g5u" path="res://addons/proton_scatter/src/modifiers/base_modifier.gd" id="49_x41u5"]
+[ext_resource type="Script" uid="uid://gjjh4mw1wn51" path="res://addons/proton_scatter/src/modifiers/create_inside_random.gd" id="50_n7t1x"]
+[ext_resource type="Script" uid="uid://b0332hlb7q5t1" path="res://addons/proton_scatter/src/modifiers/randomize_transforms.gd" id="51_cgsum"]
+[ext_resource type="Script" uid="uid://dc4rwlje6dfca" path="res://addons/proton_scatter/src/modifiers/relax.gd" id="52_5fgtd"]
+[ext_resource type="Script" uid="uid://it6ja2wjneak" path="res://addons/proton_scatter/src/modifiers/project_on_geometry.gd" id="53_rnhmh"]
+[ext_resource type="Script" uid="uid://c85i0481q4uog" path="res://addons/proton_scatter/src/scatter_item.gd" id="54_2jjhs"]
+[ext_resource type="Script" uid="uid://bbwcpx3d6w1mu" path="res://addons/proton_scatter/src/modifiers/offset_scale.gd" id="54_x41u5"]
+[ext_resource type="Script" uid="uid://dx7e7heldjwmg" path="res://addons/proton_scatter/src/scatter_shape.gd" id="55_orbb4"]
+[ext_resource type="Script" uid="uid://devkng6iaf5do" path="res://addons/proton_scatter/src/shapes/box_shape.gd" id="56_ftwcl"]
 [ext_resource type="PackedScene" uid="uid://1ky4j7v5wk2o" path="res://scenes/components/npcs/behaviors/movement/wander_and_look_at_player.tscn" id="57_bvw0h"]
+[ext_resource type="Script" uid="uid://ba7ljvtfgk4cp" path="res://addons/proton_scatter/src/shapes/sphere_shape.gd" id="57_scmfj"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_v6nkf"]
 sky_top_color = Color(0.055368565, 0.46664757, 0.75038546, 1)
@@ -455,6 +467,156 @@ radius = 2.5151367
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
 size = Vector3(1.391, 4, 14.736)
+
+[sub_resource type="Resource" id="Resource_n7t1x"]
+script = ExtResource("50_n7t1x")
+amount = 100
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_cgsum"]
+script = ExtResource("52_5fgtd")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_5fgtd"]
+script = ExtResource("53_rnhmh")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+
+[sub_resource type="Resource" id="Resource_x41u5"]
+script = ExtResource("51_cgsum")
+position = Vector3(0.15, 0.75, 0.15)
+rotation = Vector3(0, 360, 0)
+scale = Vector3(0.01, 0.01, 0.01)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_rnhmh"]
+script = ExtResource("54_x41u5")
+scale = Vector3(0.5, 0.5, 0.5)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_2jjhs"]
+script = ExtResource("48_scmfj")
+stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_n7t1x"), SubResource("Resource_cgsum"), SubResource("Resource_5fgtd"), SubResource("Resource_x41u5"), SubResource("Resource_rnhmh")])
+
+[sub_resource type="Resource" id="Resource_ts30k"]
+script = ExtResource("57_scmfj")
+radius = 98.06293
+metadata/_custom_type_script = "uid://ba7ljvtfgk4cp"
+
+[sub_resource type="Resource" id="Resource_orbb4"]
+script = ExtResource("50_n7t1x")
+amount = 100
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_ftwcl"]
+script = ExtResource("52_5fgtd")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_xy1h6"]
+script = ExtResource("53_rnhmh")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+
+[sub_resource type="Resource" id="Resource_f60oc"]
+script = ExtResource("51_cgsum")
+position = Vector3(0.15, 0.75, 0.15)
+rotation = Vector3(0, 360, 0)
+scale = Vector3(0.01, 0.01, 0.01)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_8rerb"]
+script = ExtResource("54_x41u5")
+scale = Vector3(0.5, 0.5, 0.5)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_2sars"]
+script = ExtResource("48_scmfj")
+stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_orbb4"), SubResource("Resource_ftwcl"), SubResource("Resource_xy1h6"), SubResource("Resource_f60oc"), SubResource("Resource_8rerb")])
+
+[sub_resource type="Resource" id="Resource_kh5pl"]
+script = ExtResource("57_scmfj")
+radius = 92.7724
+metadata/_custom_type_script = "uid://ba7ljvtfgk4cp"
+
+[sub_resource type="Resource" id="Resource_sumon"]
+script = ExtResource("50_n7t1x")
+amount = 250
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_ugr31"]
+script = ExtResource("51_cgsum")
+position = Vector3(0.15, 0.3, 0.15)
+rotation = Vector3(0, 360, 0)
+scale = Vector3(1, 1, 1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_rirv3"]
+script = ExtResource("52_5fgtd")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_vna5m"]
+script = ExtResource("53_rnhmh")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_o4t4x"]
+script = ExtResource("48_scmfj")
+stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_sumon"), SubResource("Resource_ugr31"), SubResource("Resource_rirv3"), SubResource("Resource_vna5m")])
+
+[sub_resource type="Resource" id="Resource_g4v7s"]
+script = ExtResource("56_ftwcl")
+size = Vector3(530.769, 15.479127, 527.9233)
+metadata/_custom_type_script = "uid://devkng6iaf5do"
+
+[sub_resource type="Resource" id="Resource_0h335"]
+script = ExtResource("57_scmfj")
+radius = 110.725784
+metadata/_custom_type_script = "uid://ba7ljvtfgk4cp"
+
+[sub_resource type="Resource" id="Resource_jb6w0"]
+script = ExtResource("50_n7t1x")
+amount = 100
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_mhe3e"]
+script = ExtResource("52_5fgtd")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+enabled = false
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_jpv2e"]
+script = ExtResource("53_rnhmh")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_n7jpr"]
+script = ExtResource("48_scmfj")
+stack = Array[ExtResource("49_x41u5")]([SubResource("Resource_jb6w0"), SubResource("Resource_mhe3e"), SubResource("Resource_jpv2e")])
+
+[sub_resource type="Resource" id="Resource_l6xtp"]
+script = ExtResource("56_ftwcl")
+size = Vector3(530.769, 15.479127, 527.9233)
+
+[sub_resource type="Resource" id="Resource_p4evj"]
+script = ExtResource("57_scmfj")
+radius = 110.725784
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_gkiak"]
 radius = 84.399414
@@ -2535,6 +2697,105 @@ transform = Transform3D(0.37228915, 0, -0.53282344, 0, 0.6499999, 0, 0.53282344,
 [node name="hongoblanco47" parent="Environment/Decorations/Mushrooms/Hongos blancos" unique_id=556548679 instance=ExtResource("42_7hoo1")]
 transform = Transform3D(0.25487477, 0, -0.36477908, 0, 0.44499996, 0, 0.36477908, 0, 0.25487477, 109.91664, 1.977598, 120.43822)
 
+[node name="MushroomsProtonScatter" type="Node3D" parent="Environment/Decorations/Mushrooms" unique_id=43599840]
+script = ExtResource("47_qogua")
+render_mode = 1
+keep_static_colliders = true
+modifier_stack = SubResource("Resource_2jjhs")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
+
+[node name="ScatterItem" type="Node3D" parent="Environment/Decorations/Mushrooms/MushroomsProtonScatter" unique_id=1191871581]
+transform = Transform3D(6.37, 0, 0, 0, 6.37, 0, 0, 0, 6.37, 0, 0, 0)
+script = ExtResource("54_2jjhs")
+path = "uid://cu3866n3qan0y"
+
+[node name="ScatterItem2" type="Node3D" parent="Environment/Decorations/Mushrooms/MushroomsProtonScatter" unique_id=639638537]
+transform = Transform3D(6.37, 0, 0, 0, 6.37, 0, 0, 0, 6.37, 0, 0, 0)
+script = ExtResource("54_2jjhs")
+path = "uid://juthrtfnvoxt"
+
+[node name="ScatterShape" type="Node3D" parent="Environment/Decorations/Mushrooms/MushroomsProtonScatter" unique_id=1218875782]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 182.38225, -1.5258789e-05, 185.02312)
+script = ExtResource("55_orbb4")
+shape = SubResource("Resource_ts30k")
+
+[node name="MushroomsProtonScatter2" type="Node3D" parent="Environment/Decorations/Mushrooms" unique_id=39787572]
+script = ExtResource("47_qogua")
+render_mode = 1
+keep_static_colliders = true
+modifier_stack = SubResource("Resource_2sars")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
+
+[node name="ScatterItem" type="Node3D" parent="Environment/Decorations/Mushrooms/MushroomsProtonScatter2" unique_id=2109493624]
+transform = Transform3D(6.37, 0, 0, 0, 6.37, 0, 0, 0, 6.37, 0, 0, 0)
+script = ExtResource("54_2jjhs")
+path = "uid://cu3866n3qan0y"
+
+[node name="ScatterItem2" type="Node3D" parent="Environment/Decorations/Mushrooms/MushroomsProtonScatter2" unique_id=1004251711]
+transform = Transform3D(6.37, 0, 0, 0, 6.37, 0, 0, 0, 6.37, 0, 0, 0)
+script = ExtResource("54_2jjhs")
+path = "uid://juthrtfnvoxt"
+
+[node name="ScatterShape" type="Node3D" parent="Environment/Decorations/Mushrooms/MushroomsProtonScatter2" unique_id=84201376]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 186.26341, -2.2888184e-05, -202.66618)
+script = ExtResource("55_orbb4")
+shape = SubResource("Resource_kh5pl")
+
+[node name="BushesProtonScatter" type="Node3D" parent="Environment/Decorations" unique_id=1669992839]
+script = ExtResource("47_qogua")
+modifier_stack = SubResource("Resource_o4t4x")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
+
+[node name="ScatterItem" type="Node3D" parent="Environment/Decorations/BushesProtonScatter" unique_id=1473410927]
+script = ExtResource("54_2jjhs")
+source_scale_multiplier = 3.0
+path = "uid://cdddoe7ib82dp"
+
+[node name="ScatterShape" type="Node3D" parent="Environment/Decorations/BushesProtonScatter" unique_id=793826004]
+script = ExtResource("55_orbb4")
+shape = SubResource("Resource_g4v7s")
+
+[node name="ProtonScatterShape" type="Node3D" parent="Environment/Decorations/BushesProtonScatter" unique_id=2118535228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.307365, 0, -9.821782)
+script = ExtResource("55_orbb4")
+negative = true
+shape = SubResource("Resource_0h335")
+metadata/_custom_type_script = "uid://dx7e7heldjwmg"
+
+[node name="BushesProtonScatter2" type="Node3D" parent="Environment/Decorations" unique_id=645040203]
+script = ExtResource("47_qogua")
+render_mode = 1
+keep_static_colliders = true
+modifier_stack = SubResource("Resource_n7jpr")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://dgqq1tf8prx5s"
+
+[node name="ScatterItem" type="Node3D" parent="Environment/Decorations/BushesProtonScatter2" unique_id=1572628774]
+script = ExtResource("54_2jjhs")
+path = "uid://dooyu8bt6llu4"
+
+[node name="ScatterItem2" type="Node3D" parent="Environment/Decorations/BushesProtonScatter2" unique_id=1471605478]
+script = ExtResource("54_2jjhs")
+path = "uid://fqa082xkj36u"
+
+[node name="ScatterShape" type="Node3D" parent="Environment/Decorations/BushesProtonScatter2" unique_id=263751272]
+script = ExtResource("55_orbb4")
+shape = SubResource("Resource_l6xtp")
+
+[node name="ProtonScatterShape" type="Node3D" parent="Environment/Decorations/BushesProtonScatter2" unique_id=855470606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.307365, 0, -9.821782)
+script = ExtResource("55_orbb4")
+negative = true
+shape = SubResource("Resource_p4evj")
+metadata/_custom_type_script = "uid://dx7e7heldjwmg"
+
 [node name="Trees" type="Node3D" parent="Environment" unique_id=513113240]
 metadata/_edit_group_ = true
 metadata/_edit_lock_ = true
@@ -2770,6 +3031,7 @@ metadata/_custom_type_script = "uid://c1bj0q5evhiei"
 
 [node name="Mayor" parent="NPCs" unique_id=1136648616 node_paths=PackedStringArray("dialogue_handler", "nav_region", "target_look") instance=ExtResource("12_wqprt")]
 transform = Transform3D(-0.58545583, 0, -0.8107043, 0, 1, 0, 0.8107043, 0, -0.58545583, -27.222906, -4.1072974, -35.311558)
+visible = false
 script = ExtResource("37_skytt")
 first_deliver_objective_id = &"collect_fiber_rope"
 first_deliver_dialogue_title = "fibre_rope"

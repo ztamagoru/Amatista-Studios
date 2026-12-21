@@ -209,8 +209,6 @@ interactor_hud = NodePath("../HUD/Control/MarginContainer/InteractionPromptHUD")
 
 [node name="garden_scene" parent="Environment" unique_id=2089909925 instance=ExtResource("2_2dny5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.236, 0, 23.120789)
-metadata/_edit_group_ = true
-metadata/_edit_lock_ = true
 
 [node name="acelga_001" parent="Environment/garden_scene" index="0" unique_id=953132149]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1611.7762)

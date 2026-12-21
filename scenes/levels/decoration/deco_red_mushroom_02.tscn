@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://juthrtfnvoxt"]
+
+[ext_resource type="PackedScene" uid="uid://dv4pl11on77mn" path="res://assets/models/levels/mushroom city/mushrooms/mushroom_02.glb" id="1_tli4p"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_yf5fn"]
+height = 5.0827637
+radius = 2.5375977
+
+[node name="DecoRedMushroom02" type="StaticBody3D" unique_id=1572584811]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1976554963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.546753, 0)
+shape = SubResource("CylinderShape3D_yf5fn")
+
+[node name="mushroom_02" parent="." unique_id=359175964 instance=ExtResource("1_tli4p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.865663, 0.83447677)
