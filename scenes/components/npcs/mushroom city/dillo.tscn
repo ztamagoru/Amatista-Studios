@@ -30,7 +30,7 @@ size = Vector3(8.0407715, 16.161098, 8.595703)
 
 [node name="Dillo" type="CharacterBody3D" unique_id=2062187427 node_paths=PackedStringArray("nav_agent", "target_detection_area", "anim_tree")]
 script = ExtResource("1_rst2l")
-diary_entry_id = &"lucy"
+diary_entry_id = &"armadillo"
 speed = 5.0
 nav_agent = NodePath("NavigationAgent3D")
 target_detection_area = NodePath("PlayerDetection")
@@ -40,8 +40,8 @@ metadata/_custom_type_script = "uid://jcqyuur4jml2"
 [node name="Dillo" parent="." unique_id=1103876502 instance=ExtResource("2_rst2l")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.569239, -1.7922964, 0.96255684)
 
-[node name="Skeleton3D" parent="Dillo/Armature_001" parent_id_path=PackedInt32Array(1103876502, 1149683831) index="0" unique_id=1978335133]
-bones/0/position = Vector3(0, 0.12044401, 0)
+[node name="Skeleton3D" parent="Dillo/Armature_001" parent_id_path=PackedInt32Array(1103876502, 381383426) index="0" unique_id=1315576796]
+bones/0/position = Vector3(0, 0.20034617, 0)
 
 [node name="InteractionMarker" type="AnimatedSprite3D" parent="." unique_id=1065127807]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 20, 0)

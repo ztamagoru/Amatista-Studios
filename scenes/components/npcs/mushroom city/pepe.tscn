@@ -30,15 +30,15 @@ size = Vector3(7, 9.323963, 7)
 
 [node name="Pepe" type="CharacterBody3D" unique_id=947225545 node_paths=PackedStringArray("target_detection_area")]
 script = ExtResource("1_f277m")
-diary_entry_id = &"chilla"
+diary_entry_id = &"duende_pepe"
 target_detection_area = NodePath("PlayerDetection")
 metadata/_custom_type_script = "uid://jcqyuur4jml2"
 
 [node name="pepe" parent="." unique_id=663400796 instance=ExtResource("2_f277m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
 
-[node name="Skeleton3D" parent="pepe/Armature" parent_id_path=PackedInt32Array(663400796, 1547874983) index="0" unique_id=1261996462]
-bones/0/position = Vector3(1.1029226, 4.836788, 0.25255013)
+[node name="Skeleton3D" parent="pepe/Armature" parent_id_path=PackedInt32Array(663400796, 2099769234) index="0" unique_id=1153816040]
+bones/0/position = Vector3(1.103008, 4.933502, 0.25255013)
 bones/1/rotation = Quaternion(-0.013939931, -0.0016639923, -0.02203128, 0.9996587)
 
 [node name="InteractionMarker" type="AnimatedSprite3D" parent="." unique_id=1065127807]

@@ -27,6 +27,7 @@ size = Vector3(7, 10.528986, 7)
 
 [node name="Mayor" type="CharacterBody3D" unique_id=2062187427 node_paths=PackedStringArray("nav_agent", "target_detection_area", "anim_tree")]
 script = ExtResource("1_ftbox")
+diary_entry_id = &"chinchillon"
 nav_agent = NodePath("NavigationAgent3D")
 target_detection_area = NodePath("PlayerDetection")
 anim_tree = NodePath("AnimationTree")
@@ -43,7 +44,7 @@ metadata/_custom_type_script = "uid://dbyh0ac8p2iqp"
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.1475415, -6.450874, 0)
 
 [node name="Skeleton3D" parent="mayor/Armature" parent_id_path=PackedInt32Array(489601962, 1174374893) index="0" unique_id=304339570]
-bones/0/position = Vector3(0, 0.15645018, 0)
+bones/0/position = Vector3(0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1748639179]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.7895813, 0)
