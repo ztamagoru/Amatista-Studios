@@ -18,6 +18,16 @@
 [i]Me pregunto para qué servirá.[/i]
 => END
 
+~ pickup
+% Encontraste x1 {{reward_item.name}}.
+% Agarraste x1 {{reward_item.name}}.
+% Obtuviste x1 {{reward_item.name}}.
+% Conseguiste x1 {{reward_item.name}}.
+% Guardaste x1 {{reward_item.name}}.
+% Juntaste x1 {{reward_item.name}}.
+% Recolectaste x1 {{reward_item.name}}.
+=> END
+
 ~ completed
 [i]Ya abrí el cofre y obtuve el cucú.[/i]
 [i]No hay nada más que pueda hacer acá por ahora.[/i]

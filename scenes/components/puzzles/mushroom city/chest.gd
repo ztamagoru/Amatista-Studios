@@ -8,6 +8,7 @@ class_name PuzzleOffering
 @export var item_slots : Array[Marker3D] = []
 @export var item_visual_scenes : Array[PackedScene] = []
 @export var reward_item : ItemResource
+@export var reward_item_mesh : Node3D
 
 @export_group("Animation")
 @export var anim_player : AnimationPlayer
@@ -25,6 +26,10 @@ class_name PuzzleOffering
 @export_group("Save")
 @export var save_id : StringName
 @export var map_id : StringName 
+
+@export_group("Timer")
+@export var close_chest_timer : Timer
+@export var close_chest_wait : float = 5.0 
 
 # --
 
@@ -78,6 +83,8 @@ func interact() -> void:
 # --
 
 func _complete_puzzle() -> void:
+	Globals.player.input.change_input_mode(null, false)
+	
 	puzzle_completed = true
 	can_interact = false
 	
@@ -87,14 +94,18 @@ func _complete_puzzle() -> void:
 		
 		# acá metés el sonido de que se abre el cofre
 		AudioManager.open_chest()
-		
 		await anim_player.animation_finished
 	
+	close_chest_timer.start(close_chest_wait)
+	await get_tree().create_timer(0.75).timeout
+	
+	AudioManager.on_pick_item()
 	InventoryManager.add_items(reward_item)
 	QuestManager.report_item_collected(reward_item.id)
 	
-	# acá no sé si es que querés agregar un sonido como cuando obtiene el item
-	AudioManager.on_pick_item()
+	Globals.player.input.change_input_mode(null, true)
+	
+	_execute_dialogue(self, "pickup")
 	
 	_save_state()
 
@@ -162,3 +173,10 @@ func _load_state() -> void:
 	for item_index in placed_item_indices: _place_item_visual(item_index)
 	
 	if puzzle_completed: can_interact = false
+
+# --
+
+func _on_close_timer_timeout() -> void:
+	if anim_player == null: return
+	if anim_player.has_animation(completed_animation):
+		anim_player.play_backwards(completed_animation)

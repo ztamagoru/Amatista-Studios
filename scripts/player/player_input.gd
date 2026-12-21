@@ -17,8 +17,8 @@ func _ready() -> void:
 	DialogueManager.dialogue_started.connect(change_input_mode.bind(false))
 	DialogueManager.dialogue_ended.connect(change_input_mode.bind(true))
 
-func change_input_mode(_resource : DialogueResource, is_talking : bool) -> void:
-	input_enabled = is_talking
+func change_input_mode(_resource : DialogueResource, new_input : bool) -> void:
+	input_enabled = new_input
 	move_dir = Vector2.ZERO
 
 func _init() -> void:

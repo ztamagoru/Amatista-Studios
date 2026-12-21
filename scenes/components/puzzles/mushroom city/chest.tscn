@@ -12,18 +12,18 @@
 [ext_resource type="Resource" uid="uid://dmetur06xibio" path="res://resources/dialogs/mushroom city/mushroom_chest.dialogue" id="9_6u18p"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
-size = Vector3(3.0286865, 2.5253906, 4.6898193)
+size = Vector3(8.211439, 5.9223204, 7.035)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
-size = Vector3(7.347412, 3.600586, 8.016602)
+size = Vector3(12.73999, 5.402, 14.554932)
 
-[node name="Chest" type="Area3D" unique_id=725928737 node_paths=PackedStringArray("item_slots", "anim_player", "dialogue_handler")]
+[node name="Chest" type="Area3D" unique_id=725928737 node_paths=PackedStringArray("item_slots", "anim_player", "close_chest_timer", "dialogue_handler")]
 script = ExtResource("1_xb6s8")
 required_items = Array[ExtResource("2_xslqh")]([ExtResource("3_eug58"), ExtResource("4_8hrrv"), ExtResource("5_6u18p")])
-item_slots = [NodePath("Cofre/Cube_001/Marker3D"), NodePath("Cofre/Cube_001/Marker3D2"), NodePath("Cofre/Cube_001/Marker3D3")]
+item_slots = [NodePath("Cofre/Cube_001/ItemsSpawn/Marker3D"), NodePath("Cofre/Cube_001/ItemsSpawn/Marker3D2"), NodePath("Cofre/Cube_001/ItemsSpawn/Marker3D3")]
 reward_item = ExtResource("6_8hrrv")
 anim_player = NodePath("Cofre/AnimationPlayer")
-completed_animation = &"Cube_001Action"
+completed_animation = &"Abrir"
 quest_id = &"mushroom_cuckoo_quest"
 quest_objective_id = &"open_cuckoo_chest"
 missing_1_dialogue = "missing_1"
@@ -31,43 +31,52 @@ missing_2_dialogue = "missing_2"
 missing_3_dialogue = "missing_3"
 save_id = &"MushroomChest"
 map_id = &"MushroomCity"
+close_chest_timer = NodePath("CloseTimer")
 dialogue_handler = NodePath("DialogueHandler")
 metadata/_custom_type_script = "uid://1u8ydfc5yiss"
-
-[node name="Cofre" parent="." unique_id=1403501235 instance=ExtResource("2_1tjrj")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0920314, -0.59383535, 0)
-
-[node name="Cube_001" parent="Cofre" index="1" unique_id=449638095]
-transform = Transform3D(-0.86396587, 1.0316919, 3.531247e-07, 1.2338711, 0.7223984, 4.3707985e-07, 1.0014905e-07, 2.9079374e-07, -2.3386393, -2.601169, 1.8907528, 0.19816317)
-
-[node name="Marker3D" type="Marker3D" parent="Cofre/Cube_001" index="0" unique_id=594820639]
-transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0.99684095, -0.90040326, -0.41922012)
-
-[node name="Marker3D2" type="Marker3D" parent="Cofre/Cube_001" index="1" unique_id=1030361001]
-transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0.99684095, -0.9004034, 0.081138894)
-
-[node name="Marker3D3" type="Marker3D" parent="Cofre/Cube_001" index="2" unique_id=1895224371]
-transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0.99684095, -0.9004035, 0.62448084)
-
-[node name="Cucu" type="Node3D" parent="Cofre" unique_id=149631126]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0920314, 0.59383535, 0)
-
-[node name="cucu2" parent="Cofre/Cucu" unique_id=416291242 instance=ExtResource("8_bxcq3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5465946, 0.25904799)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=985266866]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1477993277]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2672294, 0.023132324)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8337194, 2.9681602, 0.023)
 shape = SubResource("BoxShape3D_g4v7s")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=105606727]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.800293, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7, 0)
 shape = SubResource("BoxShape3D_yf5fn")
 
 [node name="DialogueHandler" type="Node" parent="." unique_id=979657426]
 script = ExtResource("7_eug58")
 dialogue = ExtResource("9_6u18p")
 metadata/_custom_type_script = "uid://c1bj0q5evhiei"
+
+[node name="Cucu" type="Node3D" parent="." unique_id=149631126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5185938, -0.30835223, 0)
+
+[node name="cucu2" parent="Cucu" unique_id=416291242 instance=ExtResource("8_bxcq3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3922758, 1.8343077, 0.5682044)
+
+[node name="Cofre" parent="." unique_id=1993131572 instance=ExtResource("2_1tjrj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5697951, -0.8970262, 0)
+
+[node name="Cube_001" parent="Cofre" index="1" unique_id=1968354923]
+transform = Transform3D(-0.86396587, 1.0316919, 3.531247e-07, 1.2338711, 0.7223984, 4.3707985e-07, 1.0014905e-07, 2.9079374e-07, -2.3386393, -3.9017537, 2.8361292, 0.29724476)
+
+[node name="ItemsSpawn" type="Node3D" parent="Cofre/Cube_001" index="0" unique_id=954978068]
+transform = Transform3D(0.66388786, 0, 0, 0, -0.7939891, 1.1988902e-07, 0, -6.456567e-08, -0.4275991, 0, 0, 0)
+
+[node name="Marker3D" type="Marker3D" parent="Cofre/Cube_001/ItemsSpawn" unique_id=594820639]
+transform = Transform3D(1.5062785, 0, 0, 0, -1.2594634, -3.531247e-07, 0, 1.9017371e-07, -2.3386393, 2.251, 1.7442383, 1.5251577)
+
+[node name="Marker3D2" type="Marker3D" parent="Cofre/Cube_001/ItemsSpawn" unique_id=1030361001]
+transform = Transform3D(1.5062785, 0, 0, 0, -1.2594634, -3.531247e-07, 0, 1.9017371e-07, -2.3386393, 2.251, 1.7446483, -0.29426718)
+
+[node name="Marker3D3" type="Marker3D" parent="Cofre/Cube_001/ItemsSpawn" unique_id=1895224371]
+transform = Transform3D(1.5062785, 0, 0, 0, -1.2594634, -3.531247e-07, 0, 1.9017371e-07, -2.3386393, 2.251, 1.7442387, -2.186663)
+
+[node name="CloseTimer" type="Timer" parent="." unique_id=287707504]
+one_shot = true
+
+[connection signal="timeout" from="CloseTimer" to="." method="_on_close_timer_timeout"]
 
 [editable path="Cofre"]
