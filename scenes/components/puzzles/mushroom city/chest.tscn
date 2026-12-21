@@ -37,8 +37,8 @@ metadata/_custom_type_script = "uid://1u8ydfc5yiss"
 [node name="Cofre" parent="." unique_id=1403501235 instance=ExtResource("2_1tjrj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0920314, -0.59383535, 0)
 
-[node name="Cube_001" parent="Cofre" index="1" unique_id=1083077298]
-transform = Transform3D(1.5062785, 0, 0, 0, -1.2594632, -3.531247e-07, 0, 1.9017365e-07, -2.3386393, -2.601169, 1.8907528, 0.19816317)
+[node name="Cube_001" parent="Cofre" index="1" unique_id=449638095]
+transform = Transform3D(-0.86396587, 1.0316919, 3.531247e-07, 1.2338711, 0.7223984, 4.3707985e-07, 1.0014905e-07, 2.9079374e-07, -2.3386393, -2.601169, 1.8907528, 0.19816317)
 
 [node name="Marker3D" type="Marker3D" parent="Cofre/Cube_001" index="0" unique_id=594820639]
 transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0.99684095, -0.90040326, -0.41922012)
