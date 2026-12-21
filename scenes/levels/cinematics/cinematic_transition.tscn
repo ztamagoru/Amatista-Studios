@@ -1,16 +1,13 @@
-[gd_scene format=3 uid="uid://b35ux44lynext"]
+[gd_scene format=3 uid="uid://7xjo00e81w8f"]
 
-[ext_resource type="Script" uid="uid://bw18mehr31b31" path="res://scenes/levels/intro_cinematic.gd" id="1_p6s8m"]
-[ext_resource type="Texture2D" uid="uid://cgwe73sp8tga4" path="res://assets/ui/progress bar/skip_bg.svg" id="2_hs3yp"]
-[ext_resource type="VideoStream" uid="uid://c15f3pphg0id" path="res://assets/videos/video_intro.ogv" id="2_olkm1"]
-[ext_resource type="Texture2D" uid="uid://ba0lifo8ng6jf" path="res://assets/ui/progress bar/skip_progress.svg" id="3_olkm1"]
+[ext_resource type="Script" uid="uid://c0chc1c4tvbv2" path="res://scenes/levels/cinematics/cinematic_transition.gd" id="1_6u5nb"]
+[ext_resource type="Texture2D" uid="uid://cgwe73sp8tga4" path="res://assets/ui/progress bar/skip_bg.svg" id="3_7mt0r"]
+[ext_resource type="Texture2D" uid="uid://ba0lifo8ng6jf" path="res://assets/ui/progress bar/skip_progress.svg" id="4_eean0"]
 
-[node name="IntroCinematic" type="Node3D" unique_id=777533219 node_paths=PackedStringArray("intro_video", "skip_progress_bar")]
-script = ExtResource("1_p6s8m")
-intro_video = NodePath("CanvasLayer/Video/AspectRatioContainer/VideoStreamPlayer")
-tutorial_scene = "res://scenes/levels/tutorial.tscn"
+[node name="CinematicTransition" type="Node3D" unique_id=777533219 node_paths=PackedStringArray("cinematic_video", "skip_progress_bar")]
+script = ExtResource("1_6u5nb")
+cinematic_video = NodePath("CanvasLayer/Video/AspectRatioContainer/VideoStreamPlayer")
 skip_progress_bar = NodePath("CanvasLayer/Video/AspectRatioContainer/MarginContainer/VBoxContainer/SkipProgressBar")
-adjacent_maps = Array[String](["res://scenes/levels/tutorial.tscn"])
 save_map = false
 metadata/_custom_type_script = "uid://xqfthocmw71o"
 
@@ -44,7 +41,6 @@ color = Color(0, 0, 0, 1)
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="CanvasLayer/Video/AspectRatioContainer" unique_id=503126843]
 layout_mode = 2
 mouse_filter = 2
-stream = ExtResource("2_olkm1")
 autoplay = true
 expand = true
 
@@ -67,5 +63,5 @@ layout_mode = 2
 step = 0.01
 fill_mode = 4
 nine_patch_stretch = true
-texture_under = ExtResource("2_hs3yp")
-texture_progress = ExtResource("3_olkm1")
+texture_under = ExtResource("3_7mt0r")
+texture_progress = ExtResource("4_eean0")
