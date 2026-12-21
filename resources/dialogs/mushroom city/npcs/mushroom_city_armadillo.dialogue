@@ -4,12 +4,12 @@ if is_quest_completed():
 		=> dillo_finished
 	else:
 		=> arma_finished
-elif is_twin_objective_active():
+elif times_talked == 0:
 	if is_dillo():
 		=> dillo_introduction
 	else:
 		=> arma_introduction
-else:
+elif is_twin_objective_active():
 	if is_dillo():
 		=> dillo_idle
 	else:
@@ -34,11 +34,14 @@ Dillo: Siempre le tenemos miedo a la noche, pero pocas veces nos detenemos a apr
 Sofía: ¿Y qué se supone que significa eso?
 Dillo: ¡Je, je! Eso tendrás que descubrirlo vos.
 Dillo: Pensalo bien. A veces, las cosas más importantes están justo delante de nuestros ojos.
+if is_twin_objective_active():
+	=> dillo_idle
 => END
 
 
 ~ dillo_idle
-Dillo: ¿Todavía no descubriste qué significa mi pista?
+if times_talked > 0:
+	Dillo: ¿Todavía no descubriste qué significa mi pista?
 Dillo: La noche es de un color, y el amanecer y el atardecer son de otro.
 Dillo: No deberíamos tenerle miedo a la noche y olvidarnos de apreciar los otros momentos del día.
 => END
@@ -72,6 +75,8 @@ Arma: Por eso, para abrir lo escondido, deberán dejar y arrancar su ego a un la
 Sofía: ¿Dejar su ego a un lado...?
 Arma: Es todo lo que voy a decirte.
 Arma: Si de verdad querés encontrarlo, vas a tener que pensar un poco.
+if is_twin_objective_active():
+	=> arma_idle
 => END
 
 

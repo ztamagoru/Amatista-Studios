@@ -6,12 +6,14 @@
 [sub_resource type="Resource" id="Resource_hxqoe"]
 script = ExtResource("1_18xir")
 id = &"talk_to_pepe"
+description = "Capaz alguien por acá cerca sepa algo del cucú."
 event_id = &"pepe_talked"
 metadata/_custom_type_script = "uid://irg1osbq3q4l"
 
 [sub_resource type="Resource" id="Resource_rs5m0"]
 script = ExtResource("1_18xir")
 id = &"open_cuckoo_chest"
+description = "Pepe me dijo algo acerca de unos gemelos y un cofre."
 type = 1
 item_id = &"cuckoo"
 metadata/_custom_type_script = "uid://irg1osbq3q4l"
@@ -19,6 +21,7 @@ metadata/_custom_type_script = "uid://irg1osbq3q4l"
 [sub_resource type="Resource" id="Resource_rgqpf"]
 script = ExtResource("1_18xir")
 id = &"give_cuckoo"
+description = "¡Conseguí el cucú! Ahora queda devolvérselo al alcalde."
 type = 2
 item_id = &"cuckoo"
 metadata/_custom_type_script = "uid://irg1osbq3q4l"
