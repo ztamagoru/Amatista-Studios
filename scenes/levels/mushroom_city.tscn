@@ -3057,7 +3057,6 @@ metadata/_custom_type_script = "uid://c1bj0q5evhiei"
 
 [node name="Mayor" parent="NPCs" unique_id=1136648616 node_paths=PackedStringArray("dialogue_handler", "nav_region", "target_look") instance=ExtResource("12_wqprt")]
 transform = Transform3D(-0.58545583, 0, -0.8107043, 0, 1, 0, 0.8107043, 0, -0.58545583, -27.222906, -4.1072974, -35.311558)
-visible = false
 script = ExtResource("37_skytt")
 first_deliver_objective_id = &"collect_fiber_rope"
 first_deliver_dialogue_title = "fibre_rope"
