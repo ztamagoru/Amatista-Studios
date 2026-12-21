@@ -61,8 +61,4 @@ func _update_quest_state() -> void:
 	can_interact = (
 		QuestManager.is_accepted(quest_id)
 		and not QuestManager.is_completed(quest_id)
-		and _is_objective_available()
 	)
-
-func _is_objective_available() -> bool:
-	return true

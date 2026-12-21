@@ -12,8 +12,6 @@ enum MushroomType {
 
 # --
 
-@export var required_objective_id : StringName = &""
-
 @export_group("Mushroom Model")
 @export var mushroom_type : MushroomType = MushroomType.SUNRISE:
 	set(value):
@@ -29,14 +27,6 @@ func _ready() -> void:
 
 	super._ready()
 	if not should_initialize: return
-
-# --
-
-func _is_objective_available() -> bool:
-	return (
-		required_objective_id.is_empty()
-		or QuestManager.is_objective_active(quest_id, required_objective_id)
-	)
 
 # --
 
