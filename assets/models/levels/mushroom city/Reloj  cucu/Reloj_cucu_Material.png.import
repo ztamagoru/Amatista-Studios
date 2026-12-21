@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mp5epffma86i"
-path.s3tc="res://.godot/imported/Reloj_cucu_Material.png-743cc03038eced9cc30365c321766946.s3tc.ctex"
+uid="uid://dkjm4uqxjox1t"
+path.s3tc="res://.godot/imported/Reloj_cucu_Material.png-47b5ebc0547afcbae5a6fd6d9f332dca.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/models/levels/mushroom city/Reloj/Reloj_cucu_Material.png"
-dest_files=["res://.godot/imported/Reloj_cucu_Material.png-743cc03038eced9cc30365c321766946.s3tc.ctex"]
+source_file="res://assets/models/levels/mushroom city/Reloj  cucu/Reloj_cucu_Material.png"
+dest_files=["res://.godot/imported/Reloj_cucu_Material.png-47b5ebc0547afcbae5a6fd6d9f332dca.s3tc.ctex"]
 
 [params]
 
