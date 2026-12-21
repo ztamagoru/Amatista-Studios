@@ -25,7 +25,7 @@ glow_enabled = true
 [sub_resource type="NavigationMesh" id="NavigationMesh_g4v7s"]
 vertices = PackedVector3Array(-866.414, 9.511547, 24.028107, 72.586, 9.511547, 24.028107, 72.586, 9.511547, -58.471893, -866.414, 9.511547, -58.471893)
 polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
-border_size = 10.0
+agent_radius = 3.0
 region_min_size = 150.0
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_g4v7s"]
