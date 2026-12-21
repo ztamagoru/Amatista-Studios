@@ -14,23 +14,22 @@ height = 9.572327
 height = 15.0
 radius = 20.0
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ftbox"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_7lmgx"]
 animation = &"ArmatureAction"
 
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8lqmv"]
-advance_mode = 2
-
-[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ftbox"]
-states/ArmatureAction/node = SubResource("AnimationNodeAnimation_ftbox")
-states/ArmatureAction/position = Vector2(438, 108)
-states/Start/position = Vector2(231, 100)
-transitions = ["Start", "ArmatureAction", SubResource("AnimationNodeStateMachineTransition_8lqmv")]
+[sub_resource type="AnimationNodeBlendSpace1D" id="AnimationNodeBlendSpace1D_7lmgx"]
+blend_point_0/node = SubResource("AnimationNodeAnimation_7lmgx")
+blend_point_0/pos = 0.0
+blend_point_0/name = &"ArmatureAction"
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fbwj1"]
 size = Vector3(7, 10.528986, 7)
 
-[node name="Mayor" type="CharacterBody3D" unique_id=2062187427]
+[node name="Mayor" type="CharacterBody3D" unique_id=2062187427 node_paths=PackedStringArray("nav_agent", "target_detection_area", "anim_tree")]
 script = ExtResource("1_ftbox")
+nav_agent = NodePath("NavigationAgent3D")
+target_detection_area = NodePath("PlayerDetection")
+anim_tree = NodePath("AnimationTree")
 metadata/_custom_type_script = "uid://jcqyuur4jml2"
 
 [node name="InteractionMarker" type="AnimatedSprite3D" parent="." unique_id=1065127807]
@@ -41,16 +40,18 @@ script = ExtResource("3_2ecqx")
 metadata/_custom_type_script = "uid://dbyh0ac8p2iqp"
 
 [node name="mayor" parent="." unique_id=489601962 instance=ExtResource("4_ftbox")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.1475415, -5.536281, 0)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.1475415, -6.450874, 0)
 
 [node name="Skeleton3D" parent="mayor/Armature" parent_id_path=PackedInt32Array(489601962, 1174374893) index="0" unique_id=304339570]
-bones/0/position = Vector3(0, 0.18011472, 0)
+bones/0/position = Vector3(0, 0.15645018, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1748639179]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.7895813, 0)
 shape = SubResource("CapsuleShape3D_g4v7s")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=935345919]
+avoidance_enabled = true
+radius = 6.0
 
 [node name="PlayerDetection" type="Area3D" parent="." unique_id=256158338]
 collision_mask = 17
@@ -60,13 +61,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 shape = SubResource("CylinderShape3D_g4v7s")
 debug_color = Color(0, 0.49803922, 0, 0.41960785)
 
-[node name="IdleTimer" type="Timer" parent="." unique_id=938067448]
-one_shot = true
-
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=1370625233]
 root_node = NodePath("../mayor")
-tree_root = SubResource("AnimationNodeStateMachine_ftbox")
+tree_root = SubResource("AnimationNodeBlendSpace1D_7lmgx")
 anim_player = NodePath("../mayor/AnimationPlayer")
+parameters/blend_position = 0.0
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=1698624291]
 script = ExtResource("5_j60vk")
