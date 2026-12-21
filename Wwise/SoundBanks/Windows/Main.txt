@@ -4,6 +4,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	467838998	Pick_up			\Default Work Unit\Game\Pick_up	
 	474894035	Off_Pause			\Default Work Unit\Settings\Off_Pause	
 	674522502	Land			\Default Work Unit\Player\Land	
+	1022773140	Simon_Tile			\Default Work Unit\Musics\Simon_Tile	
 	1330284301	Collectable			\Default Work Unit\Game\Collectable	
 	1351238925	Open_Diary			\Default Work Unit\Diary\Open_Diary	
 	1666598327	Pages_Turn			\Default Work Unit\Diary\Pages_Turn	
@@ -18,10 +19,12 @@ Event	ID	Name			Wwise Object Path	Notes
 	3448274447	Heal			\Default Work Unit\Game\Heal	
 	3663283413	Discovery			\Default Work Unit\Game\Discovery	
 	3833651337	Jump			\Default Work Unit\Player\Jump	
+	3966605691	Open_Chest			\Default Work Unit\Game\Open_Chest	
 	4046835429	On_Pause			\Default Work Unit\Settings\On_Pause	
 
 Switch Group	ID	Name			Wwise Object Path	Notes
 	2963455281	Switch_Music			\Default Work Unit\Switch_Music	
+	3769747503	Notes_Simon_Say			\Default Work Unit\Notes_Simon_Say	
 	3865314626	Material			\Default Work Unit\Material	
 
 Switch	ID	Name	Switch Group			Notes
@@ -30,7 +33,13 @@ Switch	ID	Name	Switch Group			Notes
 	1660104240	Puzzle_pumpkin	Switch_Music			
 	2396170625	Mushroom_enviroment	Switch_Music			
 	2607556080	Menu	Switch_Music			
+	3606429480	Simon_says	Switch_Music			
 	3762955427	Tutorial	Switch_Music			
+	544238365	Sol	Notes_Simon_Say			
+	1584861549	Si	Notes_Simon_Say			
+	1685527071	Mi	Notes_Simon_Say			
+	1702304872	La	Notes_Simon_Say			
+	1836525774	Do	Notes_Simon_Say			
 	2003927601	Puddle	Material			
 	2058049674	Wood	Material			
 	2144363834	Rock	Material			
@@ -71,7 +80,9 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	78032548	Zona 2 Melodia 3 90 bpm	.cache\AB\{ABECFE51-21E7-EA0D-09F1-DEAB0466E3DB}.wem		\Containers\Default Work Unit\Music\Music Switch\Level 2\Lv 2 Mushroom_city\Mushroom city\Zona 2 Melodia 3 90 bpm		3763296
 	79349208	Melodia 1 bpm 120 puzzle	.cache\66\{6660B10C-395D-6F5D-0701-7703AAB697DA}.wem		\Containers\Default Work Unit\Music\Music Switch\Level 1\Lv 1 Puzzle pumpkin\Puzzle\Melodia 1 bpm 120 puzzle		2822496
 	90260654	Melodia 1 bpm 85 menu	.cache\EC\{ECF7F68C-2767-54A5-CA61-122429F11081}.wem		\Containers\Default Work Unit\Music\Music Switch\Menu game\Menu\Melodia 1 bpm 85 menu		3984664
+	99759847	Humahuaque Carnavalito - Percusion 120 bpm	.cache\58\{5864360A-6413-F17D-68F8-18B76D795AAB}.wem		\Containers\Default Work Unit\Music\Music Switch\Level 2\Lv 2 Simon says\Simon says\Humahuaque Carnavalito - Percusion 120 bpm		4217160
 	126474508	Shoot	.cache\DB\{DB92B09F-A485-F9FE-A5A9-FCB1E48D1600}.wem		\Containers\Default Work Unit\SFX\Player\Shoot\Shoot		73696
+	138498856	Sol	.cache\54\{54CB05C1-646A-70E9-CEFF-7A7E7B0E845E}.wem		\Containers\Default Work Unit\SFX\Simon says notes\Notes\Sol		88742
 	193042708	Healing	.cache\2C\{2C80376C-6336-4BE4-F0A6-23FC025D56A9}.wem		\Containers\Default Work Unit\SFX\Magic\Heal\Healing		441096
 	222443223	footstep tile	.cache\B5\{B52E0A43-CF6F-1963-41FD-DBE92A63E2F4}.wem		\Containers\Default Work Unit\SFX\Player\Footsteps\Tile\footstep tile		65572
 	241297335	Efecto melodia 1 bpm 85 menu	.cache\F4\{F4CB21C9-C4CE-E143-852B-47621CB3FF6D}.wem		\Containers\Default Work Unit\Music\Music Switch\Menu game\Menu\Efecto melodia 1 bpm 85 menu		3984664
@@ -85,6 +96,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	318840232	Melodia 1 85bpm tutorial	.cache\CB\{CBFC4EC7-CAC6-9689-EE18-D3C1113558A2}.wem		\Containers\Default Work Unit\Music\Music Switch\Tutorial_game\Tutorial\Melodia 1 85bpm tutorial		3984664
 	321910507	Acordes 1 bpm 85 menu	.cache\B6\{B66FD0BB-6D93-4803-91F3-C6AD28EE0D03}.wem		\Containers\Default Work Unit\Music\Music Switch\Menu game\Menu\Acordes 1 bpm 85 menu		3984664
 	324294969	Zona 2 entorno Melodia 1 90 bpm	.cache\56\{56E20FE3-2EB0-85BC-D968-7B1C16FD1BD7}.wem		\Containers\Default Work Unit\Music\Music Switch\Level 2\Lv 2 Musroom_enviroment\Option 2\Zona 2 entorno Melodia 1 90 bpm		3763296
+	325528815	Humahuaque Carnavalito - Melodia 120 bpm	.cache\3A\{3A15B968-01CE-BFAE-90A6-488579E6B44D}.wem		\Containers\Default Work Unit\Music\Music Switch\Level 2\Lv 2 Simon says\Simon says\Humahuaque Carnavalito - Melodia 120 bpm		4217160
 	353595088	Jump_dirt	.cache\EF\{EF98B9E5-17AE-3649-D60F-1FBA7E2487AC}.wem		\Containers\Default Work Unit\SFX\Player\Land\Land_dirt\Jump_dirt		127244
 	372735148	Zona 2 Melodia 2 90 bpm	.cache\B4\{B409C9AB-FAC1-243F-E5BF-28C924C975E4}.wem		\Containers\Default Work Unit\Music\Music Switch\Level 2\Lv 2 Mushroom_city\Mushroom city\Zona 2 Melodia 2 90 bpm		3763296
 	384257364	pick up items	.cache\11\{111549FC-B13A-FD5B-928A-964AE1C01D5C}.wem		\Containers\Default Work Unit\SFX\Items\Pick up\pick up items		364052
@@ -92,15 +104,20 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	427769592	footsteps-mold	.cache\E6\{E63F8CDB-A8AA-B649-E064-8AFB450DC58C}.wem		\Containers\Default Work Unit\SFX\Player\Footsteps\Mold\footsteps-mold		47040
 	432846656	collectable	.cache\CF\{CF3EDF3D-019A-DDBE-D491-05E99C95FCC4}.wem		\Containers\Default Work Unit\SFX\Items\Collectable\collectable		441096
 	462068178	Percusion 1 85bpm tutorial	.cache\66\{66E4D70D-C1C4-D598-AFEC-1DF8871038C1}.wem		\Containers\Default Work Unit\Music\Music Switch\Tutorial_game\Tutorial\Percusion 1 85bpm tutorial		3984664
+	465329937	Open chest	.cache\3E\{3ECD6F58-2E9B-DEA8-714A-81E9DBFD5501}.wem		\Containers\Default Work Unit\SFX\Chest\Chest open\Open chest		192608
 	476459709	discovery	.cache\15\{15005C85-5EE2-0E69-4314-34EEBB6087CA}.wem		\Containers\Default Work Unit\SFX\Items\Discovery\discovery		364052
 	480018471	Bajo 1 85bpm tutorial	.cache\C3\{C3AF5293-F09F-1809-A491-B6A857A1FF96}.wem		\Containers\Default Work Unit\Music\Music Switch\Tutorial_game\Tutorial\Bajo 1 85bpm tutorial		3984664
+	504733601	Mi	.cache\5F\{5F2F4576-7511-AE60-D56C-E3A087A52AA1}.wem		\Containers\Default Work Unit\SFX\Simon says notes\Notes\Mi		96490
 	510905034	Hornero_bird	.cache\58\{58ABD24C-4661-374E-D90B-82F69D406C36}.wem		\Containers\Default Work Unit\Ambiente\Birds\Hornero_bird		801880
 	551441050	wind	.cache\6C\{6C135D46-D2CA-C5EC-B911-E463300CF256}.wem		\Containers\Default Work Unit\Ambiente\Winds\wind		1290832
 	571634311	Zona 2 entorno Melodia 2 90 bpm	.cache\85\{857E89D3-EAD3-A321-0072-D58EB4193B4C}.wem		\Containers\Default Work Unit\Music\Music Switch\Level 2\Lv 2 Musroom_enviroment\Option 2\Zona 2 entorno Melodia 2 90 bpm		3763296
+	605955726	Si	.cache\BF\{BF71F0E9-F2E5-3E87-97E3-63C27B01493C}.wem		\Containers\Default Work Unit\SFX\Simon says notes\Notes\Si		84996
 	624090607	Melodia 3 85bpm tutorial	.cache\E8\{E8DCFF91-35A0-4023-BF3D-7FC243EFDC89}.wem		\Containers\Default Work Unit\Music\Music Switch\Tutorial_game\Tutorial\Melodia 3 85bpm tutorial		3984664
 	625418573	footsteps-puddle	.cache\6A\{6ADB5204-D53A-1958-B55D-5455F3805DCB}.wem		\Containers\Default Work Unit\SFX\Player\Footsteps\Puddle\footsteps-puddle		52380
 	646357272	Jump_grass	.cache\00\{007BB897-316D-70D4-DA9D-783618A5955A}.wem		\Containers\Default Work Unit\SFX\Player\Jump\Jump_grass\Jump_grass		113516
 	680647482	Melodia 3 82bpm	.cache\23\{23A174E2-D1CB-E241-F73F-C4DBC5002F19}.wem		\Containers\Default Work Unit\Music\Music Switch\Level 1\Lv 1 Garden\Garden\Melodia 3 82bpm		5163024
+	701199706	La	.cache\F9\{F960BEC0-2676-B501-F167-DBDD0D3E43D1}.wem		\Containers\Default Work Unit\SFX\Simon says notes\Notes\La		100044
+	716906353	Do	.cache\7A\{7A8D4C82-6F89-A948-024D-D7A9F23F9015}.wem		\Containers\Default Work Unit\SFX\Simon says notes\Notes\Do		85490
 	718658735	Percusion 1 bpm 85 menu	.cache\4C\{4CD35E74-D0CB-0CC4-83BB-B6A6928E4D66}.wem		\Containers\Default Work Unit\Music\Music Switch\Menu game\Menu\Percusion 1 bpm 85 menu		3984664
 	774489380	pages_turn	.cache\D0\{D042119B-0CF0-2733-6A68-42A77A9E38AB}.wem		\Containers\Default Work Unit\SFX\Hud\Diary\Pages turn\pages_turn		120972
 	786250105	Jump_dirt	.cache\32\{32258BCE-1556-7B24-1042-C88FCA4AD977}.wem		\Containers\Default Work Unit\SFX\Player\Jump\Jump_dirt\Jump_dirt		111644

@@ -245,6 +245,15 @@ guid = "{0D4524DC-4956-4A84-84B0-7D512BBFD485}"
 id = 2198729253
 
 [sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_63ewg"]
+max_duration = 1.0913379
+min_duration = 1.0913379
+path = "\\Events\\Default Work Unit\\Game\\Open_Chest"
+type = 3
+name = "Open_Chest"
+guid = "{B98CF0A1-D57B-4BAE-B501-8511F7B2DF5D}"
+id = 3966605691
+
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_myib7"]
 max_duration = 2.0632427
 min_duration = 2.0632427
 path = "\\Events\\Default Work Unit\\Game\\Pick_up"
@@ -253,12 +262,12 @@ name = "Pick_up"
 guid = "{9EF71EF5-67B7-4917-A862-C4FF56B20001}"
 id = 467838998
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_myib7"]
-children = [SubResource("WwiseTreeObjectEvent_bq6kk"), SubResource("WwiseTreeObjectEvent_hssb3"), SubResource("WwiseTreeObjectEvent_0g3k4"), SubResource("WwiseTreeObjectEvent_5ppdk"), SubResource("WwiseTreeObjectEvent_l65hi"), SubResource("WwiseTreeObjectEvent_63ewg")]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_gv40o"]
+children = [SubResource("WwiseTreeObjectEvent_bq6kk"), SubResource("WwiseTreeObjectEvent_hssb3"), SubResource("WwiseTreeObjectEvent_0g3k4"), SubResource("WwiseTreeObjectEvent_5ppdk"), SubResource("WwiseTreeObjectEvent_l65hi"), SubResource("WwiseTreeObjectEvent_63ewg"), SubResource("WwiseTreeObjectEvent_myib7")]
 name = "Game"
 id = 702482391
 
-[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_gv40o"]
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_0hqp2"]
 max_duration = 0.0
 min_duration = 0.0
 path = "\\Events\\Default Work Unit\\Musics\\Play_Music"
@@ -267,7 +276,7 @@ name = "Play_Music"
 guid = "{B581C203-F094-47C8-BADD-1A600DDB0556}"
 id = 2932040671
 
-[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_0hqp2"]
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_h61g6"]
 max_duration = 0.0
 min_duration = 0.0
 path = "\\Events\\Default Work Unit\\Musics\\Play_Music_Puzzle"
@@ -276,7 +285,16 @@ name = "Play_Music_Puzzle"
 guid = "{182FC80C-09F1-41C6-B089-9D45BB2E4E00}"
 id = 2649777630
 
-[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_h61g6"]
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_q407k"]
+max_duration = 1.13321
+min_duration = 0.96259
+path = "\\Events\\Default Work Unit\\Musics\\Simon_Tile"
+type = 3
+name = "Simon_Tile"
+guid = "{0615B135-6603-42EB-B96B-7B4D3059E707}"
+id = 1022773140
+
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_o561g"]
 max_duration = 0.0
 min_duration = 0.0
 path = "\\Events\\Default Work Unit\\Musics\\Stop_Music"
@@ -285,12 +303,12 @@ name = "Stop_Music"
 guid = "{C0F52A28-6F97-4EF8-92C4-F8CE09069811}"
 id = 2837384057
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_q407k"]
-children = [SubResource("WwiseTreeObjectEvent_gv40o"), SubResource("WwiseTreeObjectEvent_0hqp2"), SubResource("WwiseTreeObjectEvent_h61g6")]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_dipfp"]
+children = [SubResource("WwiseTreeObjectEvent_0hqp2"), SubResource("WwiseTreeObjectEvent_h61g6"), SubResource("WwiseTreeObjectEvent_q407k"), SubResource("WwiseTreeObjectEvent_o561g")]
 name = "Musics"
 id = 1730564753
 
-[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_o561g"]
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_orwwv"]
 max_duration = 0.40132
 min_duration = 0.24332933
 path = "\\Events\\Default Work Unit\\Player\\Footstep"
@@ -299,7 +317,7 @@ name = "Footstep"
 guid = "{154542E0-B3FE-4217-8D30-E5ABC0A39016}"
 id = 1866025847
 
-[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_dipfp"]
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_4owox"]
 max_duration = 0.97457546
 min_duration = 0.63236
 path = "\\Events\\Default Work Unit\\Player\\Jump"
@@ -308,7 +326,7 @@ name = "Jump"
 guid = "{BF22F850-3B9D-472A-A7F5-1E7BBB1F9415}"
 id = 3833651337
 
-[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_orwwv"]
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_d4u1n"]
 max_duration = 0.7651042
 min_duration = 0.59295
 path = "\\Events\\Default Work Unit\\Player\\Land"
@@ -317,7 +335,7 @@ name = "Land"
 guid = "{998FD5F8-CF25-4698-8751-DB88918B5610}"
 id = 674522502
 
-[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_4owox"]
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_2m8v7"]
 max_duration = 0.41723356
 min_duration = 0.41723356
 path = "\\Events\\Default Work Unit\\Player\\Shoot"
@@ -326,12 +344,12 @@ name = "Shoot"
 guid = "{B56F29E4-E27C-4D5D-8BD0-DF0F87383E30}"
 id = 3038207054
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_d4u1n"]
-children = [SubResource("WwiseTreeObjectEvent_o561g"), SubResource("WwiseTreeObjectEvent_dipfp"), SubResource("WwiseTreeObjectEvent_orwwv"), SubResource("WwiseTreeObjectEvent_4owox")]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_wchpu"]
+children = [SubResource("WwiseTreeObjectEvent_orwwv"), SubResource("WwiseTreeObjectEvent_4owox"), SubResource("WwiseTreeObjectEvent_d4u1n"), SubResource("WwiseTreeObjectEvent_2m8v7")]
 name = "Player"
 id = 1069431850
 
-[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_2m8v7"]
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_ujawv"]
 max_duration = 0.0
 min_duration = 0.0
 path = "\\Events\\Default Work Unit\\Settings\\Off_Pause"
@@ -340,7 +358,7 @@ name = "Off_Pause"
 guid = "{E53F3A69-9731-4C24-ACEB-1E14CD79CDB2}"
 id = 474894035
 
-[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_wchpu"]
+[sub_resource type="WwiseTreeObjectEvent" id="WwiseTreeObjectEvent_8ttr2"]
 max_duration = 0.0
 min_duration = 0.0
 path = "\\Events\\Default Work Unit\\Settings\\On_Pause"
@@ -349,339 +367,346 @@ name = "On_Pause"
 guid = "{8B965AA8-10D0-4605-8FE8-9B10CC2BAB7F}"
 id = 4046835429
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_ujawv"]
-children = [SubResource("WwiseTreeObjectEvent_2m8v7"), SubResource("WwiseTreeObjectEvent_wchpu")]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_85ijg"]
+children = [SubResource("WwiseTreeObjectEvent_ujawv"), SubResource("WwiseTreeObjectEvent_8ttr2")]
 name = "Settings"
 id = 2910527622
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_8ttr2"]
-children = [SubResource("WwiseTreeObject_i5cxa"), SubResource("WwiseTreeObject_viedb"), SubResource("WwiseTreeObject_myib7"), SubResource("WwiseTreeObject_q407k"), SubResource("WwiseTreeObject_d4u1n"), SubResource("WwiseTreeObject_ujawv")]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_x2q8b"]
+children = [SubResource("WwiseTreeObject_i5cxa"), SubResource("WwiseTreeObject_viedb"), SubResource("WwiseTreeObject_gv40o"), SubResource("WwiseTreeObject_dipfp"), SubResource("WwiseTreeObject_wchpu"), SubResource("WwiseTreeObject_85ijg")]
 name = "Default Work Unit"
 id = 125608783
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_85ijg"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_t5yhp"]
 path = "\\Game Parameters\\Default Work Unit\\Master"
 type = 13
 name = "Master"
 guid = "{A86A303B-AD04-4CF2-8D0B-2E63B2D9C8D3}"
 id = 4056684167
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_x2q8b"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_3v8cc"]
 path = "\\Game Parameters\\Default Work Unit\\Music"
 type = 13
 name = "Music"
 guid = "{2779DD62-A272-447D-82FC-C3E581B7CFDB}"
 id = 3991942870
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_t5yhp"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_7f6pv"]
 path = "\\Game Parameters\\Default Work Unit\\SFX"
 type = 13
 name = "SFX"
 guid = "{073D0433-4FDB-454D-8921-8EAE521BD965}"
 id = 393239870
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_3v8cc"]
-children = [SubResource("WwiseTreeObject_85ijg"), SubResource("WwiseTreeObject_x2q8b"), SubResource("WwiseTreeObject_t5yhp")]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_2bj2c"]
+children = [SubResource("WwiseTreeObject_t5yhp"), SubResource("WwiseTreeObject_3v8cc"), SubResource("WwiseTreeObject_7f6pv")]
 name = "Default Work Unit"
 id = 125608783
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_7f6pv"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_31b5r"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Fear"
 type = 13
 name = "SS_Air_Fear"
 guid = "{F72E0659-4346-4E1C-A1B1-DAB46A05101E}"
 id = 1351367891
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_2bj2c"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_o035g"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Freefall"
 type = 13
 name = "SS_Air_Freefall"
 guid = "{2F2DFE37-4F9E-4D94-83D8-53CCA39781AD}"
 id = 3002758120
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_31b5r"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_eobpg"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Fury"
 type = 13
 name = "SS_Air_Fury"
 guid = "{A2AE79DC-CA3A-46BA-9652-9986C322A87B}"
 id = 1029930033
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_o035g"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_ypbh6"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Month"
 type = 13
 name = "SS_Air_Month"
 guid = "{09E2B445-C4A3-447F-B3CA-818A1D925EF7}"
 id = 2648548617
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_eobpg"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_ltcrj"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Presence"
 type = 13
 name = "SS_Air_Presence"
 guid = "{E3B7811A-7B2F-490F-B44F-5FE51B468041}"
 id = 3847924954
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_ypbh6"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_gbajr"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_RPM"
 type = 13
 name = "SS_Air_RPM"
 guid = "{A34890AB-B9D5-4526-A64D-5290C43EF2DC}"
 id = 822163944
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_ltcrj"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_gsda7"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Size"
 type = 13
 name = "SS_Air_Size"
 guid = "{1329EBEF-A193-472E-A38C-64668B494879}"
 id = 3074696722
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_gbajr"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_orhua"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Storm"
 type = 13
 name = "SS_Air_Storm"
 guid = "{E93F8CDB-06D1-4737-ACAF-7CD44BBED783}"
 id = 3715662592
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_gsda7"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_gdusb"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_TimeOfDay"
 type = 13
 name = "SS_Air_TimeOfDay"
 guid = "{536FA72C-8C7E-4C8B-AE03-EF34FDADC314}"
 id = 3203397129
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_orhua"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_v46i2"]
 path = "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Turbulence"
 type = 13
 name = "SS_Air_Turbulence"
 guid = "{EDA87B19-73AA-40A0-9F19-2073606DB710}"
 id = 4160247818
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_gdusb"]
-children = [SubResource("WwiseTreeObject_7f6pv"), SubResource("WwiseTreeObject_2bj2c"), SubResource("WwiseTreeObject_31b5r"), SubResource("WwiseTreeObject_o035g"), SubResource("WwiseTreeObject_eobpg"), SubResource("WwiseTreeObject_ypbh6"), SubResource("WwiseTreeObject_ltcrj"), SubResource("WwiseTreeObject_gbajr"), SubResource("WwiseTreeObject_gsda7"), SubResource("WwiseTreeObject_orhua")]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_uy1yx"]
+children = [SubResource("WwiseTreeObject_31b5r"), SubResource("WwiseTreeObject_o035g"), SubResource("WwiseTreeObject_eobpg"), SubResource("WwiseTreeObject_ypbh6"), SubResource("WwiseTreeObject_ltcrj"), SubResource("WwiseTreeObject_gbajr"), SubResource("WwiseTreeObject_gsda7"), SubResource("WwiseTreeObject_orhua"), SubResource("WwiseTreeObject_gdusb"), SubResource("WwiseTreeObject_v46i2")]
 name = "Factory Soundseed Air Game Syncs"
 id = 3170273871
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_v46i2"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_n8fvt"]
 path = "\\States\\Default Work Unit\\Pause\\None"
 type = 8
 name = "None"
 guid = "{BB38A072-ABEB-42B8-A459-2F84EECEC81A}"
 id = 748895195
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_uy1yx"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_dw1g5"]
 path = "\\States\\Default Work Unit\\Pause\\Pause_off"
 type = 8
 name = "Pause_off"
 guid = "{30FEE0D0-1D81-4DE7-9402-8E74F4C0F056}"
 id = 3967028551
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_n8fvt"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_f4oxd"]
 path = "\\States\\Default Work Unit\\Pause\\Pause_on"
 type = 8
 name = "Pause_on"
 guid = "{C2CFAE01-925B-409F-8FE2-7EE493C236C2}"
 id = 3537680115
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_dw1g5"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_44i7c"]
 path = "\\States\\Default Work Unit\\Pause"
-children = [SubResource("WwiseTreeObject_v46i2"), SubResource("WwiseTreeObject_uy1yx"), SubResource("WwiseTreeObject_n8fvt")]
+children = [SubResource("WwiseTreeObject_n8fvt"), SubResource("WwiseTreeObject_dw1g5"), SubResource("WwiseTreeObject_f4oxd")]
 type = 9
 name = "Pause"
 guid = "{24360838-2E9C-437E-8B6F-E3250F8EAC41}"
 id = 3092587493
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_f4oxd"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_rq0og"]
 path = "\\States\\Default Work Unit\\State_Music\\Active"
 type = 8
 name = "Active"
 guid = "{C648FD97-2821-4D64-8E5F-F25739D11B37}"
 id = 58138747
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_44i7c"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_daq1u"]
 path = "\\States\\Default Work Unit\\State_Music\\Calm"
 type = 8
 name = "Calm"
 guid = "{5E80913C-C60C-4AB4-833F-6263E1696D5D}"
 id = 3753286132
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_rq0og"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_32x57"]
 path = "\\States\\Default Work Unit\\State_Music\\None"
 type = 8
 name = "None"
 guid = "{355B9FC2-2954-4E06-962A-57F56357FB21}"
 id = 748895195
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_daq1u"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_6w8b0"]
 path = "\\States\\Default Work Unit\\State_Music\\Normal"
 type = 8
 name = "Normal"
 guid = "{131F0854-E738-4855-A6CF-67B32BFB5F31}"
 id = 1160234136
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_32x57"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_cdp8j"]
 path = "\\States\\Default Work Unit\\State_Music"
-children = [SubResource("WwiseTreeObject_f4oxd"), SubResource("WwiseTreeObject_44i7c"), SubResource("WwiseTreeObject_rq0og"), SubResource("WwiseTreeObject_daq1u")]
+children = [SubResource("WwiseTreeObject_rq0og"), SubResource("WwiseTreeObject_daq1u"), SubResource("WwiseTreeObject_32x57"), SubResource("WwiseTreeObject_6w8b0")]
 type = 9
 name = "State_Music"
 guid = "{84240F3B-A8D9-41CF-A0F2-0C00A85AA2F2}"
 id = 1992488372
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_6w8b0"]
-children = [SubResource("WwiseTreeObject_dw1g5"), SubResource("WwiseTreeObject_32x57")]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_341ig"]
+children = [SubResource("WwiseTreeObject_44i7c"), SubResource("WwiseTreeObject_cdp8j")]
 name = "Default Work Unit"
 id = 125608783
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_cdp8j"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_i2a87"]
 path = "\\Switches\\Default Work Unit\\Material\\Dirt"
 type = 10
 name = "Dirt"
 guid = "{B51CCF14-62AC-4C92-8007-286D939784AC}"
 id = 2195636714
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_341ig"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_f15cs"]
 path = "\\Switches\\Default Work Unit\\Material\\Grass"
 type = 10
 name = "Grass"
 guid = "{F50D523E-B2C1-40CB-A265-22E5BA36C789}"
 id = 4248645337
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_i2a87"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_5urve"]
 path = "\\Switches\\Default Work Unit\\Material\\Mold"
 type = 10
 name = "Mold"
 guid = "{25AF150F-4524-4681-95AC-C933FB437D36}"
 id = 3178980849
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_f15cs"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_rms2w"]
 path = "\\Switches\\Default Work Unit\\Material\\Puddle"
 type = 10
 name = "Puddle"
 guid = "{00CA5283-F3E8-4DDB-9F53-D313C1FB0ED8}"
 id = 2003927601
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_5urve"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_20pdq"]
 path = "\\Switches\\Default Work Unit\\Material\\Rock"
 type = 10
 name = "Rock"
 guid = "{E7FAE8CC-437F-4C60-A98C-8E4380F1B6F1}"
 id = 2144363834
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_rms2w"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_wm4gr"]
 path = "\\Switches\\Default Work Unit\\Material\\Tile"
 type = 10
 name = "Tile"
 guid = "{E540550F-315B-42AB-90EE-B7DC0DD1A4E3}"
 id = 2637588553
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_20pdq"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_hxqoe"]
 path = "\\Switches\\Default Work Unit\\Material\\Wood"
 type = 10
 name = "Wood"
 guid = "{937BD9C1-BD6B-4C5C-88EA-B3E3F4F677CF}"
 id = 2058049674
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_wm4gr"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_rs5m0"]
 path = "\\Switches\\Default Work Unit\\Material"
-children = [SubResource("WwiseTreeObject_cdp8j"), SubResource("WwiseTreeObject_341ig"), SubResource("WwiseTreeObject_i2a87"), SubResource("WwiseTreeObject_f15cs"), SubResource("WwiseTreeObject_5urve"), SubResource("WwiseTreeObject_rms2w"), SubResource("WwiseTreeObject_20pdq")]
+children = [SubResource("WwiseTreeObject_i2a87"), SubResource("WwiseTreeObject_f15cs"), SubResource("WwiseTreeObject_5urve"), SubResource("WwiseTreeObject_rms2w"), SubResource("WwiseTreeObject_20pdq"), SubResource("WwiseTreeObject_wm4gr"), SubResource("WwiseTreeObject_hxqoe")]
 type = 11
 name = "Material"
 guid = "{1F788AB2-445C-4157-A8FE-53FDF731F520}"
 id = 3865314626
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_hxqoe"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_rgqpf"]
 path = "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Do"
 type = 10
 name = "Do"
 guid = "{5989D93D-A06A-44CB-B3E2-4A34F75B62B1}"
 id = 1836525774
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_rs5m0"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_nf113"]
 path = "\\Switches\\Default Work Unit\\Notes_Simon_Say\\La"
 type = 10
 name = "La"
 guid = "{1541A354-52B1-4496-BC79-272AAE83B496}"
 id = 1702304872
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_rgqpf"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_8d6dh"]
 path = "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Mi"
 type = 10
 name = "Mi"
 guid = "{FEC08C76-6EC1-45A7-9EEF-74BAAC634113}"
 id = 1685527071
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_nf113"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_jih80"]
 path = "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Si"
 type = 10
 name = "Si"
 guid = "{804E8953-578D-45C6-957E-3A75EB75D3F7}"
 id = 1584861549
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_8d6dh"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_4m7c0"]
 path = "\\Switches\\Default Work Unit\\Notes_Simon_Say\\Sol"
 type = 10
 name = "Sol"
 guid = "{C092655D-DC8D-4656-A81F-3EE3EE5ED42E}"
 id = 544238365
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_jih80"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_ersd2"]
 path = "\\Switches\\Default Work Unit\\Notes_Simon_Say"
-children = [SubResource("WwiseTreeObject_hxqoe"), SubResource("WwiseTreeObject_rs5m0"), SubResource("WwiseTreeObject_rgqpf"), SubResource("WwiseTreeObject_nf113"), SubResource("WwiseTreeObject_8d6dh")]
+children = [SubResource("WwiseTreeObject_rgqpf"), SubResource("WwiseTreeObject_nf113"), SubResource("WwiseTreeObject_8d6dh"), SubResource("WwiseTreeObject_jih80"), SubResource("WwiseTreeObject_4m7c0")]
 type = 11
 name = "Notes_Simon_Say"
 guid = "{AB4550CF-D45F-41A2-BE5E-82BE070E0EEA}"
 id = 3769747503
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_4m7c0"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_0g0t2"]
 path = "\\Switches\\Default Work Unit\\Switch_Music\\Garden"
 type = 10
 name = "Garden"
 guid = "{457D258B-C56F-475A-9C7A-0A95AA50B896}"
 id = 278887670
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_ersd2"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_jtj33"]
 path = "\\Switches\\Default Work Unit\\Switch_Music\\Menu"
 type = 10
 name = "Menu"
 guid = "{A64D2BE7-CFB4-4C2F-8A35-74CCC0F84EC7}"
 id = 2607556080
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_0g0t2"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_pasob"]
 path = "\\Switches\\Default Work Unit\\Switch_Music\\Mushroom_city"
 type = 10
 name = "Mushroom_city"
 guid = "{91BD4907-141F-416E-8350-273A670ED83A}"
 id = 634771247
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_jtj33"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_aa1t5"]
 path = "\\Switches\\Default Work Unit\\Switch_Music\\Mushroom_enviroment"
 type = 10
 name = "Mushroom_enviroment"
 guid = "{F28A9C89-7E83-4744-B67C-11422DB634C4}"
 id = 2396170625
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_pasob"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_w8b82"]
 path = "\\Switches\\Default Work Unit\\Switch_Music\\Puzzle_pumpkin"
 type = 10
 name = "Puzzle_pumpkin"
 guid = "{198ED24F-3AB6-40D3-A295-C39D809EDBBF}"
 id = 1660104240
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_aa1t5"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_82afc"]
+path = "\\Switches\\Default Work Unit\\Switch_Music\\Simon_says"
+type = 10
+name = "Simon_says"
+guid = "{75673FFF-B607-4B95-AE19-D60E3D7F9056}"
+id = 3606429480
+
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_dlb1b"]
 path = "\\Switches\\Default Work Unit\\Switch_Music\\Tutorial"
 type = 10
 name = "Tutorial"
 guid = "{D5A4ECF7-16C7-43CE-8C37-8E8777694837}"
 id = 3762955427
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_w8b82"]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_x2pta"]
 path = "\\Switches\\Default Work Unit\\Switch_Music"
-children = [SubResource("WwiseTreeObject_4m7c0"), SubResource("WwiseTreeObject_ersd2"), SubResource("WwiseTreeObject_0g0t2"), SubResource("WwiseTreeObject_jtj33"), SubResource("WwiseTreeObject_pasob"), SubResource("WwiseTreeObject_aa1t5")]
+children = [SubResource("WwiseTreeObject_0g0t2"), SubResource("WwiseTreeObject_jtj33"), SubResource("WwiseTreeObject_pasob"), SubResource("WwiseTreeObject_aa1t5"), SubResource("WwiseTreeObject_w8b82"), SubResource("WwiseTreeObject_82afc"), SubResource("WwiseTreeObject_dlb1b")]
 type = 11
 name = "Switch_Music"
 guid = "{B6376C94-88F8-426A-A840-CE8FACE5B902}"
 id = 2963455281
 
-[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_82afc"]
-children = [SubResource("WwiseTreeObject_wm4gr"), SubResource("WwiseTreeObject_jih80"), SubResource("WwiseTreeObject_w8b82")]
+[sub_resource type="WwiseTreeObject" id="WwiseTreeObject_sf73r"]
+children = [SubResource("WwiseTreeObject_rs5m0"), SubResource("WwiseTreeObject_ersd2"), SubResource("WwiseTreeObject_x2pta")]
 name = "Default Work Unit"
 id = 125608783
 
@@ -689,7 +714,7 @@ id = 125608783
 acoustic_texture_root = [SubResource("WwiseTreeObject_4djpx")]
 bus_root = [SubResource("WwiseTreeObject_tnib1")]
 bank_root = [SubResource("WwiseTreeObject_v560u")]
-event_root = [SubResource("WwiseTreeObject_8ttr2")]
-game_parameter_root = [SubResource("WwiseTreeObject_3v8cc"), SubResource("WwiseTreeObject_gdusb")]
-state_root = [SubResource("WwiseTreeObject_6w8b0")]
-switch_root = [SubResource("WwiseTreeObject_82afc")]
+event_root = [SubResource("WwiseTreeObject_x2q8b")]
+game_parameter_root = [SubResource("WwiseTreeObject_2bj2c"), SubResource("WwiseTreeObject_uy1yx")]
+state_root = [SubResource("WwiseTreeObject_341ig")]
+switch_root = [SubResource("WwiseTreeObject_sf73r")]

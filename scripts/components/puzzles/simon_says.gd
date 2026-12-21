@@ -15,7 +15,7 @@ class_name SimonSays
 @export var quest_id : StringName
 @export var objective_id : StringName
 @export var event_id : StringName
-
+@export var puzzle_music_duration : float = 24.0
 # --
 
 var sequence : Array[SimonTile] = []
@@ -24,6 +24,15 @@ var player_index : int = 0
 var showing_sequence : bool = false
 var is_playing : bool = false
 var game_won : bool = false
+
+var previous_music : String = ""
+
+const COLOR_NOTES := {
+	SimonTile.TileColor.YELLOW: "Si",
+	SimonTile.TileColor.BLUE: "La",
+	SimonTile.TileColor.PINK: "Sol",
+	SimonTile.TileColor.GREEN: "Mi"
+}
 
 # --
 
@@ -58,6 +67,8 @@ func _start_game():
 	# el simon dice
 	
 	is_playing = true
+	previous_music = AudioManager._current_music
+	AudioManager.stop_music()
 	can_interact = false
 	sequence.clear()
 	player_index = 0
@@ -81,7 +92,9 @@ func _show_sequence() -> void:
 	
 	for tile in sequence:
 		if not is_playing: return
-		
+	
+		AudioManager.on_simon_tile(COLOR_NOTES[tile.tile_color])
+	
 		# para que sea más fácil, llamá al audiomanager para el efecto de cada tile
 		# podés usar tile.TileColor, que te devuelve alguno de estos:
 		# { YELLOW, BLUE, PINK, GREEN }
@@ -116,6 +129,8 @@ func _on_tile_stepped(tile : SimonTile) -> void:
 
 func _correct_tile(tile : SimonTile) -> void:
 	showing_sequence = true
+	
+	AudioManager.on_simon_tile(COLOR_NOTES[tile.tile_color])
 	
 	await tile.set_lit(true)
 	await get_tree().create_timer(0.15).timeout
@@ -161,8 +176,20 @@ func _win_game():
 		tile.set_lit(false)
 	
 	# sonidito de que ganó
+	AudioManager.correct_puzzle()
+	AudioManager.play_music("simon_says")
 	
 	_report_event()
+	
+	await get_tree().create_timer(puzzle_music_duration, false).timeout
+	
+	if AudioManager._current_music != "simon_says": return
+	
+	if previous_music != "":
+		AudioManager.play_music(previous_music)
+	else:
+		AudioManager.stop_music()
+	
 	_update_quest_state()
 
 func _lose_game() -> void:
@@ -175,6 +202,9 @@ func _lose_game() -> void:
 	_update_quest_state()
 	
 	# sonidito de que perdió
+	AudioManager.incorrect_puzzle()
+	if previous_music != "":
+		AudioManager.play_music(previous_music)
 	
 	exit_area.set_deferred("monitoring", false)
 	

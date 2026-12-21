@@ -232,6 +232,12 @@
         "GUID": "{A64D2BE7-CFB4-4C2F-8A35-74CCC0F84EC7}"
        },
        {
+        "Id": "3606429480",
+        "Name": "Simon_says",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Simon_says",
+        "GUID": "{75673FFF-B607-4B95-AE19-D60E3D7F9056}"
+       },
+       {
         "Id": "3762955427",
         "Name": "Tutorial",
         "ObjectPath": "\\Switches\\Default Work Unit\\Switch_Music\\Tutorial",
@@ -807,6 +813,6 @@
     ]
    }
   ],
-  "FileHash": "{A2BE14E3-F252-C8C9-B6A8-1BFB6422A1CA}"
+  "FileHash": "{6AA9606E-A296-CC91-7479-9F8285A66819}"
  }
 }
