@@ -86,6 +86,7 @@ func _complete_puzzle() -> void:
 		anim_player.play(completed_animation)
 		
 		# acá metés el sonido de que se abre el cofre
+		AudioManager.open_chest()
 		
 		await anim_player.animation_finished
 	
@@ -93,6 +94,7 @@ func _complete_puzzle() -> void:
 	QuestManager.report_item_collected(reward_item.id)
 	
 	# acá no sé si es que querés agregar un sonido como cuando obtiene el item
+	AudioManager.on_pick_item()
 	
 	_save_state()
 
