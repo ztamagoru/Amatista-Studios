@@ -8,12 +8,20 @@ script = ExtResource("1_cge7b")
 id = &"heal_nature"
 description = "Tengo que curar los árboles de la zona."
 event_id = &"environment_restored"
+required_amount = 35
+metadata/_custom_type_script = "uid://irg1osbq3q4l"
+
+[sub_resource type="Resource" id="Resource_n5pji"]
+script = ExtResource("1_cge7b")
+id = &"talk_lucy_after_healing"
+description = "Ya terminé de curar todo por acá. ¿Qué tendrá Lucy para decirme?"
+event_id = &"talked_to_lucy"
 metadata/_custom_type_script = "uid://irg1osbq3q4l"
 
 [resource]
 script = ExtResource("2_p4eig")
 id = &"heal_mushroom_city"
-title = "Sanar la ciudad"
+title = "Sanar la ciudad hongo"
 description = "Explora y restaura el bosque."
-objectives = Array[ExtResource("1_cge7b")]([SubResource("Resource_ydlox")])
+objectives = Array[ExtResource("1_cge7b")]([SubResource("Resource_ydlox"), SubResource("Resource_n5pji")])
 metadata/_custom_type_script = "uid://rau5swn7y6cm"

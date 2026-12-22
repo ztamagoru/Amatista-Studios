@@ -3048,6 +3048,7 @@ quest_item_id = ExtResource("37_i8fif")
 quest_item_diary_entry = &"fibre_rope"
 quest_id = &"heal_mushroom_city"
 can_offer_quest = true
+event_id = &"talked_to_lucy"
 dialogue_handler = NodePath("DialogueHandler")
 
 [node name="DialogueHandler" type="Node" parent="NPCs/Lucy" unique_id=1602368035]
@@ -3154,14 +3155,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.33515, -3.9466515, 12.6369
 
 [node name="Mushroom" parent="." unique_id=244075112 instance=ExtResource("76_n7t1x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.28432, -4.2570887, 213.33377)
-required_objective_id = &"open_cuckoo_chest"
 quest_id = &"mushroom_cuckoo_quest"
 item = ExtResource("77_rnhmh")
 diary_entry_id = &"hongo"
 
 [node name="Mushroom2" parent="." unique_id=684855683 instance=ExtResource("76_n7t1x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 214.7264, -1.4851892, -207.4927)
-required_objective_id = &"open_cuckoo_chest"
 mushroom_type = 1
 quest_id = &"mushroom_cuckoo_quest"
 item = ExtResource("78_2jjhs")
@@ -3169,7 +3168,6 @@ diary_entry_id = &"hongo"
 
 [node name="Mushroom3" parent="." unique_id=775529382 instance=ExtResource("76_n7t1x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -196.70299, -5.0443015, -204.35675)
-required_objective_id = &"open_cuckoo_chest"
 mushroom_type = 2
 quest_id = &"mushroom_cuckoo_quest"
 item = ExtResource("79_orbb4")
